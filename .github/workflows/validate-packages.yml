@@ -151,6 +151,9 @@ jobs:
                       errors.append(f"{actual}: repo '{repo}' is also packaged by {other['file']}; both must set the same 'group'")
               repos.setdefault(repo, []).append({"file": actual, "source": source, "group": doc.get("group"), "retired": retired})
 
+              if doc.get("beta_branch") and doc.get("beta_branch") == doc.get("branch"):
+                  errors.append(f"{actual}: beta_branch is the same as branch; a beta is built from another branch")
+
               # output_name must be unique across the whole bundle (top-level + assets)
               names = []
               if "output_name" in doc:

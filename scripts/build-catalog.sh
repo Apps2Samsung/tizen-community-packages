@@ -33,7 +33,8 @@
 # a package shows up as removed.
 # "beta" ({file, sha256, version, app_id, package_id, required_version}) is added to a file's
 # entry when its beta is in shipped-dir as <file>.beta (Overscan.wgt.beta): the newest
-# prerelease of a "release" package (sync-packages.yml), and only when the version in the
+# prerelease of a "release" package or the beta_branch build of a "build" package
+# (sync-packages.yml), and only when the version in the
 # beta file is higher than the version in the stable file: a prerelease that carries the same
 # version is not a newer app. The ids and version are read from the beta file itself.
 #
