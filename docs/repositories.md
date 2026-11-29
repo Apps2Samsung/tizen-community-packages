@@ -120,6 +120,7 @@ have. What's new is the top-level `repository` block.
 | `providers[].category` | ✅ | Any id from the official catalog's `categories` (today `media`, `iptv`, `streaming`, `games`, `casting`, `home`, `tools`, `other`), matching `^[a-z0-9][a-z0-9_-]{0,31}$`. A client shows an id it does not know under `other`. |
 | `providers[].url` | ✅ | Where the releases come from. For information only: clients install only the assets listed. |
 | `providers[].releases[]` | ✅ | Newest first, at most 20. |
+| `providers[].beta` | | The app's beta: one release, in the same shape as an entry of `releases[]`. See [Beta versions](#beta-versions). |
 | `providers[].displayName`, `prefix`, `take`, `buildInfo` | | As in `third-party-apps.json`. |
 | `providers[].source_url` | | The app's source code, when it is open source. |
 | `providers[].adult`, `flags`, `cert_level` | | Same meaning as in the official catalog: 18+ (hidden until the user opts in), `root` / `closed-source` / `self-updating`, `partner`. |
@@ -133,6 +134,36 @@ have. What's new is the top-level `repository` block.
 
 Clients ignore fields they don't know, so later versions can add optional fields without a new
 `schemaVersion`.
+
+### Beta versions
+
+A provider can carry a beta next to its normal releases:
+
+```json
+{
+  "id": "my-player",
+  "latestTag": "v1.2.0",
+  "releases": [ { "tag_name": "v1.2.0", "assets": [ ... ] } ],
+  "beta": {
+    "tag_name": "v1.3.0-beta.1",
+    "name": "My Player 1.3.0 beta 1",
+    "published_at": "2026-11-20T10:00:00Z",
+    "assets": [ { "name": "MyPlayer.wgt", "browser_download_url": "https://...", "size": 1234567, "digest": "sha256:...", "package_version": "1.3.0", "package_id": "AbCdE12345" } ]
+  }
+}
+```
+
+`repo-generate.py` adds it by itself when the app's GitHub repository has a release **marked as a
+pre-release** that is newer than the newest stable one. It lists only the packages whose own version
+is higher than the stable package with the same `package_id`: a pre-release that still carries the
+stable version is not a beta. Once a stable release catches up, the block is gone. `"beta": false` on
+a provider in the input file turns it off, and a provider with `"prerelease": true` has no beta,
+because its pre-releases are its normal versions.
+
+A client offers the beta only to users who asked for beta versions, with the stable release as the
+default choice, and treats its files like any other: install only bytes that hash to `digest`. A
+client that doesn't know the field ignores it. This is the same idea as the `beta` block in the
+[official catalog](catalog.md#beta-versions), in the shape this format already has.
 
 ## Rules a manifest must meet
 
@@ -149,11 +180,11 @@ A client must reject the whole manifest when any of these fails. Each comes with
 | `json` | The payload is JSON. |
 | `schema-version` | `schemaVersion` is one the client knows. |
 | `schema` | The payload matches `spec/repository.schema.json`: HTTPS only, the digest format, the required fields. |
-| `url` | No URL points at an IP address, `localhost` or `*.local`, and none has a user name or password in it. |
+| `url` | No URL points at an IP address, `localhost` or `*.local`, and none has a user name or password in it. This covers a provider's `beta` too. |
 | `future` | `generatedAt` is at most 1 hour ahead of the client's clock. |
 | `expired` | `generatedAt` is at most **7 days** old. |
 | `rollback` | `generatedAt` is not older than the last manifest the client accepted from this repository. |
-| `duplicate` | Provider ids are unique, and no `package_id` + `package_version` is offered by two different providers. One provider may list several files of one version: those are variants, such as a legacy build and a current one. |
+| `duplicate` | Provider ids are unique, and no `package_id` + `package_version` is offered by two different providers (a provider's `beta` counts). One provider may list several files of one version: those are variants, such as a legacy build and a current one. |
 
 So a publisher **must re-sign at least every 7 days**, even when nothing changed. The template's
 workflow does this daily, and keeps that daily run switched on in a quiet repo.

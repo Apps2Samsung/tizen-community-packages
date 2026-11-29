@@ -134,13 +134,16 @@ def iter_urls(manifest):
                 yield f"providers/{i}/{key}", p[key]
         if "previewImage" in (p.get("buildInfo") or {}):
             yield f"providers/{i}/buildInfo/previewImage", p["buildInfo"]["previewImage"]
-        for j, r in enumerate(p.get("releases") or []):
+        listed = [(f"releases/{j}", r) for j, r in enumerate(p.get("releases") or [])]
+        if isinstance(p.get("beta"), dict):
+            listed.append(("beta", p["beta"]))
+        for at, r in listed:
             if "url" in r:
-                yield f"providers/{i}/releases/{j}/url", r["url"]
+                yield f"providers/{i}/{at}/url", r["url"]
             for k, a in enumerate(r.get("assets") or []):
                 for key in ("browser_download_url", "icon"):
                     if key in a:
-                        yield f"providers/{i}/releases/{j}/assets/{k}/{key}", a[key]
+                        yield f"providers/{i}/{at}/assets/{k}/{key}", a[key]
 
 
 def check_urls(manifest):
@@ -172,7 +175,7 @@ def check_semantics(manifest, now, not_before, max_age):
         if p["id"] in seen_ids:
             raise Rejected("duplicate", f"provider id {p['id']} appears twice")
         seen_ids.add(p["id"])
-        for r in p["releases"]:
+        for r in p["releases"] + ([p["beta"]] if "beta" in p else []):
             for a in r["assets"]:
                 pid, ver = a.get("package_id"), a.get("package_version")
                 # One provider may ship several builds of one version (a legacy and a current

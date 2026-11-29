@@ -69,6 +69,7 @@
         "cert_level": { "enum": ["public", "partner"] },
         "ok": { "type": "boolean" },
         "latestTag": { "type": "string" },
+        "beta": { "$ref": "#/$defs/release", "description": "Optional. The app's beta: its newest pre-release, newer than releases[0], with the packages whose version is higher than the stable ones. Offered only to users who ask for beta versions." },
         "releases": {
           "type": "array",
           "maxItems": 20,
