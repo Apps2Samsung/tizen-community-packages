@@ -83,7 +83,7 @@
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:Viren070/AIOStreams": "smart-tv-v0.13.0",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.7.90",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.7.91",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
   "release:burkben/Overscan": "v1.2.5",
@@ -333,6 +333,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-947",
-  "stale:release:christopherklint97/streamvault": "community-947"
+  "stale:release:MrSimmo/sonance3": "community-948",
+  "stale:release:christopherklint97/streamvault": "community-948"
 }
