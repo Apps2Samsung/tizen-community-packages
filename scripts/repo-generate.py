@@ -9,6 +9,10 @@ Reads the publisher's input file (the repository block and a list of providers i
 the third-party-apps.json shape), takes each provider's newest GitHub releases,
 and for every .wgt/.tpk asset records its size, SHA-256 and what the package says
 about itself (package-info.py: version, app_id, package_id, required_version).
+A provider that also has a newer release marked as a pre-release gets a "beta" entry
+for it, with the packages whose version is higher than the stable ones: clients offer
+it only to users who ask for beta versions. "beta": false on a provider in the input
+turns that off.
 Then it signs the result and writes into --out:
 
   repository.json.signed   what clients read: base64 RSA-SHA256 signature line + the JSON
@@ -57,7 +61,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GENERATOR_ONLY = ("match", "prerelease")
+GENERATOR_ONLY = ("match", "prerelease", "beta")
 MAX_ASSET_BYTES = 512 * 1024 * 1024
 MAX_ICON_BYTES = 1024 * 1024   # what TV-Store takes; a Tizen icon is a 512 px PNG, well under this
 USER_AGENT = "tizen-community-packages repo-generate"
@@ -243,7 +247,7 @@ def previous_assets(previous):
         return by_url, by_provider
     for p in previous.get("providers", []):
         by_provider[p.get("id")] = p
-        for r in p.get("releases", []):
+        for r in p.get("releases", []) + ([p["beta"]] if isinstance(p.get("beta"), dict) else []):
             for a in r.get("assets", []):
                 by_url[a.get("browser_download_url")] = a
     return by_url, by_provider
@@ -266,16 +270,23 @@ def load_previous(src, validator):
         return None
 
 
+def version_key(version):
+    """A version as its numbers, trailing zeros dropped (1.3 = 1.3.0 < 1.3.0.2 < 1.10), as build-catalog.sh compares."""
+    nums = [int(n) for n in re.findall(r"[0-9]+", version or "")]
+    while nums and nums[-1] == 0:
+        nums.pop()
+    return nums
+
+
 def resolve_provider(p, prev_by_url, scanner, pkginfo, workdir, icons=None):
+    """Returns (releases, beta): the provider's releases, and its beta release or None."""
     api = releases_api_url(p["url"])
     with http_get(api + "?per_page=30", "application/vnd.github+json") as r:
         releases = json.load(r)
     match = re.compile(p["match"]) if p.get("match") else None
     take = int(p.get("take", 1))
-    out = []
-    for rel in releases:
-        if rel.get("draft") or (rel.get("prerelease") and not p.get("prerelease")):
-            continue
+
+    def collect(rel):
         assets = []
         for a in rel.get("assets", []):
             name = a.get("name", "")
@@ -305,19 +316,53 @@ def resolve_provider(p, prev_by_url, scanner, pkginfo, workdir, icons=None):
                 icons.add(entry, path)
             os.remove(path)
             assets.append(entry)
-        if not assets:
-            continue
-        out.append({
+        return assets
+
+    def entry_for(rel, assets):
+        return {
             "url": rel.get("url"),
             "name": (p.get("prefix") or "") + (rel.get("name") or rel.get("tag_name")),
             "tag_name": rel["tag_name"],
             "published_at": rel.get("published_at"),
             "draft": False,
             "assets": assets,
-        })
+        }
+
+    out = []
+    for rel in releases:
+        if rel.get("draft") or (rel.get("prerelease") and not p.get("prerelease")):
+            continue
+        assets = collect(rel)
+        if not assets:
+            continue
+        out.append(entry_for(rel, assets))
         if len(out) >= take:
             break
-    return out
+
+    # The beta: the newest release marked as a pre-release that came after the newest stable
+    # one, with the packages whose own version is higher than the stable package with the same
+    # package id. A pre-release that carries the stable version is not a newer app. A provider
+    # that lists pre-releases as its normal versions ("prerelease": true) has no beta.
+    beta = None
+    if out and not p.get("prerelease") and p.get("beta") is not False:
+        since = out[0].get("published_at") or ""
+        stable = {a["package_id"]: a.get("package_version") for a in out[0]["assets"] if a.get("package_id")}
+        newer = [r for r in releases if not r.get("draft") and r.get("prerelease") and since and (r.get("published_at") or "") > since]
+        for rel in sorted(newer, key=lambda r: r["published_at"], reverse=True):
+            try:
+                assets = collect(rel)
+            except Exception as e:   # a beta is extra: never let it cost the stable release
+                warn(f"{p['id']}: beta {rel.get('tag_name')} left out ({e})")
+                break
+            if not assets:
+                continue   # a pre-release of something else in the same repository
+            ahead = [a for a in assets
+                     if a.get("package_id") in stable and a.get("package_version") and stable[a["package_id"]]
+                     and version_key(a["package_version"]) > version_key(stable[a["package_id"]])]
+            if ahead:
+                beta = entry_for(rel, ahead)
+            break
+    return out, beta
 
 
 def sign(payload, key_pem_text):
@@ -414,8 +459,11 @@ def write_index(path, manifest, fingerprint, site_url):
         name = p.get("displayName") or p["id"]
         src = p.get("source_url")
         cell = f'<a href="{e(src)}">{e(name)}</a>' if src else e(name)
+        newest = e(p.get("latestTag") or "n/a")
+        if p.get("beta"):
+            newest += f' <span class="muted">(beta: {e(p["beta"]["tag_name"])})</span>'
         rows.append(f"<tr><td>{cell}</td><td>{e(cat_names.get(p['category'], 'Other'))}</td>"
-                    f"<td>{e(p.get('latestTag') or 'n/a')}</td></tr>")
+                    f"<td>{newest}</td></tr>")
     byline = "Tizen apps by " + e(repo["maintainer"])
     if repo.get("homepage"):
         byline += f' · <a href="{e(repo["homepage"])}">{e(repo["homepage"])}</a>'
@@ -467,11 +515,13 @@ def main(argv=None):
             entry = {k: v for k, v in p.items() if k not in GENERATOR_ONLY}
             try:
                 entry["url"] = releases_api_url(p["url"])
-                releases = resolve_provider(p, prev_by_url, scanner, pkginfo, workdir, icons)
+                releases, beta = resolve_provider(p, prev_by_url, scanner, pkginfo, workdir, icons)
                 if not releases:
                     warn(f"{p['id']}: no release with a .wgt/.tpk asset; left out")
                     continue
                 entry.update(ok=True, latestTag=releases[0]["tag_name"], releases=releases)
+                if beta:
+                    entry["beta"] = beta
             except Exception as e:
                 old = prev_by_provider.get(p["id"])
                 if not old or not old.get("releases"):
@@ -480,7 +530,9 @@ def main(argv=None):
                 warn(f"{p['id']}: {e}; keeping the previously published releases")
                 kept = [dict(r, assets=[icons.keep(x) if icons else without_icon(x) for x in r.get("assets", [])]) for r in old["releases"]]
                 entry.update(ok=False, latestTag=old.get("latestTag", ""), releases=kept)
-            for r in entry["releases"]:
+                if isinstance(old.get("beta"), dict) and p.get("beta") is not False and not p.get("prerelease"):
+                    entry["beta"] = dict(old["beta"], assets=[icons.keep(x) if icons else without_icon(x) for x in old["beta"].get("assets", [])])
+            for r in entry["releases"] + ([entry["beta"]] if "beta" in entry else []):
                 for k in [k for k, v in r.items() if v is None]:
                     del r[k]
             providers.append(entry)
@@ -517,7 +569,8 @@ def main(argv=None):
         write_index(os.path.join(a.out, "index.html"), manifest, fp, a.site_url)
     files = sum(len(r["assets"]) for p in providers for r in p["releases"])
     with_icon = sum("icon" in x for p in providers for r in p["releases"] for x in r["assets"])
-    print(f"signed {len(providers)} providers, {files} files, {with_icon} with an icon -> {paths['repository.json.signed']}")
+    betas = sum("beta" in p for p in providers)
+    print(f"signed {len(providers)} providers, {files} files, {with_icon} with an icon, {betas} with a beta -> {paths['repository.json.signed']}")
     print(f"key fingerprint: {fp}")
     return 0
 

@@ -318,6 +318,10 @@ Your app should:
 > lists them in their own collapsed 18+ section instead of under a category. Keep the `name` and `description`
 > plain: they are the only thing shown before the user opts in.
 
+> 🧪 **Beta versions** need no extra manifest. Mark a GitHub release as a pre-release and raise the version in the
+> package: it ships next to the stable version, and Apps2Samsung offers it to users who turn on **Show beta versions**.
+> An app built from source names a `beta_branch` instead. See [Beta versions](packages/README.md#-beta-versions).
+
 > ⚠️ **Important:**  
 > We can only include applications whose author allows redistribution, see [What we accept](packages/README.md#-what-we-accept).  
 > Please make sure you have the legal right to redistribute any software you contribute.
@@ -357,7 +361,8 @@ You can offer it yourself. Two ways, both without a terminal:
   **[Apps2Samsung/repository-template](https://github.com/Apps2Samsung/repository-template)**: click
   *Use this template*, turn on Pages, make your key at
   [apps2samsung.com/repository-key](https://apps2samsung.com/repository-key/) and add your apps with a
-  form. About five minutes, all clicking. Your apps show with their own icons, taken from each package. A finished one:
+  form. About five minutes, all clicking. Your apps show with their own icons, taken from each package, and a
+  release you mark as a pre-release is offered as the app's beta. A finished one:
   [Apps2Samsung/repository-example](https://github.com/Apps2Samsung/repository-example). The format is
   in [`docs/repositories.md`](docs/repositories.md).
 
