@@ -105,8 +105,8 @@ left out, never empty, when the package doesn't carry them.
 
 ### Beta versions
 
-When an app's newest prerelease is newer than its stable release, the bundle carries that prerelease
-too and the file's entry says so:
+When an app has a prerelease with a higher version than its stable release, the bundle carries that
+prerelease too and the file's entry says so:
 
 ```json
 {
@@ -127,12 +127,12 @@ too and the file's entry says so:
 |-------|:------------:|---------|
 | `file` | ✅ | The beta's file name in the release: always the entry's `file` plus `.beta`. It is a normal `.wgt` / `.tpk` package under another name, and it is **not** listed in `apps`. |
 | `sha256` | ✅ | SHA-256 of the beta file, 64 lowercase hex. Install it only when its bytes hash to this. |
-| `version`, `app_id`, `package_id`, `required_version` | | As on the entry, read from the beta package itself. The ids are normally the stable file's, so the beta installs over the stable version and back. |
+| `version` | ✅ | The version in the beta package. Always higher than the entry's `version`. |
+| `app_id`, `package_id`, `required_version` | | As on the entry, read from the beta package itself. The ids are normally the stable file's, so the beta installs over the stable version and back. |
 
 A client **must not** offer a beta unless the user asked for beta versions, and the stable file stays the
-default choice. "Newer" is by release date, so `beta.version` can be equal to `version` when the developer
-did not raise it. Everything else on the entry (name, flags, `cert_level`, `user_settings`) applies to the
-beta as well. The block is gone again as soon as a stable release overtakes the prerelease.
+default choice. Everything else on the entry (name, flags, `cert_level`, `user_settings`) applies to the
+beta as well. The block is gone again as soon as a stable release catches up with the prerelease.
 
 The name does not end in `.wgt` or `.tpk` on purpose: a client that lists the release's package files by
 extension never sees a beta it does not know about. Save it under a package extension before installing

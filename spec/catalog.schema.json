@@ -75,7 +75,7 @@
         "beta": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["file", "sha256"],
+          "required": ["file", "sha256", "version"],
           "properties": {
             "file": { "type": "string", "pattern": "^[^/\\\\\\s][^/\\\\]*\\.(wgt|tpk)\\.beta$", "description": "The beta's file name in the release: this entry's file plus .beta. Not listed in apps." },
             "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the beta file." },
@@ -84,7 +84,7 @@
             "package_id": { "$ref": "#/$defs/id" },
             "required_version": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)*$" }
           },
-          "description": "A beta of this file: the app's newest prerelease, newer than the version in file. Offered only to users who ask for betas."
+          "description": "A beta of this file: the app's newest prerelease, with a higher version than this file's. Offered only to users who ask for betas."
         },
         "preview_image": { "$ref": "#/$defs/httpsUrl" },
         "user_settings": {

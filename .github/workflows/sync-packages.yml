@@ -132,7 +132,10 @@ jobs:
 
           # --- Release-based repos (track latest tag) ---
           # Also the beta (issue #313): the newest prerelease published after the
-          # stable release that has one of the package's assets. It ships beside
+          # stable release that has one of the package's assets. Whether it really
+          # is a beta is decided once it is downloaded: build-catalog.sh only
+          # names it when its own version is higher than the stable file's, and
+          # publish-release drops it otherwise. It ships beside
           # the stable file as <output_name>.beta (Overscan.wgt.beta) and gets a
           # "beta" block in catalog.json. Not *.beta.wgt: Apps2Samsung lists
           # every .wgt/.tpk asset of the release as an app, also one catalog.json
@@ -265,15 +268,13 @@ jobs:
           # native .tpk from releases beside a web app built from source), so
           # everything per package (dirty, rebuild, config:, stale:, fallback) is
           # keyed on the id, so a missing release asset never rebuilds the web app.
-          # beta_files: the beta files a release package should have right now.
-          pkgs=$(jq -nc --slurpfile b repos-build.json --slurpfile s repos-sync.json --argjson betas "$betas" '
+          pkgs=$(jq -nc --slurpfile b repos-build.json --slurpfile s repos-sync.json '
             [ ($b[0] | to_entries[] | {id: ("build:" + .key), repo: .key, cfg: .value, overlay: (.value.overlay // ""),
-                files: [.value.output_name], beta_files: []}),
+                files: [.value.output_name]}),
               ($s[0].releases | to_entries[] | {id: ("release:" + .key), repo: .key, cfg: .value, overlay: "",
-                files: (if .value.assets then [.value.assets[].output_name] else [.value.output_name] end),
-                beta_files: [($betas[.key].assets // [])[].output_name]}),
+                files: (if .value.assets then [.value.assets[].output_name] else [.value.output_name] end)}),
               ($s[0].direct | to_entries[] | {id: ("direct:" + .key), repo: .key, cfg: .value, overlay: "",
-                files: [.value.output_name // ((.key | split("/") | last) + ".wgt")], beta_files: []}) ]')
+                files: [.value.output_name // ((.key | split("/") | last) + ".wgt")]}) ]')
 
           # Config fingerprint = compiled manifest entry + overlay files, so an
           # edited manifest rebuilds just that package. Name / description /
@@ -341,12 +342,14 @@ jobs:
             # (skipped asset, quarantined) or only has from an older version
             # (stale:<id>, see publish-release). Those never start a run on
             # their own, they just get retried whenever one happens. A missing
-            # beta file counts too.
+            # beta file does not count: it is usually one that was dropped for
+            # not being newer than the stable file, and it comes back with the
+            # next prerelease.
             rebuild=$(echo "$pkgs" | jq -c --arg dirty "$dirty" --argjson have "$prev_files" \
                 --argjson stale "$(echo "$old_state" | jq -c '[keys[] | select(startswith("stale:")) | .[6:]]')" '
               ($dirty | split("\n") | map(select(. != ""))) as $d
               | [ .[] | select((.id as $i | ($d | index($i)) or ($stale | index($i)))
-                    or any((.files + .beta_files)[]; . == null or (. as $f | $have | index($f) | not)))
+                    or any(.files[]; . == null or (. as $f | $have | index($f) | not)))
                   | .id ]')
           fi
           # Newest recent bundle that has all of a refreshed package's files,
@@ -748,8 +751,8 @@ jobs:
         # The prerelease detect-changes resolved for each refreshed release
         # package (issue #313), saved beside the stable file as
         # <file>.beta. A beta is extra: one that fails to download is
-        # left out of this bundle and retried by the next run, and it never
-        # holds back the stable file.
+        # left out until the package's next release, and it never holds back
+        # the stable file.
         env:
           REBUILD: ${{ needs.detect-changes.outputs.rebuild }}
           BETAS: ${{ needs.detect-changes.outputs.betas }}
@@ -1001,20 +1004,6 @@ jobs:
             echo "::error title=Quarantined::Dropped from this bundle after the security scan: $(ls quarantine | tr '\n' ' ')"
           fi
 
-      - name: Drop beta files without their stable file
-        # A beta is only reachable through the "beta" block of its stable file's
-        # catalog.json entry, so without that file (quarantined, dropped as a
-        # zip wrapper, not refreshed) it would ship as an asset nothing lists.
-        run: |
-          shopt -s nullglob
-          for f in final_wgts/*.beta; do
-            stable="${f%.beta}"
-            if [ ! -e "$stable" ]; then
-              echo "::warning title=Beta dropped::$(basename "$f") has no $(basename "$stable") in this bundle."
-              rm -f "$f"
-            fi
-          done
-
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -1043,6 +1032,20 @@ jobs:
         # this release to filter the app list. Only files that made the bundle,
         # plus the removed apps (packages/README.md, Retiring a package).
         run: bash scripts/build-catalog.sh packages final_wgts/catalog.json final_wgts prev/catalog.json
+
+      - name: Drop beta files the catalog does not name
+        # build-catalog.sh names a beta only when its stable file shipped and
+        # the beta's own version is higher. Anything else (same version as
+        # stable, stable file quarantined or not refreshed) would ship as an
+        # asset nothing points at.
+        run: |
+          shopt -s nullglob
+          for f in final_wgts/*.beta; do
+            if ! jq -e --arg f "$(basename "$f")" 'any(.apps[]; .beta.file == $f)' final_wgts/catalog.json >/dev/null; then
+              echo "::notice title=Beta dropped::$(basename "$f") is not newer than its stable file, or that file is not in this bundle."
+              rm -f "$f"
+            fi
+          done
 
       - name: Create and push release tag
         env:
