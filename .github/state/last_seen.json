@@ -16,7 +16,7 @@
   "build:fgl27/smarttv-twitch@master": "ca315126b2c432cab82df746c7998e29ad10ae0f",
   "build:guhcostan/retro-tv@main": "5d0cadd3724af375022d80b99b643647c845016e",
   "build:ihiqhaim/SeanimeTV-Tizen@main": "4da9288c48c6ac378d4d23212e62f983680afd3a",
-  "build:ipaifix/chouette-tv@main": "794dbef6331df08560a2ef93f95532e90bc3cbd7",
+  "build:ipaifix/chouette-tv@main": "d211a9120920308ea1cbd2bbd44a7d97c44fdef6",
   "build:jeancarlos/aerial-tizen@main": "3f80ef01b37143f37b6681009d7e72f634369181",
   "build:jellyfin/jellyfin-tizen@master": "31408c121e34e73c9f50c4e201c05e95140675df",
   "build:joseamijares/frame-dashboard@main": "8cc81feaca6fd3a14b3d799a83abba512f4ec1ad",
@@ -58,6 +58,7 @@
   "release:Nur-allhi/en-tvplayer": "v3.2.0",
   "release:NuvioMedia/NuvioTVSmart": "1.5.0",
   "release:OneLiberty/moonlight-chrome-tizen": "v1.2.1",
+  "beta:OneLiberty/moonlight-chrome-tizen": "testing-12465150096|Moonlight-Chrome.wgt.beta",
   "release:Pajuodelis/apex-tv": "v0.5.14",
   "release:PardeepChahal7/RTSP-Viewer": "v1.0.0",
   "release:PatrickSt1991/Sportlink.Club.Info.Viewer": "v1.1.0",
@@ -82,7 +83,7 @@
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:Viren070/AIOStreams": "smart-tv-v0.13.0",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.7.88",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.7.90",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
   "release:burkben/Overscan": "v1.2.5",
@@ -127,7 +128,7 @@
   "release:no-cover/wall": "1.0.0",
   "release:no-cover/youtube-dummy": "1.0.0",
   "release:numbereleven-a/TizenTube-2.4-Native": "v1.0.3",
-  "release:numbereleven-a/TizenTube-old-tizen": "v2.5.0",
+  "release:numbereleven-a/TizenTube-old-tizen": "v2.5.1",
   "release:numbereleven-a/inet-speed-old-tizen": "v1.1.1",
   "release:numbereleven-a/smarttv-twitch-old-tizen": "4.1.5",
   "release:opencream-ai/opencream-tv": "v0.1.5",
@@ -332,6 +333,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-946",
-  "stale:release:christopherklint97/streamvault": "community-946"
+  "stale:release:MrSimmo/sonance3": "community-947",
+  "stale:release:christopherklint97/streamvault": "community-947"
 }
