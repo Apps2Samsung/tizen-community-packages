@@ -132,6 +132,7 @@ one repo with the same `source`, or without a shared `group`.
 | `output_name` | string | Filename inside the bundle. Must end in `.wgt` or `.tpk`. Required for every type **except** a `release` that uses `assets[]`. |
 | `extract` | string | Only when upstream ships the package **inside a `.zip`**. Entry name or regex to pull out of the archive: see [Zip-wrapped downloads](#-zip-wrapped-downloads). |
 | `release_tag_prefix` | string | `release` only. For a monorepo that releases the Tizen build under its own tags while GitHub's "latest" points at another component (e.g. `smart-tv-v` for `smart-tv-v0.7.0`). Uses the newest stable release whose tag starts with this prefix (a prerelease only if none is stable) instead of `/releases/latest`. |
+| `beta` | boolean | `release` only. `false` keeps the package's prereleases out of the bundle: see [Beta versions](#-beta-versions). Defaults to `true`. |
 | `enabled` | boolean | `false` retires the package without deleting the file: see [Retiring a package](#-retiring-a-package). Defaults to `true`. |
 | `adult` | boolean | `true` marks an 18+ app: hidden in Apps2Samsung until the user turns on its 18+ toggle, listed in a collapsed README section: see [Adult (18+) apps](#-adult-18-apps). Defaults to `false`. |
 | `flags` | array | `["root"]`, `["closed-source"]`, `["self-updating"]` or a combination. See [What we accept](#-what-we-accept) and [Root packages](#-root-packages). |
@@ -150,6 +151,7 @@ one repo with the same `source`, or without a shared `group`.
 | `assets[]` | ✅ *(or `output_name`)* | ❌ | ❌ |
 | `extract` | ⬜ optional | ❌ | ⬜ optional |
 | `release_tag_prefix` | ⬜ optional | ❌ | ❌ |
+| `beta` | ⬜ optional | ❌ | ❌ |
 | `url` | ❌ | ❌ | ✅ required |
 | `project_path` | ❌ | ⬜ optional | ❌ |
 | `skip_npm` | ❌ | ⬜ optional | ❌ |
@@ -561,6 +563,41 @@ own SDB) must carry `"flags": ["root"]`. Before installing it, Apps2Samsung tell
 Put the Host PC IP step in the `description` too: older Apps2Samsung versions don't know the flag.
 
 ---
+
+## 🧪 Beta versions
+
+A `release` package always ships its newest **stable** release. When the repository also has a
+newer release **marked as a prerelease** on GitHub, with the same asset and a **higher version in
+its `config.xml` / `tizen-manifest.xml`** than the stable file, the sync ships that one too, as a second file beside the stable one (`Overscan.wgt.beta`), and `catalog.json` names it in a
+`beta` block on the app's entry ([format](../docs/catalog.md#beta-versions)). Apps2Samsung offers it
+only to users who turn on **Show beta versions**; everyone else sees the stable version, as before.
+
+Nothing to configure: mark the GitHub release as a prerelease, raise the version in the package, and
+it is picked up. Once a stable release catches up the beta is gone again. Details:
+
+- A prerelease whose package has the same version as the stable one is not a beta: the TV could not
+  tell the two apart.
+
+- The prerelease's assets are matched like the stable ones: each `assets[].match`, or, with a single
+  `output_name`, the first asset with the same extension as the stable release's file. A prerelease
+  without a matching asset is skipped and the one before it is tried.
+- With `release_tag_prefix`, only prereleases under that prefix count.
+- The beta goes through the same security scan. A beta that is quarantined or fails to download is
+  left out until the next release; the stable file is not affected.
+- A repository with **no stable release at all** keeps working as before: its newest prerelease is
+  the normal version, and there is no beta.
+
+To keep prereleases out of the bundle (nightly builds nobody should install, for example):
+
+```json
+{
+  "source": "release",
+  "beta": false,
+  ...
+}
+```
+
+`build` and `direct` packages have no beta.
 
 ## 🔏 Partner certificate
 

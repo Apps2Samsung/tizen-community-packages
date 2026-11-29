@@ -4,7 +4,7 @@ on:
   schedule:
     # Every two hours, at an odd minute: GitHub delays schedules that fire on
     # the hour. A run that finds nothing new only costs the detect-changes
-    # job (about a minute and ~160 API calls on the 1000/hour repo budget),
+    # job (about a minute and ~280 API calls on the 1000/hour repo budget),
     # so an upstream release lands in a bundle within two hours instead of
     # the next night.
     - cron: '23 */2 * * *'
@@ -61,6 +61,9 @@ jobs:
       # {repo: {tag, files}}: the recent bundle that can stand in for a
       # refreshed package when its refresh comes up short.
       fallback: ${{ steps.check.outputs.fallback }}
+      # {repo: {tag, assets: [{url, output_name, extract}]}}: the beta of each
+      # release package that has one (issue #313).
+      betas: ${{ steps.check.outputs.betas }}
       prev_tag: ${{ steps.check.outputs.prev_tag }}
       matrix: ${{ steps.check.outputs.matrix }}
       build_count: ${{ steps.check.outputs.build_count }}
@@ -128,31 +131,110 @@ jobs:
           done < <(jq -c 'to_entries[]' repos-build.json)
 
           # --- Release-based repos (track latest tag) ---
+          # Also the beta (issue #313): the newest prerelease published after the
+          # stable release that has one of the package's assets. Whether it really
+          # is a beta is decided once it is downloaded: build-catalog.sh only
+          # names it when its own version is higher than the stable file's, and
+          # publish-release drops it otherwise. It ships beside
+          # the stable file as <output_name>.beta (Overscan.wgt.beta) and gets a
+          # "beta" block in catalog.json. Not *.beta.wgt: Apps2Samsung lists
+          # every .wgt/.tpk asset of the release as an app, also one catalog.json
+          # does not name, so a client without beta support has to not see the
+          # file at all. Without a stable release the prerelease is the normal
+          # version, as before, and there is no beta.
+          betas='{}'
           while IFS= read -r entry; do
             repo=$(echo "$entry" | jq -r '.key')
             prefix=$(echo "$entry" | jq -r '.value.release_tag_prefix // empty')
+            list=""     # the release list, when this package needed it
+            stable=""   # the stable release, when the package has one
             if [ -n "$prefix" ]; then
               # Monorepo: the Tizen build has its own tags, /releases/latest belongs to another component.
-              json=$(api "https://api.github.com/repos/$repo/releases?per_page=100" 2>/dev/null || echo '[]')
-              tag=$(echo "$json" | jq -r --arg p "$prefix" '[.[] | select(.draft==false and (.tag_name | startswith($p)))] | (map(select(.prerelease==false))[0] // .[0]) | .tag_name // empty')
+              list=$(api "https://api.github.com/repos/$repo/releases?per_page=100" 2>/dev/null || echo '')
+              tag=$(echo "$list" | jq -r --arg p "$prefix" '[.[] | select(.draft==false and (.tag_name | startswith($p)))] | (map(select(.prerelease==false))[0] // .[0]) | .tag_name // empty')
+              stable=$(echo "$list" | jq -c --arg p "$prefix" '[.[] | select(.draft==false and .prerelease==false and (.tag_name | startswith($p)))][0] // empty')
             else
               json=$(api "https://api.github.com/repos/$repo/releases/latest" 2>/dev/null || echo '')
               tag=$(echo "$json" | jq -r '.tag_name // empty')
               if [ -z "$tag" ]; then
-                json=$(api "https://api.github.com/repos/$repo/releases?per_page=20" 2>/dev/null || echo '[]')
-                tag=$(echo "$json" | jq -r '[.[] | select(.prerelease==true and .draft==false)][0].tag_name // empty')
+                list=$(api "https://api.github.com/repos/$repo/releases?per_page=20" 2>/dev/null || echo '')
+                tag=$(echo "$list" | jq -r '[.[] | select(.prerelease==true and .draft==false)][0].tag_name // empty')
+              else
+                stable="$json"
               fi
             fi
+            beta_key="beta:$repo"
+            old_beta=$(echo "$old_state" | jq -r --arg k "$beta_key" '.[$k] // empty')
             if [ -z "$tag" ]; then
               echo "WARN: no releases for $repo - keeping previous state"
               prev=$(echo "$old_state" | jq -r --arg k "release:$repo" '.[$k] // empty')
               [ -n "$prev" ] && tag="$prev" || continue
+              # Nothing is known about the releases right now, so the beta stays as it was too.
+              [ -z "$old_beta" ] || new_state=$(echo "$new_state" | jq --arg k "$beta_key" --arg v "$old_beta" '. + {($k): $v}')
+              old_beta=""
+              stable=""
             fi
             key="release:$repo"
             new_state=$(echo "$new_state" | jq --arg k "$key" --arg v "$tag" '. + {($k): $v}')
             old_val=$(echo "$old_state" | jq -r --arg k "$key" '.[$k] // empty')
             if [ "$old_val" != "$tag" ]; then
               summary="${summary}"$'\n'"- release $repo -> $tag"
+              has_changes="true"
+              dirty="${dirty}release:$repo"$'\n'
+            fi
+
+            # The beta. State value: "<tag>|<its files>", so assets that upstream
+            # attaches to the prerelease later are picked up as a change.
+            beta_val="$old_beta"
+            if [ -z "$stable" ] || [ "$(echo "$entry" | jq -r '.value.beta')" = "false" ]; then
+              beta_val=""
+            else
+              [ -n "$list" ] || list=$(api "https://api.github.com/repos/$repo/releases?per_page=20" 2>/dev/null || echo '')
+              # A failed list call keeps the previous value: the beta is unknown, not gone.
+              if echo "$list" | jq -e 'type == "array"' >/dev/null 2>&1; then
+                # With assets[]: each asset by its own match, exact name before regex,
+                # like the stable download. With a single output_name the stable
+                # download takes the release's first asset; a prerelease can belong
+                # to another component, so here it has to be the first asset with
+                # the same extension as the stable one.
+                beta=$(echo "$list" | jq -c --argjson cfg "$(echo "$entry" | jq -c '.value')" --arg p "$prefix" \
+                    --arg since "$(echo "$stable" | jq -r '.published_at // empty')" \
+                    --arg ext "$(echo "$stable" | jq -r '[(.assets // [])[] | select(.browser_download_url)][0].name // "" | ascii_downcase | capture("(?<e>[.][a-z0-9]+)$").e // ""')" '
+                  def beta_name: . + ".beta";
+                  def hit($assets; $m): ([$assets[] | select(.name == $m)][0])
+                                        // ([$assets[] | select(.name | try test($m) catch false)][0]);
+                  def picks($rel):
+                    ($rel.assets // []) as $assets
+                    | if $cfg.assets then
+                        [ $cfg.assets[] | . as $a | hit($assets; $a.match) as $h | select($h != null)
+                          | {url: $h.browser_download_url, output_name: ($a.output_name | beta_name), extract: ($a.extract // "")} ]
+                      else
+                        [ ([$assets[] | select($ext != "" and (.name | ascii_downcase | endswith($ext)))][0]) as $h | select($h != null)
+                          | {url: $h.browser_download_url, output_name: ($cfg.output_name | beta_name), extract: ($cfg.extract // "")} ]
+                      end;
+                  if $since == "" then empty else
+                    [ .[] | select(.draft == false and .prerelease == true and (.tag_name | startswith($p))
+                                   and ((.published_at // "") > $since)) ]
+                    | sort_by(.published_at) | reverse
+                    | map({tag: .tag_name, assets: picks(.)} | select(.assets | length > 0)) | .[0] // empty
+                  end' 2>/dev/null || true)
+                if [ -n "$beta" ]; then
+                  betas=$(echo "$betas" | jq -c --arg k "$repo" --argjson v "$beta" '. + {($k): $v}')
+                  beta_val=$(echo "$beta" | jq -r '.tag + "|" + ([.assets[].output_name] | join(","))')
+                else
+                  beta_val=""
+                fi
+              else
+                echo "WARN: could not list releases for $repo - keeping its beta as it was"
+              fi
+            fi
+            [ -z "$beta_val" ] || new_state=$(echo "$new_state" | jq --arg k "$beta_key" --arg v "$beta_val" '. + {($k): $v}')
+            if [ "$old_beta" != "$beta_val" ]; then
+              if [ -n "$beta_val" ]; then
+                summary="${summary}"$'\n'"- beta $repo -> ${beta_val%%|*}"
+              else
+                summary="${summary}"$'\n'"- beta $repo ended"
+              fi
               has_changes="true"
               dirty="${dirty}release:$repo"$'\n'
             fi
@@ -259,7 +341,10 @@ jobs:
             # Changed packages, plus any whose files the previous bundle lacks
             # (skipped asset, quarantined) or only has from an older version
             # (stale:<id>, see publish-release). Those never start a run on
-            # their own, they just get retried whenever one happens.
+            # their own, they just get retried whenever one happens. A missing
+            # beta file does not count: it is usually one that was dropped for
+            # not being newer than the stable file, and it comes back with the
+            # next prerelease.
             rebuild=$(echo "$pkgs" | jq -c --arg dirty "$dirty" --argjson have "$prev_files" \
                 --argjson stale "$(echo "$old_state" | jq -c '[keys[] | select(startswith("stale:")) | .[6:]]')" '
               ($dirty | split("\n") | map(select(. != ""))) as $d
@@ -273,8 +358,11 @@ jobs:
             [.[] | select(.id as $x | $r | index($x)) | . as $p
              | ([$bundles[] | select(. as $b | all($p.files[]; . as $f | $b.files | index($f)))][0].tag) as $tag
              | select($tag) | {key: .id, value: {tag: $tag, files: .files}}] | from_entries')
-          carry=$(echo "$pkgs" | jq -c --argjson r "$rebuild" \
-            '[.[] | select(.id as $x | $r | index($x) | not) | .files[]] | unique')
+          # A package that is not refreshed keeps its beta too: whatever
+          # <file>.beta the previous bundle has beside its files.
+          carry=$(echo "$pkgs" | jq -c --argjson r "$rebuild" --argjson have "$prev_files" '
+            [.[] | select(.id as $x | $r | index($x) | not) | .files[]
+             | ., (select(. != null) | . + ".beta" | select(. as $f | $have | index($f)))] | unique')
           matrix=$(jq -c --argjson r "$rebuild" \
             '{include: [to_entries[] | select(("build:" + .key) as $k | $r | index($k)) | {
               repo: .key,
@@ -309,6 +397,7 @@ jobs:
             echo "rebuild=$rebuild"
             echo "carry=$carry"
             echo "fallback=$fallback"
+            echo "betas=$betas"
             echo "prev_tag=$prev_tag"
             echo "matrix=$matrix"
             echo "build_count=$build_count"
@@ -658,6 +747,27 @@ jobs:
             echo "::warning title=Some packages skipped::The sync completed but skipped:${SKIPPED}"
           fi
 
+      - name: Download beta WGTs
+        # The prerelease detect-changes resolved for each refreshed release
+        # package (issue #313), saved beside the stable file as
+        # <file>.beta. A beta is extra: one that fails to download is
+        # left out until the package's next release, and it never holds back
+        # the stable file.
+        env:
+          REBUILD: ${{ needs.detect-changes.outputs.rebuild }}
+          BETAS: ${{ needs.detect-changes.outputs.betas }}
+        run: |
+          [ -n "$BETAS" ] || BETAS='{}'
+          echo "$BETAS" | jq -r --argjson r "$REBUILD" '
+              to_entries[] | select(("release:" + .key) as $k | $r | index($k))
+              | .key as $repo | .value.tag as $tag | .value.assets[] | [$repo, $tag, .url, .output_name, .extract] | @tsv' |
+          while IFS=$'\t' read -r repo tag url outname extract; do
+            [ -n "$url" ] || continue
+            echo "Downloading beta $tag of $repo: $url -> external_wgts/$outname"
+            bash scripts/fetch-asset.sh "external_wgts/$outname" "$url" || continue
+            bash scripts/unwrap-zip.sh "external_wgts/$outname" "$extract"
+          done
+
       - name: Download direct WGT URLs
         if: ${{ steps.config.outputs.config != '' }}
         env:
@@ -829,6 +939,7 @@ jobs:
           cp built/**/*.wgt final_wgts/ 2>/dev/null || true
           cp external/*.wgt final_wgts/ 2>/dev/null || true
           cp external/*.tpk final_wgts/ 2>/dev/null || true
+          cp external/*.beta final_wgts/ 2>/dev/null || true
 
           # A .wgt is itself a zip, so a zip *wrapping* a .wgt copies in here
           # unnoticed and ships an uninstallable file. Drop those rather than
@@ -837,9 +948,9 @@ jobs:
           # it carries a stray .wgt (Simple TV Player ships its previous build
           # inside); that one ships as-is.
           command -v unzip >/dev/null || sudo apt-get install -y unzip
-          for f in final_wgts/*.wgt final_wgts/*.tpk; do
+          for f in final_wgts/*.wgt final_wgts/*.tpk final_wgts/*.beta; do
             [ -e "$f" ] || continue
-            case "$f" in *.tpk) manifest=tizen-manifest.xml ;; *) manifest=config.xml ;; esac
+            case "${f%.beta}" in *.tpk) manifest=tizen-manifest.xml ;; *) manifest=config.xml ;; esac
             entries=$(unzip -Z1 "$f" 2>/dev/null || true)
             has_manifest=false
             echo "$entries" | grep -qx "$manifest" && has_manifest=true
@@ -922,6 +1033,20 @@ jobs:
         # plus the removed apps (packages/README.md, Retiring a package).
         run: bash scripts/build-catalog.sh packages final_wgts/catalog.json final_wgts prev/catalog.json
 
+      - name: Drop beta files the catalog does not name
+        # build-catalog.sh names a beta only when its stable file shipped and
+        # the beta's own version is higher. Anything else (same version as
+        # stable, stable file quarantined or not refreshed) would ship as an
+        # asset nothing points at.
+        run: |
+          shopt -s nullglob
+          for f in final_wgts/*.beta; do
+            if ! jq -e --arg f "$(basename "$f")" 'any(.apps[]; .beta.file == $f)' final_wgts/catalog.json >/dev/null; then
+              echo "::notice title=Beta dropped::$(basename "$f") is not newer than its stable file, or that file is not in this bundle."
+              rm -f "$f"
+            fi
+          done
+
       - name: Create and push release tag
         env:
           TAG: "community-${{ github.run_number }}"
@@ -944,6 +1069,7 @@ jobs:
           files: |
             final_wgts/*.wgt
             final_wgts/*.tpk
+            final_wgts/*.beta
             final_wgts/catalog.json
             final_wgts/scan-report.md
             final_wgts/scan.json
