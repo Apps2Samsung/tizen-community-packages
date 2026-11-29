@@ -1,6 +1,6 @@
 {
   "name": "OpenIPTV",
-  "description": "Privacy focused IPTV player for Samsung Tizen TVs with extended M3U playlists, favourites and search.",
+  "description": "OpenIPTV supports M3U playlists and Xtream Codes accounts on Samsung Tizen TVs. Browse live TV, movies and series with favourites, search and Continue watching. No channels are included.",
   "category": "iptv",
   "repo": "shayanline/OpenIPTV",
   "source": "release",
