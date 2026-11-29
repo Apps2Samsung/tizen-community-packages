@@ -1,10 +1,16 @@
 {
   "name": "AniLiberty",
   "description": "Unofficial AniLibria anime client for Samsung Tizen TV.",
+  "category": "streaming",
   "repo": "CoreDip/anilibria-tizen-wgt",
+  "enabled": false,
+  "removed": {"reason": "unlicensed-service"},
   "source": "release",
   "branch": "main",
   "assets": [
-    { "match": "\\.wgt$", "output_name": "AniLiberty.wgt" }
+    {
+      "match": "\\.wgt$",
+      "output_name": "AniLiberty.wgt"
+    }
   ]
 }

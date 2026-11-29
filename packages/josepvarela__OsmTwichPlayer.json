@@ -1,0 +1,16 @@
+{
+  "name": "OsmTwich",
+  "description": "Twitch Player with 7TV, BTTV & FFZ emotes for Samsung Smart TVs with Tizen OS.",
+  "category": "streaming",
+  "repo": "josepvarela/OsmTwichPlayer",
+  "preview_image": "https://raw.githubusercontent.com/josepvarela/OsmTwichPlayer/refs/heads/main/screenshots/01-featured-streams.png",
+  "repo_label": "OsmTwichPlayer",
+  "source": "release",
+  "branch": "release",
+  "assets": [
+    {
+      "match": "^OsmTwich[.]wgt$",
+      "output_name": "OsmTwich.wgt"
+    }
+  ]
+}
