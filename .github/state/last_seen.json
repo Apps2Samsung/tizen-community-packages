@@ -34,6 +34,7 @@
   "build:xtantaudio/unifi-cameras-on-tizen@main": "2f7f8c09f0476b88cbccf88f3fecd0bc6c7b84d3",
   "build:zephy-lee/velovistrix-tizen@main": "d13667833b1896c1eef5ce78b92307387476d172",
   "build:zonya/sendspin-cinema-tizen@main": "0eabc155e1dd37f9baa30ea2c688100537f5fd78",
+  "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.32",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.18.2",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
@@ -63,7 +64,7 @@
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.37.10-20261128-1216",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.37.11-20261129-0855",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.17.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.4",
@@ -81,7 +82,7 @@
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:Viren070/AIOStreams": "smart-tv-v0.13.0",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.7.86",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.7.88",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
   "release:burkben/Overscan": "v1.2.5",
@@ -199,6 +200,7 @@
   "config:build:xtantaudio/unifi-cameras-on-tizen": "cfb5e6dfbf2a9a6b",
   "config:build:zephy-lee/velovistrix-tizen": "4e3ceacfaa2b73c0",
   "config:build:zonya/sendspin-cinema-tizen": "3efa98eaaff465d0",
+  "config:release:3n9/DirigeraTizenJS": "5ea5d4501978c6d3",
   "config:release:AdvaithAvinash/AniUltimatium": "a605f338e42cad56",
   "config:release:AdvaithAvinash/UltimatiumTube": "48c95312ee93d517",
   "config:release:Apps2Samsung/ReolinkViewer": "672a43145290e432",
@@ -330,6 +332,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-943",
-  "stale:release:christopherklint97/streamvault": "community-943"
+  "stale:release:MrSimmo/sonance3": "community-946",
+  "stale:release:christopherklint97/streamvault": "community-946"
 }
