@@ -104,30 +104,44 @@ jobs:
           }
 
           # --- Built-from-source repos (track branch HEAD) ---
+          # A package with beta_branch (issue #313) is built a second time from
+          # that branch, as <output_name>.beta. Its HEAD is tracked under
+          # betabuild:<repo>@<branch>, and a new commit there refreshes the whole
+          # package, like one on its main branch. Whether the result is offered as
+          # a beta is the same rule as for a prerelease: build-catalog.sh names
+          # it only when its version is higher than the stable build's.
+          head_sha() {   # <repo> <branch> <host>
+            if [ "$3" = "gitlab" ]; then
+              # GitLab: project id is the URL-encoded "owner%2Frepo" path.
+              curl -fsSL "https://gitlab.com/api/v4/projects/$(printf '%s' "$1" | sed 's|/|%2F|g')/repository/branches/$2" 2>/dev/null | jq -r '.commit.id // empty'
+            else
+              api "https://api.github.com/repos/$1/commits/$2" 2>/dev/null | jq -r '.sha // empty'
+            fi
+          }
           while IFS= read -r entry; do
             repo=$(echo "$entry" | jq -r '.key')
-            branch=$(echo "$entry" | jq -r '.value.branch')
             host=$(echo "$entry" | jq -r '.value.host // "github"')
-            if [ "$host" = "gitlab" ]; then
-              # GitLab: project id is the URL-encoded "owner%2Frepo" path.
-              gl_id=$(printf '%s' "$repo" | sed 's|/|%2F|g')
-              sha=$(curl -fsSL "https://gitlab.com/api/v4/projects/$gl_id/repository/branches/$branch" 2>/dev/null | jq -r '.commit.id // empty')
-            else
-              sha=$(api "https://api.github.com/repos/$repo/commits/$branch" 2>/dev/null | jq -r '.sha // empty')
-            fi
-            if [ -z "$sha" ]; then
-              echo "WARN: could not fetch HEAD for $repo@$branch - keeping previous state"
-              prev=$(echo "$old_state" | jq -r --arg k "build:$repo@$branch" '.[$k] // empty')
-              [ -n "$prev" ] && sha="$prev" || continue
-            fi
-            key="build:$repo@$branch"
-            new_state=$(echo "$new_state" | jq --arg k "$key" --arg v "$sha" '. + {($k): $v}')
-            old_val=$(echo "$old_state" | jq -r --arg k "$key" '.[$k] // empty')
-            if [ "$old_val" != "$sha" ]; then
-              summary="${summary}"$'\n'"- build $repo ($branch) -> ${sha:0:7}"
-              has_changes="true"
-              dirty="${dirty}build:$repo"$'\n'
-            fi
+            while IFS=$'\t' read -r kind branch; do
+              [ -n "$branch" ] || continue
+              sha=$(head_sha "$repo" "$branch" "$host" || true)
+              if [ -z "$sha" ]; then
+                echo "WARN: could not fetch HEAD for $repo@$branch - keeping previous state"
+                prev=$(echo "$old_state" | jq -r --arg k "$kind:$repo@$branch" '.[$k] // empty')
+                [ -n "$prev" ] && sha="$prev" || continue
+              fi
+              key="$kind:$repo@$branch"
+              new_state=$(echo "$new_state" | jq --arg k "$key" --arg v "$sha" '. + {($k): $v}')
+              old_val=$(echo "$old_state" | jq -r --arg k "$key" '.[$k] // empty')
+              if [ "$old_val" != "$sha" ]; then
+                if [ "$kind" = "build" ]; then
+                  summary="${summary}"$'\n'"- build $repo ($branch) -> ${sha:0:7}"
+                else
+                  summary="${summary}"$'\n'"- beta build $repo ($branch) -> ${sha:0:7}"
+                fi
+                has_changes="true"
+                dirty="${dirty}build:$repo"$'\n'
+              fi
+            done < <(echo "$entry" | jq -r '.value | ["build", .branch], ["betabuild", (.beta_branch // "")] | @tsv')
           done < <(jq -c 'to_entries[]' repos-build.json)
 
           # --- Release-based repos (track latest tag) ---
@@ -363,6 +377,7 @@ jobs:
           carry=$(echo "$pkgs" | jq -c --argjson r "$rebuild" --argjson have "$prev_files" '
             [.[] | select(.id as $x | $r | index($x) | not) | .files[]
              | ., (select(. != null) | . + ".beta" | select(. as $f | $have | index($f)))] | unique')
+          # One leg per package, and a second one for its beta_branch.
           matrix=$(jq -c --argjson r "$rebuild" \
             '{include: [to_entries[] | select(("build:" + .key) as $k | $r | index($k)) | {
               repo: .key,
@@ -374,8 +389,12 @@ jobs:
               skip_npm: (.value.skip_npm // false),
               pre_build: (.value.pre_build // ""),
               overlay: (.value.overlay // ""),
-              host: (.value.host // "github")
-            }]}' repos-build.json)
+              host: (.value.host // "github"),
+              beta: false
+            } as $leg | $leg,
+              (select(.value.beta_branch and ($leg.output_name != ""))
+               | $leg + {repo_id: ($leg.repo_id + "-beta"), branch: .value.beta_branch,
+                         output_name: ($leg.output_name + ".beta"), beta: true})]}' repos-build.json)
           build_count=$(echo "$matrix" | jq '.include | length')
 
           echo "$new_state" | jq '.' > new_last_seen.json
@@ -849,13 +868,15 @@ jobs:
           [ -n "$MATRIX" ] || MATRIX='{"include":[]}'
           total=0; failed=0
           while IFS=$'\t' read -r repo repo_id; do
+            # A beta build is extra: when it fails the app just has no beta.
+            case "$repo_id" in *-beta) ls "built/built-wgts-$repo_id"/* >/dev/null 2>&1 || echo "::warning title=Beta build failed::$repo did not build. See its tizen-build leg; the app ships without a beta."; continue ;; esac
             total=$((total + 1))
             if ! ls "built/built-wgts-$repo_id"/* >/dev/null 2>&1; then
               failed=$((failed + 1))
               echo "::warning title=Build failed::$repo did not build. See its tizen-build leg; the previous version is kept when there is one."
               echo "- \`$repo\` did not build" >> "$GITHUB_STEP_SUMMARY"
             fi
-          done < <(echo "$MATRIX" | jq -r '.include[]? | [.repo, .repo_id] | @tsv')
+          done < <(echo "$MATRIX" | jq -r '.include[]? | [(.repo + (if .beta then " (beta, branch " + .branch + ")" else "" end)), .repo_id] | @tsv')
           echo "$failed of $total build legs failed"
           if [ "$total" -gt 1 ] && [ "$failed" -eq "$total" ]; then
             echo "::error::All $total build legs failed. This is not one bad upstream: check the Tizen SDK and signing steps."
@@ -937,6 +958,7 @@ jobs:
           cp carried/* final_wgts/ 2>/dev/null || true
           cp fallback/* final_wgts/ 2>/dev/null || true
           cp built/**/*.wgt final_wgts/ 2>/dev/null || true
+          cp built/*/*.beta final_wgts/ 2>/dev/null || true
           cp external/*.wgt final_wgts/ 2>/dev/null || true
           cp external/*.tpk final_wgts/ 2>/dev/null || true
           cp external/*.beta final_wgts/ 2>/dev/null || true

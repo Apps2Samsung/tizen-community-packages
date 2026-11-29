@@ -106,7 +106,8 @@ left out, never empty, when the package doesn't carry them.
 ### Beta versions
 
 When an app has a prerelease with a higher version than its stable release, the bundle carries that
-prerelease too and the file's entry says so:
+prerelease too and the file's entry says so. For an app that is built from source it is a build of the
+branch its developer named as the beta.
 
 ```json
 {

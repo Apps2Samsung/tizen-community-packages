@@ -49,6 +49,7 @@
       "description": "build = compiled from source with Tizen Studio; release = prebuilt .wgt from GitHub Releases; direct = downloaded from a fixed URL."
     },
     "branch": { "type": "string", "minLength": 1, "description": "build/release only." },
+    "beta_branch": { "type": "string", "minLength": 1, "description": "build only. A second branch to build as the app's beta (e.g. \"develop\"). The build ships beside the stable file and catalog.json names it in a beta block, for users who turn on beta versions in Apps2Samsung, but only while the version in its config.xml is higher than the stable build's. Built with the same project_path, pre_build and overlay as branch. Absent means no beta." },
     "project_path": { "type": "string", "description": "build only. Subdirectory containing the Tizen web project. Defaults to \".\"." },
     "skip_npm": { "type": "boolean", "description": "build only." },
     "pre_build": { "type": "string", "description": "build only. Shell command run before packaging." },
@@ -185,7 +186,7 @@
       "if": { "required": ["source"], "properties": { "source": { "const": "release" } } },
       "then": {
         "required": ["branch"],
-        "not": { "anyOf": [ { "required": ["url"] }, { "required": ["skip_npm"] }, { "required": ["pre_build"] }, { "required": ["project_path"] }, { "required": ["overlay"] }, { "required": ["host"] } ] },
+        "not": { "anyOf": [ { "required": ["url"] }, { "required": ["skip_npm"] }, { "required": ["pre_build"] }, { "required": ["project_path"] }, { "required": ["overlay"] }, { "required": ["host"] }, { "required": ["beta_branch"] } ] },
         "oneOf": [
           { "required": ["output_name"], "not": { "required": ["assets"] } },
           { "required": ["assets"], "not": { "anyOf": [ { "required": ["output_name"] }, { "required": ["extract"] } ] } }
@@ -196,7 +197,7 @@
       "if": { "required": ["source"], "properties": { "source": { "const": "direct" } } },
       "then": {
         "required": ["url", "output_name"],
-        "not": { "anyOf": [ { "required": ["branch"] }, { "required": ["assets"] }, { "required": ["skip_npm"] }, { "required": ["pre_build"] }, { "required": ["project_path"] }, { "required": ["overlay"] }, { "required": ["host"] }, { "required": ["release_tag_prefix"] }, { "required": ["beta"] } ] }
+        "not": { "anyOf": [ { "required": ["branch"] }, { "required": ["assets"] }, { "required": ["skip_npm"] }, { "required": ["pre_build"] }, { "required": ["project_path"] }, { "required": ["overlay"] }, { "required": ["host"] }, { "required": ["release_tag_prefix"] }, { "required": ["beta"] }, { "required": ["beta_branch"] } ] }
       }
     }
   ]

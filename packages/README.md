@@ -133,6 +133,7 @@ one repo with the same `source`, or without a shared `group`.
 | `extract` | string | Only when upstream ships the package **inside a `.zip`**. Entry name or regex to pull out of the archive: see [Zip-wrapped downloads](#-zip-wrapped-downloads). |
 | `release_tag_prefix` | string | `release` only. For a monorepo that releases the Tizen build under its own tags while GitHub's "latest" points at another component (e.g. `smart-tv-v` for `smart-tv-v0.7.0`). Uses the newest stable release whose tag starts with this prefix (a prerelease only if none is stable) instead of `/releases/latest`. |
 | `beta` | boolean | `release` only. `false` keeps the package's prereleases out of the bundle: see [Beta versions](#-beta-versions). Defaults to `true`. |
+| `beta_branch` | string | `build` only. A second branch that is built as the app's beta: see [Beta versions](#-beta-versions). |
 | `enabled` | boolean | `false` retires the package without deleting the file: see [Retiring a package](#-retiring-a-package). Defaults to `true`. |
 | `adult` | boolean | `true` marks an 18+ app: hidden in Apps2Samsung until the user turns on its 18+ toggle, listed in a collapsed README section: see [Adult (18+) apps](#-adult-18-apps). Defaults to `false`. |
 | `flags` | array | `["root"]`, `["closed-source"]`, `["self-updating"]` or a combination. See [What we accept](#-what-we-accept) and [Root packages](#-root-packages). |
@@ -152,6 +153,7 @@ one repo with the same `source`, or without a shared `group`.
 | `extract` | ⬜ optional | ❌ | ⬜ optional |
 | `release_tag_prefix` | ⬜ optional | ❌ | ❌ |
 | `beta` | ⬜ optional | ❌ | ❌ |
+| `beta_branch` | ❌ | ⬜ optional | ❌ |
 | `url` | ❌ | ❌ | ✅ required |
 | `project_path` | ❌ | ⬜ optional | ❌ |
 | `skip_npm` | ❌ | ⬜ optional | ❌ |
@@ -597,7 +599,26 @@ To keep prereleases out of the bundle (nightly builds nobody should install, for
 }
 ```
 
-`build` and `direct` packages have no beta.
+### Built from source
+
+A `build` package has no releases to mark, so it names the branch its beta lives on:
+
+```json
+{
+  "source": "build",
+  "branch": "main",
+  "beta_branch": "develop",
+  ...
+}
+```
+
+The sync then builds the app twice, once from each branch, with the same `project_path`, `pre_build`
+and `overlay`. The same rule applies: the `beta_branch` build is offered as a beta only while the
+version in its `config.xml` is higher than the one on `branch`, so raise it there when you start on the
+next version. A beta build that fails only costs the beta; the stable build still ships. Without
+`beta_branch` nothing extra is built.
+
+`direct` packages have no beta.
 
 ## 🔏 Partner certificate
 
