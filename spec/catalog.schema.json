@@ -72,6 +72,20 @@
           "items": { "enum": ["root", "closed-source", "self-updating"] }
         },
         "cert_level": { "const": "partner", "description": "Sign with a Partner certificate. Absent means public." },
+        "beta": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["file", "sha256"],
+          "properties": {
+            "file": { "type": "string", "pattern": "^[^/\\\\\\s][^/\\\\]*\\.(wgt|tpk)\\.beta$", "description": "The beta's file name in the release: this entry's file plus .beta. Not listed in apps." },
+            "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the beta file." },
+            "version": { "$ref": "#/$defs/line" },
+            "app_id": { "$ref": "#/$defs/id" },
+            "package_id": { "$ref": "#/$defs/id" },
+            "required_version": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)*$" }
+          },
+          "description": "A beta of this file: the app's newest prerelease, newer than the version in file. Offered only to users who ask for betas."
+        },
         "preview_image": { "$ref": "#/$defs/httpsUrl" },
         "user_settings": {
           "type": "object",

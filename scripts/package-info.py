@@ -89,7 +89,8 @@ def main():
     scanner = load_scanner()
     result = {}
     for name in sorted(os.listdir(sys.argv[1])):
-        if not name.lower().endswith((".wgt", ".tpk")):
+        # *.beta: the beta of the file it is named after (sync-packages.yml, issue #313).
+        if not name.lower().endswith((".wgt", ".tpk", ".wgt.beta", ".tpk.beta")):
             continue
         result[name] = package_info(scanner, os.path.join(sys.argv[1], name))
     json.dump(result, sys.stdout, indent=2, sort_keys=True)

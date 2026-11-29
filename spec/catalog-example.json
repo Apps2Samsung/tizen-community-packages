@@ -26,7 +26,15 @@
       "app_id": "ExmplPlyr0.ExamplePlayer",
       "package_id": "ExmplPlyr0",
       "required_version": "5.5",
-      "version": "1.2.0"
+      "version": "1.2.0",
+      "beta": {
+        "file": "ExamplePlayer.wgt.beta",
+        "sha256": "3f1b6c0e9d2a4b7c8e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4",
+        "app_id": "ExmplPlyr0.ExamplePlayer",
+        "package_id": "ExmplPlyr0",
+        "required_version": "5.5",
+        "version": "1.3.0"
+      }
     },
     {
       "file": "ExampleTool.wgt",

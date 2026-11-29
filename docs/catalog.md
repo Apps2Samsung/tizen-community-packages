@@ -98,9 +98,45 @@ from the same bundle.
 | `preview_image` | | HTTPS URL of a 16:9 screenshot. |
 | `user_settings` | | Values the user fills in before install, which are written into the package before it is signed. The shape is `user_settings` in [`packages.schema.json`](../packages.schema.json) and is explained in [User settings](../packages/README.md#%EF%B8%8F-user-settings). |
 | `moved_to` | | `{ "url", "fingerprint" }`: the app now lives in an [independent repository](repositories.md#moving-an-app-out-of-the-official-catalog). Offer users who have it installed to add that repository. |
+| `beta` | | A beta of this file, see [Beta versions](#beta-versions). |
 
 `version`, `app_id`, `package_id` and `required_version` are read from the package itself. They are
 left out, never empty, when the package doesn't carry them.
+
+### Beta versions
+
+When an app's newest prerelease is newer than its stable release, the bundle carries that prerelease
+too and the file's entry says so:
+
+```json
+{
+  "file": "ExamplePlayer.wgt",
+  "version": "1.2.0",
+  "beta": {
+    "file": "ExamplePlayer.wgt.beta",
+    "sha256": "3f1b6c0e9d2a4b7c8e5f60718293a4b5c6d7e8f9012a3b4c5d6e7f8091a2b3c4",
+    "version": "1.3.0",
+    "app_id": "ExmplPlyr0.ExamplePlayer",
+    "package_id": "ExmplPlyr0",
+    "required_version": "5.5"
+  }
+}
+```
+
+| Field | Always there | Meaning |
+|-------|:------------:|---------|
+| `file` | ✅ | The beta's file name in the release: always the entry's `file` plus `.beta`. It is a normal `.wgt` / `.tpk` package under another name, and it is **not** listed in `apps`. |
+| `sha256` | ✅ | SHA-256 of the beta file, 64 lowercase hex. Install it only when its bytes hash to this. |
+| `version`, `app_id`, `package_id`, `required_version` | | As on the entry, read from the beta package itself. The ids are normally the stable file's, so the beta installs over the stable version and back. |
+
+A client **must not** offer a beta unless the user asked for beta versions, and the stable file stays the
+default choice. "Newer" is by release date, so `beta.version` can be equal to `version` when the developer
+did not raise it. Everything else on the entry (name, flags, `cert_level`, `user_settings`) applies to the
+beta as well. The block is gone again as soon as a stable release overtakes the prerelease.
+
+The name does not end in `.wgt` or `.tpk` on purpose: a client that lists the release's package files by
+extension never sees a beta it does not know about. Save it under a package extension before installing
+when your tooling needs one.
 
 ### `removed[]`
 
@@ -132,6 +168,7 @@ break on something it doesn't know:
 | `adult` anything but `true` | Not adult. |
 | `user_settings` it can't apply | Offer the file only when every field has `"required": false` (it then works with its defaults), otherwise leave it out or point the user to Apps2Samsung. |
 | `moved_to` when it doesn't support independent repositories | Ignore it. The app stays installable from this catalog until it is retired. |
+| `beta` when it doesn't offer beta versions | Ignore it, and the `*.beta` files in the release with it. |
 
 ## The signed snapshot
 

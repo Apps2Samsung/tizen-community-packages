@@ -7,7 +7,7 @@ Without arguments it checks spec/catalog-example.json. For each file:
   - spec/catalog.schema.json (strict: every field the build writes is in it);
   - every user_settings block against properties.user_settings in packages.schema.json;
   - what a schema can't say: file names unique, every category used is a key of
-    categories, category_colors only for known categories.
+    categories, category_colors only for known categories, a beta named after its file.
 
 Only for the release's catalog.json: the copy embedded in resolved.json is Apps2Samsung's
 re-serialization (null fields left out, fields of its own added), see docs/catalog.md.
@@ -49,6 +49,9 @@ def check(catalog, schema, settings_schema):
     files = [a["file"] for a in catalog["apps"]]
     for f in sorted({f for f in files if files.count(f) > 1}):
         errors.append(f"apps: file {f!r} is listed more than once")
+    for i, app in enumerate(catalog["apps"]):
+        if "beta" in app and app["beta"]["file"] != app["file"] + ".beta":
+            errors.append(f"apps/{i} ({app['file']}): beta file {app['beta']['file']!r} is not {app['file'] + '.beta'!r}")
     cats = catalog["categories"]
     for i, app in enumerate(catalog["apps"]):
         if app["category"] not in cats:

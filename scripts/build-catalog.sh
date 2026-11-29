@@ -31,6 +31,10 @@
 # "apps" or already in "removed", matched by repo and file name; ids the "removed" block names
 # itself are added (for an app no recent release still lists). "since" is today the first time
 # a package shows up as removed.
+# "beta" ({file, sha256, version, app_id, package_id, required_version}) is added to a file's
+# entry when its beta is in shipped-dir as <file>.beta (Overscan.wgt.beta): the newest
+# prerelease of a "release" package, when that is newer than its stable release
+# (sync-packages.yml). The ids and version are read from the beta file itself.
 #
 # Usage: scripts/build-catalog.sh [packages-dir] [out-file] [shipped-dir] [prev-catalog]   (run from the repo root)
 # With shipped-dir, entries whose file is not in that directory are dropped, so
@@ -128,8 +132,16 @@ if [ -n "$SHIPPED_DIR" ]; then
   info=$(mktemp)
   python3 "$(dirname "$0")/package-info.py" "$SHIPPED_DIR" > "$info"
   jq --slurpfile info "$info" '.apps |= map(. + ($info[0][.file] // {}))' "$OUT" > "$tmp" && mv "$tmp" "$OUT"
+
+  # Betas: <file>.beta beside a shipped file.
+  sums=$(cd "$SHIPPED_DIR" && for f in *.beta; do printf '%s\t%s\n' "$f" "$(sha256sum "$f" | cut -d' ' -f1)"; done \
+           | jq -R 'split("\t") | { (.[0]): .[1] }' | jq -s 'add // {}')
+  jq --slurpfile info "$info" --argjson sums "$sums" '
+    .apps |= map((.file + ".beta") as $b
+                 | if $sums[$b] then . + { beta: ({ file: $b, sha256: $sums[$b] } + ($info[0][$b] // {})) } else . end)
+  ' "$OUT" > "$tmp" && mv "$tmp" "$OUT"
   rm -f "$info"
   echo "Manifest info for $(jq '[.apps[] | select(.version)] | length' "$OUT") of $(jq '.apps | length' "$OUT") files"
 fi
 
-echo "Wrote $OUT: $(jq '.apps | length' "$OUT") files, $(jq '[.apps[] | .group // .file] | unique | length' "$OUT") apps, $(jq '.removed | length' "$OUT") removed ($(jq '[.removed[] | select(.package_ids)] | length' "$OUT") with ids)"
+echo "Wrote $OUT: $(jq '.apps | length' "$OUT") files ($(jq '[.apps[] | select(.beta)] | length' "$OUT") with a beta), $(jq '[.apps[] | .group // .file] | unique | length' "$OUT") apps, $(jq '.removed | length' "$OUT") removed ($(jq '[.removed[] | select(.package_ids)] | length' "$OUT") with ids)"

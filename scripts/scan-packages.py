@@ -496,7 +496,9 @@ def scan_package(path):
     name = os.path.basename(path)
     result = {"file": name, "size": os.path.getsize(path), "sha256": sha256_file(path)}
     result["content_hash"] = content_hash(path) or result["sha256"]
-    kind = "tpk" if name.lower().endswith(".tpk") else "wgt"
+    # A beta file is its stable file's name plus ".beta" (Overscan.wgt.beta).
+    base = name[:-5] if name.lower().endswith(".beta") else name
+    kind = "tpk" if base.lower().endswith(".tpk") else "wgt"
     tmp = tempfile.mkdtemp(prefix="pkgscan-")
     try:
         try:
@@ -598,7 +600,7 @@ def main():
     ap.add_argument("--clamav-cache", metavar="FILE", help="JSON file of ClamAV verdicts keyed by sha256; packages already in it are not rescanned, new verdicts are added")
     args = ap.parse_args()
 
-    files = sorted(f for f in os.listdir(args.dir) if f.lower().endswith((".wgt", ".tpk")))
+    files = sorted(f for f in os.listdir(args.dir) if f.lower().endswith((".wgt", ".tpk", ".wgt.beta", ".tpk.beta")))
     results = []
     from concurrent.futures import ProcessPoolExecutor
     workers = max(1, min(len(files), os.cpu_count() or 1))
