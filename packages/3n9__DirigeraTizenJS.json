@@ -1,0 +1,16 @@
+{
+  "name": "DirigeraTizen",
+  "description": "IKEA DIRIGERA dashboard for Samsung Tizen 5.0+: lights, scenes, clock, weather and indoor sensors.",
+  "category": "home",
+  "repo": "3n9/DirigeraTizenJS",
+  "source": "release",
+  "branch": "main",
+  "cert_level": "partner",
+  "preview_image": "https://raw.githubusercontent.com/3n9/DirigeraTizenJS/main/docs/screenshots/home-midnight.webp",
+  "assets": [
+    {
+      "match": "^DirigeraJS-v.*-unsigned[.]wgt$",
+      "output_name": "DirigeraTizen.wgt"
+    }
+  ]
+}
