@@ -4,6 +4,7 @@
   "category": "games",
   "repo": "pebeto/tizen-steam-link",
   "repo_label": "pebeto",
+  "preview_image": "https://raw.githubusercontent.com/pebeto/tizen-steam-link/master/docs/images/home.png",
   "source": "release",
   "branch": "master",
   "assets": [
