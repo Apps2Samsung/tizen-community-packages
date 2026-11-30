@@ -1,0 +1,9 @@
+{
+  "name": "Calm Book",
+  "description": "Offline low-stimulation picture book for young readers on Samsung TVs: calm colours, one idea per page, pre-recorded narration with word highlighting, comprehension prompts with parent answers, and a TV-remote bookshelf.",
+  "category": "other",
+  "repo": "chekuhakim/calm-book",
+  "source": "release",
+  "branch": "main",
+  "output_name": "CalmBook.wgt"
+}
