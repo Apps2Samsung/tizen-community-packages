@@ -1,0 +1,11 @@
+{
+  "name": "Tizen2.4 Media Player",
+  "description": "Lightweight local USB media player for Samsung TVs running Tizen 2.4, with a compact bottom OSD, fast D-pad seeking, and >2 GB MKV support.",
+  "category": "media",
+  "repo": "numbereleven-a/Tizen2.4-Media-Player",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^Tizen2[.]4-Media-Player-.*[.]zip$", "extract": "^Tizen24MediaPlayer[.]wgt$", "output_name": "Tizen24MediaPlayer.wgt" }
+  ]
+}
