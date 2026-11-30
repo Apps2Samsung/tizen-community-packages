@@ -83,6 +83,7 @@
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:Viren070/AIOStreams": "smart-tv-v0.13.0",
+  "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.0",
   "release:abdok30303-coder/apl-plus-musalla": "v8.8.1",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
@@ -251,6 +252,7 @@
   "config:release:Trent407/chiaki-tizen": "6197b8269f2528f6",
   "config:release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "b0f73902b5c7cb97",
   "config:release:Viren070/AIOStreams": "7818bee21432e1ff",
+  "config:release:Zoraz01/zorofin-tizen-releases": "e145fd4b3a38d26d",
   "config:release:abdok30303-coder/apl-plus-musalla": "7ba581e256d25e66",
   "config:release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "915a854dc2a4a743",
   "config:release:brightcraft/moonlight-tizen": "4c5e01d38a504adf",
@@ -337,6 +339,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-956",
-  "stale:release:christopherklint97/streamvault": "community-956"
+  "stale:release:MrSimmo/sonance3": "community-957",
+  "stale:release:christopherklint97/streamvault": "community-957"
 }
