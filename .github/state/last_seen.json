@@ -102,7 +102,7 @@
   "release:dos-ise/freeserf-tizen": "v1.0",
   "release:dos-ise/openttd-tizen": "v15.3",
   "release:dust-7/retroarch-tizen": "v0.1.1",
-  "release:dx616b/arn0-tv": "v0.9.2",
+  "release:dx616b/arn0-tv": "v0.9.3",
   "release:dzikus/tizen-camera-pip": "v1.3.0",
   "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v2.0.3",
   "release:exzos28/reel": "v0.7.2",
@@ -113,12 +113,12 @@
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
   "release:iqui27/nuvio-native-legacy": "v2.0.8",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
-  "release:josepvarela/OsmTwichPlayer": "v3.0.4",
+  "release:josepvarela/OsmTwichPlayer": "v3.0.5",
   "release:kingflooow/floh-iptv": "v1.7.0",
   "release:kromatv/kroma": "v0.1.38",
   "release:labanmne/padthru": "v0.5.0",
   "release:mahmutisik/light-kick-tv": "v1.3.0",
-  "release:mdluex/mdluex-iptv": "v1.6.3",
+  "release:mdluex/mdluex-iptv": "v1.6.4",
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.1.7",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
@@ -339,6 +339,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-957",
-  "stale:release:christopherklint97/streamvault": "community-957"
+  "stale:release:MrSimmo/sonance3": "community-958",
+  "stale:release:christopherklint97/streamvault": "community-958"
 }
