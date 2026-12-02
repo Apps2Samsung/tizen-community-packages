@@ -615,12 +615,27 @@ jobs:
 
           echo "Building in: $(pwd)"
           "$TIZEN_PATH/tools/ide/bin/tizen" build-web
+          # build-web copies the project into .buildResult/ (minus IDE files and
+          # any *.wgt the upstream committed). Package that copy, not the project
+          # folder: the packager zips whatever folder it is given, so pointing it
+          # at the project shipped every file twice, once more under
+          # .buildResult/ (#329).
+          out="$(pwd)/.buildResult"
+          if [ ! -f "$out/config.xml" ]; then
+            echo "::error title=No build output::build-web left no config.xml in .buildResult"
+            exit 1
+          fi
           echo "Packaging..."
-          expect "$GITHUB_WORKSPACE/package.exp" "$(pwd)"
-          actual=$(ls *.wgt | head -n 1)
+          expect "$GITHUB_WORKSPACE/package.exp" "$out"
+          actual=$(ls "$out"/*.wgt | head -n 1)
+          # Guard for #329: a package must hold the app once.
+          if unzip -Z1 "$actual" | grep -q '^\.buildResult/'; then
+            echo "::error title=Duplicate app in package::$(basename "$actual") contains a .buildResult/ folder"
+            exit 1
+          fi
           desired="${{ matrix.output_name }}"
           if [ -z "$desired" ] || [ "$desired" = "null" ]; then
-            desired="$actual"
+            desired="$(basename "$actual")"
           fi
           cp "$actual" "$GITHUB_WORKSPACE/wgt_files/$desired"
       - uses: actions/upload-artifact@v4
