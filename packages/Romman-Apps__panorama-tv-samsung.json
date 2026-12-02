@@ -1,0 +1,10 @@
+{
+  "name": "Panorama TV",
+  "description": "Arabic translation of game subtitles on your Samsung TV. Works with the Panorama Video iPhone app.",
+  "category": "games",
+  "repo": "Romman-Apps/panorama-tv-samsung",
+  "source": "release",
+  "branch": "main",
+  "output_name": "panorama-tv-samsung.wgt",
+  "preview_image": "https://raw.githubusercontent.com/Romman-Apps/panorama-tv-samsung/main/docs/screenshot.png"
+}
