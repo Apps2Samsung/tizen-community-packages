@@ -1,0 +1,12 @@
+{
+  "name": "Stremio Origin",
+  "description": "Native app for Stremio addons: your own Stremio account and addons, profiles, styled subtitles, seek previews and Live TV. Hosts no media. Unofficial.",
+  "category": "streaming",
+  "repo": "stremio-origin/tizen",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^stremio-origin-tizen-.*[.]tpk$", "output_name": "Stremio-Origin.tpk" }
+  ],
+  "preview_image": "https://stremioorigin.com/assets/media/home.jpg"
+}
