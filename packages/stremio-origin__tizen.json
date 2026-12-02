@@ -8,5 +8,5 @@
   "assets": [
     { "match": "^stremio-origin-tizen-.*[.]tpk$", "output_name": "Stremio-Origin.tpk" }
   ],
-  "preview_image": "https://stremioorigin.com/assets/media/home.jpg"
+  "preview_image": "https://stremioorigin.com/assets/media/samsung-preview.jpg"
 }
