@@ -243,7 +243,7 @@
   "config:release:PatrickSt1991/tex-tizen": "b0b23ccb4631e345",
   "config:release:PelagicaApp/pelagica": "515e843b7e4229b5",
   "config:release:Prairie-Server/prairie-smarttv": "94ff0a81e902f4d7",
-  "config:release:REFFIXX/TizenTubeX": "d08dda799a114195",
+  "config:release:REFFIXX/TizenTubeX": "e993d778f451fbbf",
   "config:release:Replexo/kick-tizen": "9b367c250f6c8cf5",
   "config:release:Ricrdsson1/kodi-tizen-wasm": "2e6a286a09dec632",
   "config:release:RitwickVerma/TizenAmbilight": "76785aa38cf8e857",
@@ -307,7 +307,7 @@
   "config:release:no-cover/youtube-dummy": "a2af41c97bb88c12",
   "config:release:numbereleven-a/Tizen2.4-Media-Player": "55034440b55a570f",
   "config:release:numbereleven-a/TizenTube-2.4-Native": "bddb7fb78a066db9",
-  "config:release:numbereleven-a/TizenTube-old-tizen": "1b321f7fbcfd09c0",
+  "config:release:numbereleven-a/TizenTube-old-tizen": "f94a82ccaaf4e31a",
   "config:release:numbereleven-a/inet-speed-old-tizen": "cd7f3d487c2933e4",
   "config:release:numbereleven-a/smarttv-twitch-old-tizen": "acf1543498b54857",
   "config:release:opencream-ai/opencream-tv": "e095dc5655cc5ba0",
@@ -347,6 +347,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-966",
-  "stale:release:christopherklint97/streamvault": "community-966"
+  "stale:release:MrSimmo/sonance3": "community-967",
+  "stale:release:christopherklint97/streamvault": "community-967"
 }
