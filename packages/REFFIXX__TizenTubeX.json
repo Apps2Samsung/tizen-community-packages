@@ -2,10 +2,11 @@
   "name": "TizenTubeX",
   "description": "Ad-free, SponsorBlock-powered YouTube for Samsung Tizen TVs (fork of TizenTube) with DeArrow, 4K HDR playback controls and a self-contained Cobalt launcher.",
   "category": "streaming",
+  "group": "TizenTube",
   "repo": "REFFIXX/TizenTubeX",
   "source": "release",
   "branch": "main",
   "assets": [
-    { "match": "^TizenTubeXCobalt[.]wgt$", "output_name": "TizenTubeX.wgt" }
+    { "match": "^TizenTubeXCobalt[.]wgt$", "variant": "REFFIXX · TizenTubeX", "output_name": "TizenTubeX.wgt" }
   ]
 }

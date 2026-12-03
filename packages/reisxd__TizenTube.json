@@ -2,6 +2,8 @@
   "name": "TizenTube",
   "description": "TizenTube enhances your favourite streaming websites viewing experience by removing ads and adding support for Sponsorblock.",
   "category": "streaming",
+  "group": "TizenTube",
+  "variant": "reisxd · Original",
   "repo": "reisxd/TizenTube",
   "enabled": false,
   "source": "release",
