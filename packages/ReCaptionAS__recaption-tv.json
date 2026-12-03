@@ -1,0 +1,12 @@
+{
+  "name": "ReCaption",
+  "description": "Shows translated game subtitles in a bar over the game on the TV; needs the ReCaption app on an Android phone, iPhone or PC on the same network, which reads and translates the subtitles.",
+  "category": "games",
+  "repo": "ReCaptionAS/recaption-tv",
+  "repo_label": "ReCaptionAS",
+  "source": "build",
+  "branch": "main",
+  "project_path": "samsung",
+  "skip_npm": true,
+  "output_name": "ReCaption.wgt"
+}
