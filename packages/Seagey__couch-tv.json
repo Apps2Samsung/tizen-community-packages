@@ -1,0 +1,12 @@
+{
+  "name": "Couch TV",
+  "description": "Home screen app for Samsung TVs: scenes, clock, weather, your apps in your own order and Keep watching. Its tiles open the TV's own Netflix, YouTube and other apps. The phone remote and opening by itself at switch-on need the project's optional bridge on a computer at home.",
+  "category": "home",
+  "repo": "Seagey/couch-tv",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "couch-tv-samsung.wgt", "output_name": "CouchTV.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/Seagey/couch-tv/main/docs/screens/home-night.jpg"
+}
