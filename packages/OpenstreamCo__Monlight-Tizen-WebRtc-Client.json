@@ -1,0 +1,13 @@
+{
+  "name": "Moonlight WebRTC",
+  "description": "Game streaming from a Windows PC to Samsung Tizen 5.5+ TVs over WebRTC: up to 4K 120 FPS, HDR, HEVC, AV1, gamepad and rumble. Needs Sunshine-Web-RTC on the PC (OpenstreamCo/Sunshine-Web-RTC); it does not connect to a regular Sunshine. Based on Moonlight WebRTC by tsoas.",
+  "category": "games",
+  "repo": "OpenstreamCo/Monlight-Tizen-WebRtc-Client",
+  "source": "release",
+  "branch": "master",
+  "assets": [
+    { "match": "^MoonlightWebRTC[.]wgt$", "variant": "Game Mode", "output_name": "MoonlightWebRTC.wgt" },
+    { "match": "^MoonlightWebRTC-NoGameMode[.]wgt$", "variant": "No Game Mode", "output_name": "MoonlightWebRTC-NoGameMode.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/OpenstreamCo/Monlight-Tizen-WebRtc-Client/master/docs/images/apps.png"
+}
