@@ -1,6 +1,6 @@
 {
   "name": "Pley",
-  "description": "Client for the Pley media server: movies, shows, music and live TV with a guide, played through the TV's own player (AVPlay). Needs a Pley server. Tizen 4.0+.",
+  "description": "Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server.",
   "category": "media",
   "group": "Pley",
   "variant": "Web app (Tizen 4.0+)",
