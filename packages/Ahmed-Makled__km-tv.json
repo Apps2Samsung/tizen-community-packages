@@ -1,0 +1,13 @@
+{
+  "name": "KM TV",
+  "description": "Remote-first IPTV player for your own M3U playlists, Xtream accounts, Stalker portals and Jellyfin: live TV with a guide, movies and series, subtitles and audio menus, add a playlist from your phone by QR code. No channels included, no root needed.",
+  "category": "iptv",
+  "repo": "Ahmed-Makled/km-tv",
+  "repo_label": "KM TV",
+  "source": "direct",
+  "url": "https://km-tv.pages.dev/downloads/km-tv-samsung.wgt",
+  "output_name": "KMTV.wgt",
+  "cert_level": "partner",
+  "flags": ["closed-source", "self-updating"],
+  "preview_image": "https://km-tv.pages.dev/screens/home.webp"
+}
