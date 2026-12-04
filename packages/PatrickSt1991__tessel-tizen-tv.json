@@ -9,7 +9,13 @@
   "assets": [
     {
       "match": "^(tessel|vlctv)\\.wgt$",
+      "variant": "Full",
       "output_name": "Tessel.wgt"
+    },
+    {
+      "match": "^tessel-lite\\.wgt$",
+      "variant": "Lite",
+      "output_name": "Tessel-Lite.wgt"
     }
   ]
 }
