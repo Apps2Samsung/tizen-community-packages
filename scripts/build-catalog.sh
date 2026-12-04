@@ -103,10 +103,14 @@ jq -s --slurpfile cats "$CATEGORIES" '
 ' "${files[@]}" > "$OUT"
 
 # Removed entries: ids and first-removed date from the previous release, when there is one.
-prev='{}'
-if [ -n "$PREV" ] && [ -s "$PREV" ] && jq -e . "$PREV" >/dev/null 2>&1; then prev=$(cat "$PREV"); fi
+# Read from a file, not --argjson: one argument is capped at 128 KB on Linux (exit 126,
+# "Argument list too long"), and the catalog has outgrown that.
+prev_file=$(mktemp)
+echo '{}' > "$prev_file"
+if [ -n "$PREV" ] && [ -s "$PREV" ] && jq -e . "$PREV" >/dev/null 2>&1; then cp "$PREV" "$prev_file"; fi
 tmp=$(mktemp)
-jq --argjson prev "$prev" --arg today "$(date -u +%F)" '
+jq --slurpfile prevs "$prev_file" --arg today "$(date -u +%F)" '
+  $prevs[0] as $prev |
   # Matched per file, not per repo: a repo can have a live manifest beside a retired one (a Lite
   # build that replaced the full app), and the live files must not lend their ids to it.
   def mine($r; $files): (.repo // "" | ascii_downcase) == $r
@@ -124,6 +128,7 @@ jq --argjson prev "$prev" --arg today "$(date -u +%F)" '
         + (ids($e; $r; "app_id") as $a | if ($a | length) > 0 then { app_ids: $a } else {} end))
 ' "$OUT" > "$tmp"
 mv "$tmp" "$OUT"
+rm -f "$prev_file"
 
 if [ -n "$SHIPPED_DIR" ]; then
   shipped=$(cd "$SHIPPED_DIR" && ls -1 2>/dev/null | jq -R . | jq -s .)
