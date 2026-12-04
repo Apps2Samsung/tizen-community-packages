@@ -60,6 +60,7 @@
   "release:NuvioMedia/NuvioTVSmart": "1.5.4",
   "release:OneLiberty/moonlight-chrome-tizen": "v1.2.1",
   "beta:OneLiberty/moonlight-chrome-tizen": "testing-12465150096|Moonlight-Chrome.wgt.beta",
+  "release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "v2.4.0",
   "release:Pajuodelis/apex-tv": "v0.5.14",
   "release:PardeepChahal7/RTSP-Viewer": "v1.1.0",
   "release:PatrickSt1991/Sportlink.Club.Info.Viewer": "v1.1.0",
@@ -76,7 +77,7 @@
   "release:RitwickVerma/TizenAmbilight": "v1.0.2",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
   "release:Rusty24h/VortixTV": "2.2.4",
-  "release:Seagey/couch-tv": "v0.13.29",
+  "release:Seagey/couch-tv": "v0.13.30",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
   "release:Stashified/StashZen": "v0.45.0",
@@ -236,6 +237,7 @@
   "config:release:Nur-allhi/en-tvplayer": "743be65cec83d767",
   "config:release:NuvioMedia/NuvioTVSmart": "f2ed6e9697ab47ad",
   "config:release:OneLiberty/moonlight-chrome-tizen": "ed24950af9fbc3bf",
+  "config:release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "3c49d96802192aed",
   "config:release:Pajuodelis/apex-tv": "ecde21f2acc4897d",
   "config:release:PardeepChahal7/RTSP-Viewer": "cfe7316f259347fe",
   "config:release:PatrickSt1991/Sportlink.Club.Info.Viewer": "bf4c396e93c1cd58",
@@ -351,7 +353,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-970",
-  "stale:release:christopherklint97/streamvault": "community-970",
-  "stale:release:pley-media-server/pley": "community-970"
+  "stale:release:MrSimmo/sonance3": "community-971",
+  "stale:release:christopherklint97/streamvault": "community-971",
+  "stale:release:pley-media-server/pley": "community-971"
 }
