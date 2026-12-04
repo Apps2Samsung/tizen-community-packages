@@ -1,0 +1,12 @@
+{
+  "name": "RadioActive2Samsung",
+  "description": "Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages.",
+  "category": "media",
+  "repo": "zabique/RadioActive2Samsung",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^RadioActive2Samsung[.]wgt$", "output_name": "RadioActive2Samsung.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/zabique/RadioActive2Samsung/main/docs/screenshots/main.png"
+}
