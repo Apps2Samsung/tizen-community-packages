@@ -1,6 +1,6 @@
 {
   "name": "Pley (native)",
-  "description": "Native C#/NUI build of the Pley client for Tizen 9 TVs, from the .tpk in Pley's releases. Still catching up with the web app. Needs a Pley server.",
+  "description": "Official Pley client for Samsung TV: movies, shows, music and live TV from your Pley server.",
   "category": "media",
   "group": "Pley",
   "repo": "pley-media-server/pley",
