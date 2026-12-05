@@ -1,6 +1,6 @@
 {
   "name": "Crunchyroll Custom",
-  "description": "Unofficial Crunchyroll client for Samsung TVs with seasonal shelves, watchlist progress and an episode browser. Tested on a 2021 Frame running Tizen 6.",
+  "description": "An unofficial, up to date client for watching Crunchyroll on Samsung TVs with seasonal shelves, watchlist progress and an episode browser. Tested on a 2021 Frame running Tizen 6.",
   "category": "streaming",
   "group": "Crunchyroll",
   "variant": "Custom",
