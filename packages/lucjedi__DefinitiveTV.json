@@ -1,0 +1,10 @@
+{
+  "name": "DefinitiveTV",
+  "description": "IPTV player for Xtream Codes and M3U lists: live TV with EPG, movies and series, multi-audio, styled subtitles, parental control and 15 languages.",
+  "category": "iptv",
+  "repo": "lucjedi/DefinitiveTV",
+  "repo_label": "Lucjedi",
+  "source": "release",
+  "branch": "main",
+  "output_name": "DefinitiveTV.wgt"
+}
