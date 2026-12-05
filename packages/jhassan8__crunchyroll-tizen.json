@@ -5,5 +5,7 @@
   "repo": "jhassan8/crunchyroll-tizen",
   "source": "direct",
   "url": "https://raw.githubusercontent.com/jhassan8/crunchyroll-tizen/master/Crunchyroll.wgt",
-  "output_name": "Crunchyroll.wgt"
+  "output_name": "Crunchyroll.wgt",
+  "group": "Crunchyroll",
+  "variant": "Original"
 }

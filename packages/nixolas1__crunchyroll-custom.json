@@ -1,0 +1,11 @@
+{
+  "name": "Crunchyroll Custom",
+  "description": "An unofficial, up to date client for watching Crunchyroll on Samsung TVs with seasonal shelves, watchlist progress and an episode browser. Tested on a 2021 Frame running Tizen 6.",
+  "category": "streaming",
+  "group": "Crunchyroll",
+  "variant": "Custom",
+  "repo": "nixolas1/crunchyroll-custom",
+  "source": "release",
+  "branch": "master",
+  "output_name": "Crunchyroll-Custom.wgt"
+}
