@@ -1,0 +1,12 @@
+{
+  "name": "DeAmbient Mode",
+  "description": "Replacement for Samsung's discontinued Ambient Mode, for The Frame and other Tizen TVs: looping nature videos, public-domain art and NASA galleries, your own photos framed with a mat, clocks, weather and internet radio.",
+  "category": "home",
+  "repo": "dropdream/DeAmbient-Mode",
+  "source": "build",
+  "branch": "main",
+  "project_path": "ambiente",
+  "skip_npm": true,
+  "output_name": "DeAmbient.wgt",
+  "preview_image": "https://raw.githubusercontent.com/dropdream/DeAmbient-Mode/main/docs/screenshots/home.jpg"
+}
