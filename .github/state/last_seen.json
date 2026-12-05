@@ -90,6 +90,7 @@
   "release:Viren070/AIOStreams": "smart-tv-v0.14.1",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.119",
+  "release:alibasha1212/moka1212": "v1.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
   "release:burkben/Overscan": "v1.2.5",
@@ -100,7 +101,7 @@
   "release:cloke-tech/Lumen-TV": "v1.17.1",
   "release:corekill/kick-tv-tizen": "v2.4.2",
   "release:d7ooye/sard-samsung": "v0.2.5",
-  "release:detain/phlix-tizen-client": "latest",
+  "release:detain/phlix-tizen-client": "v1.1.0",
   "release:dos-ise/GB-EMU_Tizen": "v1.2.1",
   "release:dos-ise/doom-tizen": "v1.21",
   "release:dos-ise/eduke32-tizen": "v0.11",
@@ -268,6 +269,7 @@
   "config:release:Viren070/AIOStreams": "7818bee21432e1ff",
   "config:release:Zoraz01/zorofin-tizen-releases": "e145fd4b3a38d26d",
   "config:release:abdok30303-coder/apl-plus-musalla": "7ba581e256d25e66",
+  "config:release:alibasha1212/moka1212": "9c0dc9b9c5adfc38",
   "config:release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "915a854dc2a4a743",
   "config:release:brightcraft/moonlight-tizen": "4c5e01d38a504adf",
   "config:release:burkben/Overscan": "4a36fbf8557868f8",
@@ -355,6 +357,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-976",
-  "stale:release:christopherklint97/streamvault": "community-976"
+  "stale:release:MrSimmo/sonance3": "community-978",
+  "stale:release:christopherklint97/streamvault": "community-978"
 }
