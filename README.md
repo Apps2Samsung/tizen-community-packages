@@ -50,7 +50,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Auger**<br>[Artic0din](https://github.com/Artic0din/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+). | `v0.29.1` |
 | **Beam-TV**<br>[TAGISWILD](https://github.com/TAGISWILD/beam-tv) | Open-source USB and DLNA media player for Samsung Tizen TVs: subtitles, resume playback, remote navigation, and a local companion server. | `v1.0.1` |
 | **Chorus2-Tizen**<br>[Chorus2-Tizen](https://github.com/PatrickSt1991/chorus2-tizen) | Chorus2-Tizen (Kodi) Samsung Tizen. | `tizen-v21.x-1.0.1-2026-05-21-1443` |
-| **EasyPlay Tizen**<br>[mjyoke1111](https://github.com/mjyoke1111/EasyPlay-Tizen) | Bring-your-own-sources media and IPTV player for Samsung Tizen 5.0+ TVs: direct HLS/DASH/MP4 streams, M3U playlists, Stremio-compatible addons, QR/6-digit Quick-Pair to your own self-hosted Easy Play LAN server, cross-device sync, remote channel zapping and gamepad support. | `n/a` |
+| **EasyPlay Tizen**<br>[mjyoke1111](https://github.com/mjyoke1111/EasyPlay-Tizen) | Bring-your-own-sources media and IPTV player for Samsung Tizen 5.0+ TVs: direct HLS/DASH/MP4 streams, M3U playlists, Stremio-compatible addons, QR/6-digit Quick-Pair to your own self-hosted Easy Play LAN server, cross-device sync, remote channel zapping and gamepad support. | `v2.5.0` |
 | **Fladder**<br>[popdollar](https://github.com/popdollar/Fladder-Tizen) | Jellyfin client for Samsung Tizen TV, built with Flutter (native .tpk). | `Tizen` |
 | **Flixor-Tizen**<br>[Flixor-Tizen](https://github.com/PatrickSt1991/flixor-tizen) | Modern cross-platform Plex client. | `v1.0.1-2026-11-08-0607` |
 | **FnTV for Tizen**<br>[JJrexWang](https://github.com/JJrexWang/FnTV-for-Tizen) | fnOS (Feiniu) media server client for Samsung Tizen TVs. | `v1.6.0` |
@@ -246,7 +246,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Settle**<br>[SherrySingh03](https://github.com/SherrySingh03/settle) | Calm home screen: an icon dock, rows of films and shows to watch tonight on the apps you have, Up next from Trakt, search and trailers. | `v1.1.1` |
 | **TV Clock**<br>[anandhuremanan](https://github.com/anandhuremanan/samsung-tizen-clock-app) | Simple clock and screen saver for Samsung Tizen 6.0+ TVs. | `1b9ad6f` |
 | **TV Dashboard**<br>[lvndry](https://github.com/lvndry/tv-dashboard) | A calm remote-first home screen: weather and news as a short letter, an app rack, and an ambient art gallery. | `d2b0c47` |
-| **Vetro Home**<br>[itsjustdeepred](https://github.com/itsjustdeepred/vetro-home) | Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. | `n/a` |
+| **Vetro Home**<br>[itsjustdeepred](https://github.com/itsjustdeepred/vetro-home) | Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. | `v0.4.0` |
 | **Wall**<br>[no-cover](https://github.com/no-cover/wall) | Digital photo frame for Samsung Tizen TVs: give it the URL of a ZIP of images, it downloads them and runs a configurable slideshow, with a background service that auto-starts it on boot. | `1.0.0` |
 
 </details>

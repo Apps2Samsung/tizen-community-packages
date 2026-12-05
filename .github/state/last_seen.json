@@ -119,6 +119,7 @@
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
   "release:iqui27/nuvio-native-legacy": "v2.0.8",
+  "release:itsjustdeepred/vetro-home": "v0.4.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
   "release:josepvarela/OsmTwichPlayer": "v3.0.6",
   "release:kingflooow/floh-iptv": "v1.7.0",
@@ -129,6 +130,7 @@
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.1.7",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
+  "release:mjyoke1111/EasyPlay-Tizen": "v2.5.0",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nixolas1/crunchyroll-custom": "v1.0.25",
   "release:no-cover/appmanager": "1.0.3",
@@ -300,6 +302,7 @@
   "config:release:hvmzx/Athan-TV": "24927c03ee644dfa",
   "config:release:igFr0sty/kick-tv-tizen-tr": "0032000b4eba897b",
   "config:release:iqui27/nuvio-native-legacy": "f9c67db7aef9adc5",
+  "config:release:itsjustdeepred/vetro-home": "71b5e45280389344",
   "config:release:janrydzewski/kick-tv-2.0": "cb85c20f71e895c0",
   "config:release:josepvarela/OsmTwichPlayer": "6aac09e421ed216c",
   "config:release:kingflooow/floh-iptv": "bb1c6e5df427e704",
@@ -310,6 +313,7 @@
   "config:release:mejri02/Lumora-TV_iptv_tizen": "4bb6343afa715a0d",
   "config:release:meocong/prj-tv-samsung": "010de5e0ddf5fd50",
   "config:release:mhma26395-ctrl/tizen-iptv-player": "a223ca63b5a85746",
+  "config:release:mjyoke1111/EasyPlay-Tizen": "4444d658b6ca57f2",
   "config:release:nicbra/f1tv-tizen": "5ab9f382d463c9cd",
   "config:release:nixolas1/crunchyroll-custom": "a8c82747ac7fa84d",
   "config:release:no-cover/appmanager": "ff3952ec95fd2455",
@@ -362,6 +366,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-982",
-  "stale:release:christopherklint97/streamvault": "community-982"
+  "stale:release:MrSimmo/sonance3": "community-983",
+  "stale:release:christopherklint97/streamvault": "community-983"
 }
