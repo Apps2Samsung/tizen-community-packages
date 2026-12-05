@@ -1,11 +1,11 @@
 {
-  "name": "Crunchyroll (Frame edition)",
+  "name": "Crunchyroll Custom",
   "description": "Unofficial Crunchyroll client for Samsung TVs with seasonal shelves, watchlist progress and an episode browser. Tested on a 2021 Frame running Tizen 6.",
   "category": "streaming",
   "group": "Crunchyroll",
-  "variant": "Frame edition",
-  "repo": "nixolas1/crunchyroll-tizen-s90c",
+  "variant": "Custom",
+  "repo": "nixolas1/crunchyroll-custom",
   "source": "release",
   "branch": "master",
-  "output_name": "Crunchyroll-Frame.wgt"
+  "output_name": "Crunchyroll-Custom.wgt"
 }
