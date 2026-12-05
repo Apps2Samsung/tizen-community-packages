@@ -1,0 +1,14 @@
+{
+  "name": "Vetro Home",
+  "description": "Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. Needs Vetro and its Vetro Home Shard (Vetro Shards catalog); then choose it in Vetro › Launcher › Custom launcher.",
+  "category": "home",
+  "flags": ["self-updating"],
+  "repo": "itsjustdeepred/vetro-home",
+  "repo_label": "itsjustdeepred",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^VetroHome[.]wgt$", "output_name": "VetroHome.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/itsjustdeepred/vetro-home/main/docs/screenshots/home.png"
+}
