@@ -1,0 +1,11 @@
+
+{
+  "name": "TV Hub",
+  "description": "Modern IPTV player for Samsung Smart TVs running Tizen OS. Developed by Temo.",
+  "category": "iptv",
+  "repo": "developerdmar-cpu/TV-Hub",
+  "source": "release",
+  "branch": "main",
+  "output_name": "TV_Hub.wgt",
+  "flags": ["closed-source"]
+}
