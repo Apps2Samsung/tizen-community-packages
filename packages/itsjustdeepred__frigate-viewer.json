@@ -1,0 +1,13 @@
+{
+  "name": "Frigate Viewer",
+  "description": "Unofficial viewer for the Frigate NVR: cameras live, events, exports, search by object or description and a timeline, from one or more Frigate servers, with the TV remote. It only reads from Frigate.",
+  "category": "casting",
+  "repo": "itsjustdeepred/frigate-viewer",
+  "repo_label": "itsjustdeepred",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^FrigateViewer[.]wgt$", "output_name": "FrigateViewer.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/itsjustdeepred/frigate-viewer/main/docs/screenshots/live.png"
+}
