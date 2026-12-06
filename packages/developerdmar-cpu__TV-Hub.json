@@ -1,0 +1,9 @@
+{
+  "name": "TV Hub",
+  "description": "TV Hub – Advanced IPTV Player for Samsung Smart TVs powered by Tizen OS.",
+  "category": "iptv",
+  "repo": "developerdmar-cpu/TV-Hub",
+  "source": "release",
+  "branch": "main",
+  "output_name": "TV_Hub.wgt"
+}
