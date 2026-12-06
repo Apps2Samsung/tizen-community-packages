@@ -1,0 +1,20 @@
+{
+  "name": "ScummVM (unofficial)",
+  "description": "Unofficial ScummVM port for classic point-and-click adventures, played with the TV remote. Copies your own games from a PC, phone or USB drive.",
+  "category": "games",
+  "repo": "thalesv6/scummvm-tizen",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^ScummVM[.]wgt$",
+      "variant": "With 4 freeware games",
+      "output_name": "ScummVM.wgt"
+    },
+    {
+      "match": "^ScummVM-no-games[.]wgt$",
+      "variant": "Without games",
+      "output_name": "ScummVM-no-games.wgt"
+    }
+  ]
+}
