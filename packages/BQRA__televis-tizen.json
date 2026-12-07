@@ -1,0 +1,13 @@
+{
+  "name": "Televis",
+  "description": "IPTV player for Samsung Tizen TVs with live TV, movies and series from user-provided Xtream Codes accounts.",
+  "category": "iptv",
+  "repo": "BQRA/televis-tizen",
+  "repo_label": "Televis",
+  "source": "release",
+  "branch": "main",
+  "output_name": "Televis.wgt",
+  "flags": [
+    "closed-source"
+  ]
+}
