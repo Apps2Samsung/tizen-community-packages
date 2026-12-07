@@ -1,0 +1,17 @@
+{
+  "name": "Tizen5YouTube",
+  "description": "Tizen 5.0 fork of YouTube for Tizen with Polish and English UI localization, exit confirmation lifecycle fixes, and pre-filtered 1280x720 icons. Requires a Samsung partner certificate.",
+  "category": "streaming",
+  "group": "YouTube for Tizen",
+  "cert_level": "partner",
+  "repo": "wwns/Tizen5YouTube",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^Tizen5YouTube-.*-tizen-5[.]0[.]wgt$",
+      "variant": "wwns · Tizen 5.0 (PL/EN)",
+      "output_name": "Tizen5YouTube-tizen-5.0.wgt"
+    }
+  ]
+}
