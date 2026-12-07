@@ -1,0 +1,13 @@
+{
+  "name": "Chiaki for Samsung TV",
+  "description": "PS5 Remote Play for Samsung TVs, including 2016-2019 models, with PSN sign-in from your phone. Built on chiaki-ng, chiaki-tizen and chiaki-tv.",
+  "category": "games",
+  "repo": "wrongsounds/chiaki-for-samsung-tv",
+  "repo_label": "wrongsounds",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^ChiakiForSamsungTV-.*[.]wgt$", "output_name": "ChiakiForSamsungTV.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/wrongsounds/chiaki-for-samsung-tv/main/docs/images/home.png"
+}
