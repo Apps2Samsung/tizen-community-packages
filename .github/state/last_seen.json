@@ -174,12 +174,13 @@
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
   "release:victorreinor/nyx-tv": "v1.12.0",
   "release:wrongsounds/chiaki-for-samsung-tv": "v0.3.0",
+  "beta:wrongsounds/chiaki-for-samsung-tv": "v0.4.0|ChiakiForSamsungTV.wgt.beta",
   "release:wwns/Tizen5YouTube": "v1.0.0",
   "release:xtivio/xtivio-iptv": "v1.0.14",
   "release:yumata/lampa": "v1.4.1",
   "release:zabique/RadioActive2Samsung": "v1.0.0",
   "release:zabique/Reolink2Samsung": "v1.1.0",
-  "direct:Ahmed-Makled/km-tv": "etag:\"85b477ee1dbcb1aad68b89458e26831c\"|mod:|len:",
+  "direct:Ahmed-Makled/km-tv": "etag:\"0c129316f4c1417ec88407016b1a6102\"|mod:|len:",
   "direct:Apps2Samsung/tizen-community-packages": "etag:\"76c7abc2fc40f84b17ac2acf306749e29bf1461541ceb65d5600f2f5e6555842\"|mod:|len:3130441",
   "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
   "direct:TizenTVWebApp/TVideoPlayer": "etag:\"5ffe8d0002722208c57393676c1d5d0e8f0e0592c1a511f275505455c2d63349\"|mod:|len:61404893",
@@ -362,7 +363,7 @@
   "config:release:titlog/telegram-tizen": "38d448de69f16ca8",
   "config:release:toypoodlegaming/moonlight-chrome-tizen": "ccae73e62fd220db",
   "config:release:victorreinor/nyx-tv": "ed8bbc8f6b9b71b8",
-  "config:release:wrongsounds/chiaki-for-samsung-tv": "fd709c2929aacfbd",
+  "config:release:wrongsounds/chiaki-for-samsung-tv": "39904753dc58024c",
   "config:release:wwns/Tizen5YouTube": "0a52bb89cd1945aa",
   "config:release:xtivio/xtivio-iptv": "765b617c2e81a8e3",
   "config:release:yumata/lampa": "c22db37b6eba7991",
@@ -378,6 +379,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1002",
-  "stale:release:christopherklint97/streamvault": "community-1002"
+  "stale:release:MrSimmo/sonance3": "community-1003",
+  "stale:release:christopherklint97/streamvault": "community-1003"
 }
