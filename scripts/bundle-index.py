@@ -35,6 +35,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -53,6 +54,12 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 def release_url_prefix(repo):
     return f"https://github.com/{repo}/releases/download/"
+
+
+def bundle_number(release):
+    """N of a release tagged community-N, None for any other release."""
+    match = re.fullmatch(r"community-([0-9]+)", str(release.get("tag_name", "")))
+    return int(match.group(1)) if match else None
 
 
 def http_get(url, timeout=60, tries=4):
@@ -116,8 +123,10 @@ def cmd_locate(args):
         releases = json.load(fh)
     if not isinstance(releases, list):
         sys.exit("::error::The release listing is not a list (an API error page?).")
-    bundles = [r for r in releases
-               if not r.get("draft") and str(r.get("tag_name", "")).startswith("community-")]
+    # Newest first by run number. The order of GitHub's listing is not that:
+    # it had community-999 before community-1001 (discussion #362).
+    bundles = sorted((r for r in releases if not r.get("draft") and bundle_number(r) is not None),
+                     key=bundle_number, reverse=True)
     if args.tag:
         bundles = [r for r in bundles if r.get("tag_name") == args.tag]
         if not bundles:

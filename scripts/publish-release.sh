@@ -195,6 +195,22 @@ fi
 echo "All $total files are on release $release_id."
 
 # --- Publish ---
+# Not when a bundle with a higher number is public already: this is then a
+# re-run of an older run. Its catalog was planned on the bundle before that
+# one, so publishing it (as the latest release) would take back what the
+# newer bundle changed. The draft stays; the next run removes it.
+number="${tag#community-}"
+case "$number" in ''|*[!0-9]*) number="" ;; esac
+if [ "$is_draft" = "true" ] && [ -n "$number" ]; then
+  published=$(list_releases) || { echo "::error::Could not list releases to check that $tag is still the newest bundle. Re-run this job to publish it."; exit 1; }
+  newer=$(printf '%s\n' "$published" | awk -F'\t' -v current="$number" '
+    $3 == "false" && $2 ~ /^community-[0-9]+$/ { n = substr($2, 11) + 0; if (n > current + 0 && n > max) max = n }
+    END { if (max) print "community-" max }')
+  if [ -n "$newer" ]; then
+    echo "::error title=Bundle not published::$newer is already published and is newer than $tag. $tag stays a draft and is not published."
+    exit 1
+  fi
+fi
 if [ "$is_draft" = "true" ]; then
   api --method PATCH "repos/$GITHUB_REPOSITORY/releases/$release_id" \
     -F draft=false -f make_latest=true --jq '.html_url' \

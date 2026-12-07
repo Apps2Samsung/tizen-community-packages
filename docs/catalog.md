@@ -36,6 +36,10 @@ A client that does not use the snapshot reads `catalog.json` alone: every entry 
 what it hashes to (see [Where the files are](#where-the-files-are)). **Do not list the assets of the
 release** to find the packages: a release does not have to hold every file of its bundle.
 
+The newest bundle is the `community-N` release with the highest `N`, which is also the one GitHub marks as
+`latest`. **Do not take the first entry of GitHub's release listing** (`/releases`) for it: that listing is
+not in bundle order (it had `community-999` before `community-1001`).
+
 ## `catalog.json`
 
 ```json

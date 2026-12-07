@@ -331,10 +331,23 @@ jobs:
           done
           [ -n "$listed" ] || { echo "::error::Could not list this repository's releases. Not planning a sync on a guess; the next run tries again."; exit 1; }
           # Recent bundles, newest first, as [{tag, files}]: the files each
-          # release holds itself.
-          bundles=$(jq -c '[.[] | select(.draft == false and (.tag_name | startswith("community-")))
-                       | {tag: .tag_name, files: [(.assets // [])[].name]}]' "$releases_json")
+          # release holds itself. Newest is the highest run number, not the
+          # first one GitHub lists: its listing had community-999 before
+          # community-1001 (discussion #362), and a sync planned on the wrong
+          # bundle publishes a catalog that takes back what the newer ones changed.
+          bundles=$(jq -c '[.[] | select(.draft == false and (.tag_name | test("^community-[0-9]+$")))
+                       | {tag: .tag_name, files: [(.assets // [])[].name]}]
+                     | sort_by(.tag | ltrimstr("community-") | tonumber) | reverse' "$releases_json")
           prev_tag=$(echo "$bundles" | jq -r '.[0].tag // empty')
+          # The bundle GitHub marks as latest is the one publish-release.sh
+          # published last. A newer one than the listing knows means the page
+          # of 20 missed it; then nothing here is a base to plan on.
+          latest_tag=$(api "https://api.github.com/repos/$GITHUB_REPOSITORY/releases/latest" 2>/dev/null | jq -r '.tag_name // empty' 2>/dev/null || true)
+          prev_number="${prev_tag#community-}"
+          if [[ "$latest_tag" =~ ^community-[0-9]+$ ]] && [ "${latest_tag#community-}" -gt "${prev_number:-0}" ]; then
+            echo "::error::GitHub's latest release is $latest_tag, but the newest bundle in the release listing is ${prev_tag:-none}. Not planning a sync on an older bundle; the next run tries again."
+            exit 1
+          fi
           # What the previous bundle ships is what its catalog.json locates
           # (download_url, size, sha256 per file): in delta mode most of those
           # files are assets of older releases, not of prev_tag itself. A file
