@@ -52,6 +52,17 @@ api() {
   return 1
 }
 
+# id<TAB>tag<TAB>draft (true/false) for the 100 newest releases, drafts included.
+# Through GraphQL on purpose: the REST listing carries every asset of every
+# release, and with ~200 assets a release GitHub answers a page of 100 with
+# "Server Error" (the first run of this script, community-995, died on it).
+list_releases() {
+  api graphql \
+    -f query='query($o: String!, $n: String!) { repository(owner: $o, name: $n) { releases(first: 100, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { databaseId tagName isDraft } } } }' \
+    -f o="${GITHUB_REPOSITORY%%/*}" -f n="${GITHUB_REPOSITORY#*/}" \
+    --jq '.data.repository.releases.nodes[] | [.databaseId, .tagName, .isDraft] | @tsv'
+}
+
 # name<TAB>size<TAB>state<TAB>id for every asset the release holds.
 list_assets() {
   api --paginate "repos/$GITHUB_REPOSITORY/releases/$release_id/assets?per_page=100" \
@@ -110,9 +121,8 @@ dupes=$(cut -f1 "$work/local.tsv" | sort | uniq -d)
 [ -z "$dupes" ] || { echo "::error::Two files share an asset name: $(echo "$dupes" | tr '\n' ' ')"; exit 1; }
 
 # --- Find this run's release (a draft is not reachable by tag) or create it ---
-existing=$(api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
-  --jq ".[] | select(.tag_name == \"$tag\") | [.id, .draft] | @tsv" | head -n 1) \
-  || { echo "::error::Could not list releases."; exit 1; }
+all_releases=$(list_releases) || { echo "::error::Could not list releases."; exit 1; }
+existing=$(printf '%s\n' "$all_releases" | awk -F'\t' -v t="$tag" '$2 == t { print $1 "\t" $3; exit }')
 if [ -n "$existing" ]; then
   release_id=$(echo "$existing" | cut -f1)
   is_draft=$(echo "$existing" | cut -f2)
@@ -199,8 +209,7 @@ fi
 # of 20 releases, which would force a full rebuild.
 current="${tag#community-}"
 case "$current" in ''|*[!0-9]*) exit 0 ;; esac
-stale=$(api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
-  --jq '.[] | select(.draft and (.tag_name | test("^community-[0-9]+$"))) | [.id, .tag_name] | @tsv') || exit 0
+stale=$(list_releases | awk -F'\t' '$3 == "true" && $2 ~ /^community-[0-9]+$/ { print $1 "\t" $2 }') || exit 0
 while IFS=$'\t' read -r id old_tag; do
   [ -n "$id" ] || continue
   [ "${old_tag#community-}" -lt "$current" ] || continue
