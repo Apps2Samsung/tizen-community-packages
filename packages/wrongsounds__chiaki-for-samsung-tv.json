@@ -2,6 +2,8 @@
   "name": "Chiaki for Samsung TV",
   "description": "PlayStation Remote Play for Samsung TVs from 2016 on, with a new TV interface and your phone as a controller. Built on chiaki-ng, chiaki-tizen and chiaki-tv.",
   "category": "games",
+  "group": "PS Remote Play",
+  "variant": "wrongsounds · 2016 and newer",
   "repo": "wrongsounds/chiaki-for-samsung-tv",
   "repo_label": "wrongsounds",
   "source": "release",
