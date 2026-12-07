@@ -407,11 +407,12 @@ do instead is run the same **automated scan** over every package, every time, an
 - **Before a PR is merged**: the [validate workflow](.github/workflows/validate-packages.yml) downloads
   the upstream artifact of each new or changed package and scans it, so the maintainer sees what the app
   asks for before it lands in the catalog.
-- **Before every release**: the [sync workflow](.github/workflows/sync-packages.yml) scans every file in
-  the bundle. Packages with a critical finding are dropped from that bundle. The report ships with the
-  release as `scan-report.md` (and machine-readable `scan.json`) next to the packages.
-- **On demand**: [Scan Release Packages](../../actions/workflows/scan-release.yml) re-scans any published
-  bundle with fresh virus definitions.
+- **Before every release**: the [sync workflow](.github/workflows/sync-packages.yml) scans every file
+  that is new or changed in the bundle. Packages with a critical finding are dropped from that bundle. The
+  report ships with the release as `scan-report.md` (and machine-readable `scan.json`) next to the packages;
+  a file that did not change since an earlier bundle keeps the result of the scan it got then.
+- **Every week, and on demand**: [Scan Release Packages](../../actions/workflows/scan-release.yml) downloads
+  every file of the latest bundle (or of any published one) and scans it again with fresh virus definitions.
 
 The scanner is [`scripts/scan-packages.py`](scripts/scan-packages.py). For each `.wgt` / `.tpk` it reports:
 

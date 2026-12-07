@@ -1,12 +1,23 @@
 name: Scan Release Packages
 
-# On-demand security scan of an already published community bundle, or of the
-# latest one. Same scanner the sync runs before publishing
-# (scripts/scan-packages.py) and the same ClamAV definitions / verdict caches,
-# so a re-scan of an unchanged bundle takes seconds; pass full_rescan to ignore
-# cached verdicts and run ClamAV over every file again.
+# Security scan of an already published community bundle, or of the latest
+# one: on demand, and every week over the whole latest bundle. Same scanner
+# the sync runs before publishing (scripts/scan-packages.py) and the same
+# ClamAV definitions / verdict caches, so a re-scan of an unchanged bundle
+# takes seconds; pass full_rescan to ignore cached verdicts and run ClamAV
+# over every file again.
+#
+# The weekly run is what keeps files that have not changed for a long time
+# under fresh ClamAV signatures. A bundle in delta mode does not carry those
+# files itself (docs/catalog.md, Where the files are), so the sync never has
+# them on disk again; here every file the bundle's catalog.json lists is
+# downloaded from where it is and scanned in full. A critical finding fails
+# the run, which is the signal to retire the package.
 
 on:
+  schedule:
+    # Mondays, after the week's first sync rolled the ClamAV caches over.
+    - cron: '47 5 * * 1'
   workflow_dispatch:
     inputs:
       tag:
@@ -58,7 +69,7 @@ jobs:
       - name: Restore ClamAV verdict cache
         # Read-only here: restore only, so an on-demand scan never pollutes the
         # cache the sync relies on. The sync's latest entry of the week is used.
-        if: ${{ !inputs.full_rescan }}
+        if: ${{ github.event_name != 'schedule' && !inputs.full_rescan }}
         uses: actions/cache/restore@v4
         with:
           path: clamav-verdicts.json
@@ -76,10 +87,16 @@ jobs:
           fi
           echo "TAG=$TAG" >> "$GITHUB_ENV"
           echo "Scanning release $TAG"
+          # Every file the bundle's catalog.json lists, from the release that
+          # holds it (not always $TAG itself), checked against the catalog's
+          # size and SHA-256.
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" | jq -s . > "$RUNNER_TEMP/release.json"
+          python3 -I scripts/bundle-index.py locate --releases "$RUNNER_TEMP/release.json" --tag "$TAG" \
+            --out "$RUNNER_TEMP/catalog.json" --no-verify
           # Downloaded packages are untrusted data: they go in their own directory
           # and are only ever unzipped and read, never executed.
           mkdir -p _scan
-          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir _scan -p '*.wgt' -p '*.tpk'
+          python3 -I scripts/bundle-index.py fetch --catalog "$RUNNER_TEMP/catalog.json" --dir _scan --all
           ls -l _scan
 
       - name: Wait for ClamAV and refresh definitions
@@ -103,6 +120,7 @@ jobs:
           CLAMAV_DB: ${{ github.workspace }}/clamav-db
         run: |
           cache_args=""
+          # The weekly run restores no verdict cache, so it scans every file.
           if [ "${{ inputs.full_rescan }}" != "true" ] && [ -f clamav-verdicts.json ]; then
             # Work on a copy so the restored file is never modified.
             cp clamav-verdicts.json "$RUNNER_TEMP/verdicts.json"

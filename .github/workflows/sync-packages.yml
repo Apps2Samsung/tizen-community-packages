@@ -55,11 +55,11 @@ jobs:
       has_changes: ${{ steps.check.outputs.has_changes }}
       changes_summary: ${{ steps.check.outputs.changes_summary }}
       # Incremental runs: only `rebuild` is built / downloaded, the files in
-      # `carry` are copied over unchanged from the `prev_tag` release.
+      # `carry` ship unchanged from where the `prev_tag` catalog locates them.
       rebuild: ${{ steps.check.outputs.rebuild }}
       carry: ${{ steps.check.outputs.carry }}
-      # {repo: {tag, files}}: the recent bundle that can stand in for a
-      # refreshed package when its refresh comes up short.
+      # {repo: {tag, located, files}}: what can stand in for a refreshed
+      # package when its refresh comes up short.
       fallback: ${{ steps.check.outputs.fallback }}
       # {repo: {tag, assets: [{url, output_name, extract}]}}: the beta of each
       # release package that has one (issue #313).
@@ -315,13 +315,38 @@ jobs:
           done < <(echo "$pkgs" | jq -c '.[]')
 
           # --- Previous bundle: what it already ships ---
-          # Recent bundles, newest first, as [{tag, files}].
-          bundles=$(api "https://api.github.com/repos/$GITHUB_REPOSITORY/releases?per_page=20" 2>/dev/null \
-            | jq -c '[.[] | select(.draft == false and (.tag_name | startswith("community-")))
-                       | {tag: .tag_name, files: [(.assets // [])[].name]}]' || true)
-          [ -n "$bundles" ] || bundles='[]'
+          # An API error is not "no previous bundle": that would plan a rebuild
+          # of every package on a guess. Retry, then stop; the next run plans again.
+          releases_json="$RUNNER_TEMP/releases.json"
+          listed=""
+          for attempt in 1 2 3 4; do
+            if api "https://api.github.com/repos/$GITHUB_REPOSITORY/releases?per_page=20" > "$releases_json" 2>/dev/null \
+                && jq -e 'type == "array"' "$releases_json" >/dev/null 2>&1; then
+              listed=1
+              break
+            fi
+            echo "Could not list the releases (attempt $attempt)."
+            sleep $((attempt * 15))
+          done
+          [ -n "$listed" ] || { echo "::error::Could not list this repository's releases. Not planning a sync on a guess; the next run tries again."; exit 1; }
+          # Recent bundles, newest first, as [{tag, files}]: the files each
+          # release holds itself.
+          bundles=$(jq -c '[.[] | select(.draft == false and (.tag_name | startswith("community-")))
+                       | {tag: .tag_name, files: [(.assets // [])[].name]}]' "$releases_json")
           prev_tag=$(echo "$bundles" | jq -r '.[0].tag // empty')
-          prev_files=$(echo "$bundles" | jq -c '.[0].files // []')
+          # What the previous bundle ships is what its catalog.json locates
+          # (download_url, size, sha256 per file): in delta mode most of those
+          # files are assets of older releases, not of prev_tag itself. A file
+          # whose asset is gone loses its location here and its package is
+          # refreshed like any other that the previous bundle lacks.
+          mkdir -p prev
+          echo '{"apps":[]}' > prev/catalog.json
+          echo '[]' > prev/files.json
+          if [ -n "$prev_tag" ]; then
+            python3 -I scripts/bundle-index.py locate --releases "$releases_json" --tag "$prev_tag" \
+              --out prev/catalog.json --files-out prev/files.json
+          fi
+          prev_files=$(cat prev/files.json)
 
           # --- Full or incremental ---
           full=""
@@ -366,12 +391,19 @@ jobs:
                     or any(.files[]; . == null or (. as $f | $have | index($f) | not)))
                   | .id ]')
           fi
-          # Newest recent bundle that has all of a refreshed package's files,
-          # so an app already missing from the last bundle can still come back.
-          fallback=$(echo "$pkgs" | jq -c --argjson r "$rebuild" --argjson bundles "$bundles" '
+          # What can stand in for a refreshed package when its refresh comes up
+          # short: the files the previous catalog locates ("located"), else the
+          # newest recent release that holds all of them itself, so an app
+          # already missing from the last bundle can still come back.
+          fallback=$(echo "$pkgs" | jq -c --argjson r "$rebuild" --argjson bundles "$bundles" \
+              --argjson have "$prev_files" --arg prev "$prev_tag" '
             [.[] | select(.id as $x | $r | index($x)) | . as $p
-             | ([$bundles[] | select(. as $b | all($p.files[]; . as $f | $b.files | index($f)))][0].tag) as $tag
-             | select($tag) | {key: .id, value: {tag: $tag, files: .files}}] | from_entries')
+             | (if all($p.files[]; . != null and (. as $f | $have | index($f)))
+                then {tag: $prev, located: true}
+                else ([$bundles[] | select(. as $b | all($p.files[]; . as $f | $b.files | index($f)))][0].tag) as $tag
+                     | select($tag) | {tag: $tag, located: false}
+                end) as $src
+             | {key: .id, value: ($src + {files: .files})}] | from_entries')
           # A package that is not refreshed keeps its beta too: whatever
           # <file>.beta the previous bundle has beside its files.
           carry=$(echo "$pkgs" | jq -c --argjson r "$rebuild" --argjson have "$prev_files" '
@@ -433,6 +465,14 @@ jobs:
         with:
           name: last-seen-state
           path: new_last_seen.json
+
+      - name: Upload the located previous catalog
+        # publish-release reads from it where every unchanged file is.
+        if: steps.check.outputs.has_changes == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: prev-catalog
+          path: prev/catalog.json
 
   prepare:
     # Only makes sure the Tizen Studio Web CLI is in the actions cache. On a hit
@@ -830,6 +870,19 @@ jobs:
     runs-on: ubuntu-24.04
     needs: [detect-changes, tizen-build, external-downloads]
     if: ${{ !cancelled() && needs.external-downloads.result == 'success' && contains(fromJson('["success","failure","skipped"]'), needs.tizen-build.result) }}
+    env:
+      # What a release carries (repository variable BUNDLE_MODE, docs/catalog.md):
+      #   full  (default): every file of the bundle. Unchanged files are
+      #          downloaded from where the previous catalog locates them and
+      #          uploaded again. What clients that list a release's own assets
+      #          need.
+      #   delta: only the files that were built or downloaded in this run.
+      #          catalog.json points at the older releases for the rest, so a
+      #          run uploads a handful of files however large the catalog is.
+      # Either mode can follow the other: both read and write the same
+      # catalog.json. A forced run (workflow_dispatch, force) rebuilds every
+      # package and so publishes a complete release in either mode.
+      BUNDLE_MODE: ${{ vars.BUNDLE_MODE == 'delta' && 'delta' || 'full' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -905,32 +958,52 @@ jobs:
           path: external
           merge-multiple: true
 
+      - uses: actions/download-artifact@v4
+        with:
+          # pattern, not name: tolerate a run that planned without one.
+          pattern: prev-catalog
+          path: prev
+          merge-multiple: true
+
       - name: Carry over unchanged packages
-        # Packages whose upstream and manifest did not change ship the exact
-        # file from the previous bundle instead of being rebuilt / re-downloaded.
-        # Identical bytes also keep their cached ClamAV verdict.
+        # Packages whose upstream and manifest did not change are not rebuilt
+        # or downloaded from upstream again. In full mode their files are
+        # fetched from where the previous catalog locates them (checked
+        # against its size and SHA-256) and go into this release as well; in
+        # delta mode they stay where they are and only their names are kept,
+        # for build-catalog.sh to point at. Identical bytes also keep their
+        # cached ClamAV verdict.
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PREV_TAG: ${{ needs.detect-changes.outputs.prev_tag }}
           CARRY: ${{ needs.detect-changes.outputs.carry }}
         run: |
           set -e
-          mkdir -p carried
-          want=$(echo "$CARRY" | jq length)
+          mkdir -p carried prev
+          [ -s prev/catalog.json ] || echo '{"apps":[]}' > prev/catalog.json
+          : > carried.txt
+          [ -n "$CARRY" ] || CARRY='[]'
+          mapfile -t names < <(echo "$CARRY" | jq -r '.[] | select(. != null)')
+          want=${#names[@]}
           [ "$want" -gt 0 ] || { echo "Nothing to carry over."; exit 0; }
-          args=()
-          while IFS= read -r f; do args+=(-p "$f"); done < <(echo "$CARRY" | jq -r '.[]')
-          gh release download "$PREV_TAG" -D carried "${args[@]}"
-          got=$(ls carried | wc -l)
-          echo "Carried $got of $want files from $PREV_TAG"
+          if [ "$BUNDLE_MODE" = "delta" ]; then
+            printf '%s\n' "${names[@]}" > carried.txt
+            echo "$want unchanged files stay in the releases the catalog of $PREV_TAG points at."
+            exit 0
+          fi
           # A short bundle would silently drop apps for every user; fail instead.
-          [ "$got" -eq "$want" ] || { echo "::error::Expected $want files from $PREV_TAG, got $got"; exit 1; }
+          python3 -I scripts/bundle-index.py fetch --catalog prev/catalog.json --dir carried "${names[@]}"
+          got=$(ls carried | wc -l)
+          echo "Carried $got of $want files (previous bundle: $PREV_TAG)"
+          [ "$got" -eq "$want" ] || { echo "::error::Expected $want carried files, got $got"; exit 1; }
 
       - name: Keep previous files where the refresh came up short
         # A failed build or a new upstream release without the expected asset
         # would drop the app from the bundle. Ship what the last good bundle had
         # instead (all of the package's files, so variants stay one version),
         # and record the package as stale:<id> so every later run retries it.
+        # "located" files are the previous catalog's: fetched in full mode,
+        # left where they are in delta mode. Otherwise they come out of the
+        # recent release that still holds them and ship as new files.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FALLBACK: ${{ needs.detect-changes.outputs.fallback }}
@@ -942,20 +1015,33 @@ jobs:
           while IFS= read -r p; do
             id=$(echo "$p" | jq -r '.key')
             tag=$(echo "$p" | jq -r '.value.tag')
+            located=$(echo "$p" | jq -r '.value.located // false')
             short=false
             while IFS= read -r f; do
               ls built/*/"$f" "external/$f" 2>/dev/null | grep -q . || short=true
             done < <(echo "$p" | jq -r '.value.files[]')
             [ "$short" = "true" ] || continue
+            names=()
             args=()
             while IFS= read -r f; do
               rm -f built/*/"$f" "external/$f"
+              names+=("$f")
               args+=(-p "$f")
             done < <(echo "$p" | jq -r '.value.files[]')
-            if gh release download "$tag" -D fallback "${args[@]}"; then
+            kept=false
+            if [ "$located" = "true" ] && [ "$BUNDLE_MODE" = "delta" ]; then
+              printf '%s\n' "${names[@]}" >> carried.txt
+              kept=true
+            elif [ "$located" = "true" ]; then
+              if python3 -I scripts/bundle-index.py fetch --catalog prev/catalog.json --dir fallback "${names[@]}"; then kept=true; fi
+            elif gh release download "$tag" -D fallback "${args[@]}"; then
+              kept=true
+            fi
+            if [ "$kept" = "true" ]; then
               echo "::warning title=Kept previous version::$id did not refresh - shipping its files from $tag."
               stale=$(echo "$stale" | jq --arg k "stale:$id" --arg v "$tag" '. + {($k): $v}')
             else
+              for f in "${names[@]}"; do rm -f "fallback/$f"; done
               echo "::warning title=Package dropped::$id did not refresh and could not be taken from $tag."
             fi
           done < <(echo "$FALLBACK" | jq -c 'to_entries[]')
@@ -1030,12 +1116,23 @@ jobs:
         # ClamAV. Packages with a critical finding are moved to quarantine/ and
         # dropped from the bundle; everything else ships, with the report attached
         # to the release and shown in the job summary.
+        # Files that stay in an older release (delta mode) are not here to be
+        # scanned: the report takes their rows from the previous bundle's
+        # scan.json, and scan-release.yml scans the whole bundle every week.
         env:
           CLAMAV_DB: ${{ github.workspace }}/clamav-db
+          PREV_TAG: ${{ needs.detect-changes.outputs.prev_tag }}
         run: |
+          carry_args=()
+          if [ -s carried.txt ]; then
+            curl -fsSL --retry 3 --retry-all-errors -o prev/scan.json \
+              "https://github.com/$GITHUB_REPOSITORY/releases/download/$PREV_TAG/scan.json" \
+              || { rm -f prev/scan.json; echo "::warning::No scan.json in $PREV_TAG; unchanged files are listed without a scan result."; }
+            carry_args=(--carry-json prev/scan.json --carry-files carried.txt)
+          fi
           python3 -I scripts/scan-packages.py final_wgts \
             --json final_wgts/scan.json --md final_wgts/scan-report.md --quarantine quarantine \
-            --clamav-cache clamav-verdicts.json --clamav-jobs 4
+            --clamav-cache clamav-verdicts.json --clamav-jobs 4 "${carry_args[@]}"
           cat final_wgts/scan-report.md >> "$GITHUB_STEP_SUMMARY"
           if [ -d quarantine ] && [ -n "$(ls -A quarantine)" ]; then
             echo "::error title=Quarantined::Dropped from this bundle after the security scan: $(ls quarantine | tr '\n' ' ')"
@@ -1051,24 +1148,32 @@ jobs:
             quarantine/
           if-no-files-found: ignore
 
-      - name: Fetch previous catalog.json
-        # Removed apps keep the package ids their files had while they shipped,
-        # so Apps2Samsung and TV-Store can flag an installed copy. Best effort:
-        # without it, removed entries are listed without ids.
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PREV_TAG: ${{ needs.detect-changes.outputs.prev_tag }}
-        run: |
-          mkdir -p prev
-          if [ -n "$PREV_TAG" ]; then
-            gh release download "$PREV_TAG" -p catalog.json -D prev || echo "::warning::No catalog.json in $PREV_TAG"
-          fi
-
       - name: Build catalog.json
-        # Per-file index (category, group, variant) that Apps2Samsung reads from
-        # this release to filter the app list. Only files that made the bundle,
-        # plus the removed apps (packages/README.md, Retiring a package).
-        run: bash scripts/build-catalog.sh packages final_wgts/catalog.json final_wgts prev/catalog.json
+        # Per-file index (category, group, variant, and where the file is) that
+        # Apps2Samsung reads from this release. Only files that made the bundle,
+        # plus the removed apps (packages/README.md, Retiring a package), which
+        # keep the package ids their files had while they shipped: those come
+        # from the previous catalog, as do the entries of the files in
+        # carried.txt.
+        env:
+          TAG: "community-${{ github.run_number }}"
+          FORCED: ${{ inputs.force == true }}
+        run: |
+          set -e
+          bash scripts/build-catalog.sh packages final_wgts/catalog.json final_wgts prev/catalog.json \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG" carried.txt
+          # Never publish a catalog that lists a file without saying where it
+          # is, or one that lost most of its apps: both would take apps away
+          # from every user.
+          nowhere=$(jq -r '[.apps[] | select((.download_url and .sha256 and .size) | not) | .file] | join(" ")' final_wgts/catalog.json)
+          [ -z "$nowhere" ] || { echo "::error title=Bundle not published::catalog.json has no location for: $nowhere"; exit 1; }
+          now=$(jq '.apps | length' final_wgts/catalog.json)
+          before=$(jq '.apps | length' prev/catalog.json)
+          echo "catalog.json lists $now files (previous bundle: $before)."
+          if [ "$FORCED" != "true" ] && [ "$before" -ge 20 ] && [ $((now * 2)) -lt "$before" ]; then
+            echo "::error title=Bundle not published::catalog.json lists $now files, the previous bundle had $before. If that is intended, run the workflow by hand with force."
+            exit 1
+          fi
 
       - name: Drop beta files the catalog does not name
         # build-catalog.sh names a beta only when its stable file shipped and
@@ -1098,28 +1203,35 @@ jobs:
             git push origin "$TAG"
           fi
 
-      - uses: softprops/action-gh-release@v2
-        with:
-          tag_name: "community-${{ github.run_number }}"
-          name: "Community Packages ${{ github.run_number }}"
-          target_commitish: ${{ github.sha }}
-          files: |
-            final_wgts/*.wgt
-            final_wgts/*.tpk
-            final_wgts/*.beta
-            final_wgts/catalog.json
-            final_wgts/scan-report.md
-            final_wgts/scan.json
-          body: |
-            Automated community bundle.
-
-            Every file in this bundle went through the [automated security scan](../../blob/main/README.md#-security-scanning);
-            the result is attached as `scan-report.md` (privileges, hosts, signatures, ClamAV).
-
-            **Changes since last bundle:**
-            ${{ needs.detect-changes.outputs.changes_summary }}
+      - name: Publish release
+        # Draft first, paced uploads with retries, public only once every file
+        # is there (see scripts/publish-release.sh). The action used before
+        # started all ~210 uploads at once and ran into GitHub's secondary
+        # rate limit on every run from community-986 on (discussion #362).
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: "community-${{ github.run_number }}"
+          TITLE: "Community Packages ${{ github.run_number }}"
+          CHANGES: ${{ needs.detect-changes.outputs.changes_summary }}
+        run: |
+          set -e
+          {
+            echo "Automated community bundle."
+            echo
+            echo "Every file in this bundle went through the [automated security scan](../../blob/main/README.md#-security-scanning);"
+            echo "the result is attached as \`scan-report.md\` (privileges, hosts, signatures, ClamAV)."
+            if [ "$BUNDLE_MODE" = "delta" ]; then
+              echo
+              echo "This release holds the files that changed. \`catalog.json\` lists every file of the bundle and where it is (\`download_url\`); unchanged files stay in the release they were first uploaded to."
+            fi
+            echo
+            echo "**Changes since last bundle:**"
+            printf '%s\n' "$CHANGES"
+          } > "$RUNNER_TEMP/release-notes.md"
+          shopt -s nullglob
+          files=(final_wgts/*.wgt final_wgts/*.tpk final_wgts/*.beta
+                 final_wgts/catalog.json final_wgts/scan-report.md final_wgts/scan.json)
+          bash scripts/publish-release.sh "$TAG" "$TITLE" "$RUNNER_TEMP/release-notes.md" "${files[@]}"
 
   # Tell Apps2Samsung a new bundle is out, so its resolved catalog
   # (apps2samsung.com/catalog/resolved.json, the file the installer reads

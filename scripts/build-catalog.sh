@@ -37,8 +37,16 @@
 # (sync-packages.yml), and only when the version in the
 # beta file is higher than the version in the stable file: a prerelease that carries the same
 # version is not a newer app. The ids and version are read from the beta file itself.
+# "download_url", "size" and "sha256" say where each file is (docs/catalog.md, Where the files
+# are). A file in shipped-dir is an asset of the release being published: download-base plus its
+# name. A file named in carried-list did not change and is not in shipped-dir: its entry keeps
+# the location, version, ids and beta that prev-catalog has for it, so the release does not have
+# to carry the file again (scripts/bundle-index.py, discussion #362). A beta block gets
+# "download_url" and "size" the same way.
 #
-# Usage: scripts/build-catalog.sh [packages-dir] [out-file] [shipped-dir] [prev-catalog]   (run from the repo root)
+# Usage: scripts/build-catalog.sh [packages-dir] [out-file] [shipped-dir] [prev-catalog] [download-base] [carried-list]   (run from the repo root)
+# download-base: https://github.com/<owner>/<repo>/releases/download/<tag> of the release the
+# files in shipped-dir are uploaded to. carried-list: a file with one file name per line.
 # With shipped-dir, entries whose file is not in that directory are dropped, so
 # the catalog never lists a build that failed and did not make the bundle, and
 # each remaining entry gets "version", "app_id" and "package_id" read from the
@@ -52,6 +60,8 @@ PKG_DIR="${1:-packages}"
 OUT="${2:-catalog.json}"
 SHIPPED_DIR="${3:-}"
 PREV="${4:-}"
+DOWNLOAD_BASE="${5:-}"
+CARRIED="${6:-}"
 
 shopt -s nullglob
 files=("$PKG_DIR"/*.json)
@@ -107,7 +117,7 @@ jq -s --slurpfile cats "$CATEGORIES" '
 # "Argument list too long"), and the catalog has outgrown that.
 prev_file=$(mktemp)
 echo '{}' > "$prev_file"
-if [ -n "$PREV" ] && [ -s "$PREV" ] && jq -e . "$PREV" >/dev/null 2>&1; then cp "$PREV" "$prev_file"; fi
+if [ -n "$PREV" ] && [ -s "$PREV" ] && jq -e 'type == "object"' "$PREV" >/dev/null 2>&1; then cp "$PREV" "$prev_file"; fi
 tmp=$(mktemp)
 jq --slurpfile prevs "$prev_file" --arg today "$(date -u +%F)" '
   $prevs[0] as $prev |
@@ -128,30 +138,59 @@ jq --slurpfile prevs "$prev_file" --arg today "$(date -u +%F)" '
         + (ids($e; $r; "app_id") as $a | if ($a | length) > 0 then { app_ids: $a } else {} end))
 ' "$OUT" > "$tmp"
 mv "$tmp" "$OUT"
-rm -f "$prev_file"
 
 if [ -n "$SHIPPED_DIR" ]; then
   shipped=$(cd "$SHIPPED_DIR" && ls -1 2>/dev/null | jq -R . | jq -s .)
+  carried='[]'
+  if [ -n "$CARRIED" ] && [ -s "$CARRIED" ]; then carried=$(jq -R 'select(. != "")' "$CARRIED" | jq -s .); fi
   tmp=$(mktemp)
-  jq --argjson shipped "$shipped" '.apps |= map(select(.file as $f | $shipped | index($f)))' "$OUT" > "$tmp" && mv "$tmp" "$OUT"
 
-  # What each file says about itself: version + ids from its manifest.
+  # Carried files: what the previous catalog says about them, location included. One it cannot
+  # locate is dropped (and warned about) rather than listed without a place to get it.
+  jq --argjson shipped "$shipped" --argjson carried "$carried" --slurpfile prevs "$prev_file" '
+    $prevs[0] as $prev |
+    ([ ($prev.apps // [])[] | select(.download_url and .sha256 and .size) | { (.file): . } ] | add // {}) as $old
+    | .apps |= map(
+        .file as $f
+        | if ($shipped | index($f)) then .
+          elif ($carried | index($f)) and $old[$f] then
+            . + ($old[$f] | with_entries(select(.key | IN("version", "app_id", "package_id", "required_version",
+                                                           "download_url", "size", "sha256"))))
+              + ($old[$f].beta as $b
+                 | if $b and $b.download_url and ($carried | index($b.file)) then { beta: $b } else {} end)
+              + { carried: true }
+          else empty end)
+  ' "$OUT" > "$tmp" && mv "$tmp" "$OUT"
+  for f in $(jq -r --argjson carried "$carried" '[.apps[].file] as $have | $carried[] | select(endswith(".beta") | not) | select(. as $f | $have | index($f) | not)' "$OUT"); do
+    echo "::warning title=Carried file dropped::$f is not in $SHIPPED_DIR and the previous catalog does not say where it is." >&2
+  done
+
+  # What each file says about itself: version + ids from its manifest, and its size and hash.
   info=$(mktemp)
   python3 "$(dirname "$0")/package-info.py" "$SHIPPED_DIR" > "$info"
-  jq --slurpfile info "$info" '.apps |= map(. + ($info[0][.file] // {}))' "$OUT" > "$tmp" && mv "$tmp" "$OUT"
+  sums=$(cd "$SHIPPED_DIR" && for f in *.wgt *.tpk *.beta; do printf '%s\t%s\t%s\n' "$f" "$(sha256sum "$f" | cut -d' ' -f1)" "$(stat -c %s "$f")"; done \
+           | jq -R 'split("\t") | { (.[0]): { sha256: .[1], size: (.[2] | tonumber) } }' | jq -s 'add // {}')
+  jq --slurpfile info "$info" --argjson sums "$sums" --arg base "${DOWNLOAD_BASE%/}" '
+    def place($f): $sums[$f] as $s
+      | if $s then (if $base != "" then { download_url: ($base + "/" + ($f | @uri)) } else {} end) + $s else {} end;
+    .apps |= map(if .carried then . else . + ($info[0][.file] // {}) + place(.file) end)
+  ' "$OUT" > "$tmp" && mv "$tmp" "$OUT"
 
   # Betas: <file>.beta beside a shipped file, when its version is higher. Versions compare
   # by their numbers, trailing zeros dropped (1.3 = 1.3.0 < 1.3.0.2 < 1.10).
-  sums=$(cd "$SHIPPED_DIR" && for f in *.beta; do printf '%s\t%s\n' "$f" "$(sha256sum "$f" | cut -d' ' -f1)"; done \
-           | jq -R 'split("\t") | { (.[0]): .[1] }' | jq -s 'add // {}')
-  jq --slurpfile info "$info" --argjson sums "$sums" '
+  jq --slurpfile info "$info" --argjson sums "$sums" --arg base "${DOWNLOAD_BASE%/}" '
     def vnum: [ scan("[0-9]+") | tonumber ] | until(length == 0 or .[-1] != 0; .[:-1]);
-    .apps |= map((.file + ".beta") as $b | ($info[0][$b] // {}) as $i
+    .apps |= map(if .carried then del(.carried) else
+                 (.file + ".beta") as $b | ($info[0][$b] // {}) as $i
                  | if $sums[$b] and .version and $i.version and (($i.version | vnum) > (.version | vnum))
-                   then . + { beta: ({ file: $b, sha256: $sums[$b] } + $i) } else . end)
+                   then . + { beta: ({ file: $b, sha256: $sums[$b].sha256, size: $sums[$b].size }
+                                     + (if $base != "" then { download_url: ($base + "/" + ($b | @uri)) } else {} end)
+                                     + $i) }
+                   else . end end)
   ' "$OUT" > "$tmp" && mv "$tmp" "$OUT"
   rm -f "$info"
-  echo "Manifest info for $(jq '[.apps[] | select(.version)] | length' "$OUT") of $(jq '.apps | length' "$OUT") files"
+  echo "Manifest info for $(jq '[.apps[] | select(.version)] | length' "$OUT") of $(jq '.apps | length' "$OUT") files, $(jq --arg base "${DOWNLOAD_BASE%/}" '[.apps[] | select($base != "" and .download_url and ((.download_url | startswith($base + "/")) | not))] | length' "$OUT") carried from earlier releases"
 fi
 
+rm -f "$prev_file"
 echo "Wrote $OUT: $(jq '.apps | length' "$OUT") files ($(jq '[.apps[] | select(.beta)] | length' "$OUT") with a beta), $(jq '[.apps[] | .group // .file] | unique | length' "$OUT") apps, $(jq '.removed | length' "$OUT") removed ($(jq '[.removed[] | select(.package_ids)] | length' "$OUT") with ids)"

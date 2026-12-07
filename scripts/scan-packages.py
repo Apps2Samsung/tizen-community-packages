@@ -19,6 +19,13 @@ moved out of the scan directory so the rest of the bundle can still be released.
 Usage:
   scan-packages.py DIR [--json scan.json] [--md scan-report.md]
                        [--fail-on critical|warn|never] [--quarantine DIR] [--no-clamav]
+                       [--carry-json OLD-scan.json --carry-files NAMES.txt]
+
+A bundle only carries the files that changed (discussion #362). --carry-json and
+--carry-files keep the report whole: for each file name in NAMES.txt that is not in
+DIR, the result an earlier scan.json has for it is copied into this report, marked
+as carried over. Nothing about such a file is looked at again here; the weekly run
+of scan-release.yml downloads the whole bundle and scans it against fresh signatures.
 
 Everything in DIR is treated as untrusted data: it is unzipped and read, never
 executed. Exit status 0 unless a finding reaches --fail-on (default: critical).
@@ -542,6 +549,12 @@ def render_md(results, meta):
     out = []
     out.append("# Package security scan\n")
     out.append(f"{meta['packages']} package(s) scanned on {meta['date']}. ClamAV: **{meta['clamav']}**.\n")
+    if meta.get("carried") or meta.get("unreported"):
+        line = (f"{meta.get('carried', 0)} more package(s) are unchanged since an earlier bundle and are not part of this release's upload: "
+                "their rows (marked *carried over*) show the result of the scan that ran when they were built or downloaded.")
+        if meta.get("unreported"):
+            line += f" {len(meta['unreported'])} unchanged package(s) have no earlier result: " + ", ".join(f"`{n}`" for n in meta["unreported"]) + "."
+        out.append(line + "\n")
     out.append("This is an automated, mechanical scan: it shows what each app *asks for* (privileges), what it *references* (hosts), and whether anything "
                "known-bad or obfuscated turned up. It is not a code review. Details for each package are below the table.\n")
     out.append("| Package | Result | App id | Version | Privileges | Hosts referenced | Signed by |")
@@ -552,7 +565,7 @@ def render_md(results, meta):
         privs = str(len(m.get("privileges", [])))
         signer = r.get("signers", {}).get("author-signature.xml", "")
         cn = re.search(r"CN\s*=\s*([^,/|]+)", signer)
-        out.append(f"| `{r['file']}` | {BADGE.get(r['level'], r['level'])} | `{m.get('app_id') or m.get('package_id') or '?'}` | {m.get('version') or '?'} | {privs} | {n_hosts} | {cn.group(1).strip() if cn else 'n/a'} |")
+        out.append(f"| `{r['file']}` | {BADGE.get(r['level'], r['level'])}{' *(carried over)*' if r.get('carried') else ''} | `{m.get('app_id') or m.get('package_id') or '?'}` | {m.get('version') or '?'} | {privs} | {n_hosts} | {cn.group(1).strip() if cn else 'n/a'} |")
     out.append("")
     for r in results:
         m = r.get("manifest", {})
@@ -597,6 +610,8 @@ def main():
     ap.add_argument("--quarantine", metavar="DIR", help="move packages with critical findings here instead of leaving them in DIR")
     ap.add_argument("--no-clamav", action="store_true")
     ap.add_argument("--clamav-jobs", type=int, default=max(1, os.cpu_count() or 1), help="parallel clamscan processes (default: CPU count)")
+    ap.add_argument("--carry-json", metavar="FILE", help="an earlier scan.json to copy results from for the files in --carry-files")
+    ap.add_argument("--carry-files", metavar="FILE", help="file names (one per line) that ship unchanged from an earlier bundle and are not in DIR")
     ap.add_argument("--clamav-cache", metavar="FILE", help="JSON file of ClamAV verdicts keyed by sha256; packages already in it are not rescanned, new verdicts are added")
     args = ap.parse_args()
 
@@ -660,16 +675,46 @@ def main():
             r["quarantined"] = True
             print(f"  -> moved to {args.quarantine}/")
 
+    # Files that ship unchanged from an earlier bundle: their earlier result, as it was.
+    scanned = len(results)
+    carried, unreported = 0, []
+    if args.carry_files and os.path.isfile(args.carry_files):
+        earlier = {}
+        if args.carry_json and os.path.isfile(args.carry_json):
+            try:
+                with open(args.carry_json) as fh:
+                    earlier = {p["file"]: p for p in json.load(fh).get("packages", []) if isinstance(p, dict) and p.get("file")}
+            except (OSError, ValueError, AttributeError):
+                earlier = {}
+        with open(args.carry_files) as fh:
+            names = [line.strip() for line in fh if line.strip()]
+        have = {r["file"] for r in results}
+        for name in dict.fromkeys(names):
+            if name in have:
+                continue
+            old = earlier.get(name)
+            # Only a result this script can render, and never one that was blocked.
+            if old and "sha256" in old and "size" in old and old.get("level") in ("clean", "info", "warn") and not old.get("quarantined"):
+                results.append(dict(old, carried=True))
+                carried += 1
+            else:
+                unreported.append(name)
+        results.sort(key=lambda r: r["file"])
+        print(f"carried over {carried} earlier result(s); {len(unreported)} unchanged file(s) have none", flush=True)
+
     import datetime
     clam = "not run"
-    statuses = {r.get("clamav", {}).get("status") for r in results}
+    statuses = {r.get("clamav", {}).get("status") for r in results if not r.get("carried")}
     if statuses and statuses <= {"clean", "infected"}:
         clam = "ran on every package" + (f" ({clam_cached} verdict(s) reused from an earlier scan of the identical file)" if clam_cached else "")
     elif "clean" in statuses or "infected" in statuses:
         clam = "ran on some packages"
     elif "skipped" in statuses:
         clam = "skipped"
-    meta = {"date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "packages": len(results), "clamav": clam}
+    meta = {"date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "packages": scanned, "clamav": clam}
+    if args.carry_files:
+        meta["carried"] = carried
+        meta["unreported"] = unreported
 
     if args.json:
         with open(args.json, "w") as fh:
