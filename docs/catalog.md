@@ -32,6 +32,10 @@ A client that installs apps should do this:
 Reading `catalog_url` from the snapshot, rather than the `latest` link, keeps the catalog and the hashes
 from the same bundle.
 
+A client that does not use the snapshot reads `catalog.json` alone: every entry says where its file is and
+what it hashes to (see [Where the files are](#where-the-files-are)). **Do not list the assets of the
+release** to find the packages: a release does not have to hold every file of its bundle.
+
 ## `catalog.json`
 
 ```json
@@ -52,7 +56,10 @@ from the same bundle.
       "app_id": "org.example.retrogame",
       "package_id": "org.example.retrogame",
       "required_version": "6.0",
-      "version": "2.0.1"
+      "version": "2.0.1",
+      "download_url": "https://github.com/Apps2Samsung/tizen-community-packages/releases/download/community-941/RetroGame.tpk",
+      "size": 19922944,
+      "sha256": "5d0e5f2c1f1a4f6f9a3f0a7c2b9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d"
     }
   ],
   "removed": [
@@ -92,6 +99,7 @@ from the same bundle.
 | `version` | | The version in the package's own `config.xml` / `tizen-manifest.xml`: what the TV reports once it is installed. Compare it with the installed version to offer an update. |
 | `app_id`, `package_id` | | The ids in the package's manifest. Match installed apps on these. A `.wgt` has a 10-character package id (`AbCdE12345`), a `.tpk` a reverse-DNS one. |
 | `required_version` | | The lowest Tizen version the package installs on (`required_version` of a `.wgt`, `api-version` of a `.tpk`). Don't offer it to an older TV: the install fails with error 118. |
+| `download_url`, `size`, `sha256` | ✅ (bundles since December 2026) | Where the file is, its size in bytes and its SHA-256 (64 lowercase hex). See [Where the files are](#where-the-files-are). |
 | `adult` | | `true` for 18+ content. **Hide it until the user opts in.** Absent means false. |
 | `flags` | | Any of `root` (gains root and runs a service from boot; the user must then set Developer Mode's Host PC IP to `127.0.0.1`), `closed-source` (the source is not public; the author allows this catalog to ship it) and `self-updating` (downloads and runs newer code after install, outside this catalog and its scan). Show them to the user before install. |
 | `cert_level` | | `partner`: the app only works when signed with a Samsung **Partner** certificate. Absent means a Public certificate is enough. |
@@ -128,6 +136,7 @@ branch its developer named as the beta.
 |-------|:------------:|---------|
 | `file` | ✅ | The beta's file name in the release: always the entry's `file` plus `.beta`. It is a normal `.wgt` / `.tpk` package under another name, and it is **not** listed in `apps`. |
 | `sha256` | ✅ | SHA-256 of the beta file, 64 lowercase hex. Install it only when its bytes hash to this. |
+| `download_url`, `size` | ✅ (bundles since December 2026) | Where the beta file is and its size in bytes, as on the entry. |
 | `version` | ✅ | The version in the beta package. Always higher than the entry's `version`. |
 | `app_id`, `package_id`, `required_version` | | As on the entry, read from the beta package itself. The ids are normally the stable file's, so the beta installs over the stable version and back. |
 
@@ -138,6 +147,31 @@ beta as well. The block is gone again as soon as a stable release catches up wit
 The name does not end in `.wgt` or `.tpk` on purpose: a client that lists the release's package files by
 extension never sees a beta it does not know about. Save it under a package extension before installing
 when your tooling needs one.
+
+### Where the files are
+
+Every entry in `apps`, and every `beta` block, names the release asset that holds its file:
+
+| Field | Meaning |
+|-------|---------|
+| `download_url` | `https://github.com/Apps2Samsung/tizen-community-packages/releases/download/<tag>/<file>`. The tag is the release the file was **uploaded to**, which is the bundle's own release only when the file changed in that bundle. |
+| `size` | The file's size in bytes. |
+| `sha256` | SHA-256 of the file, 64 lowercase hex. Install the file only when its bytes hash to this. |
+
+A bundle is the set of files its `catalog.json` lists, not the set of assets of its GitHub release. The
+sync runs in one of two modes, and a client must work with both:
+
+- **full**: the release holds every file of the bundle, and every `download_url` points into it.
+- **delta**: the release holds only the files that were built or downloaded for it, next to `catalog.json`
+  and the scan report. A file that did not change keeps the `download_url` it already had, in the older
+  release it was uploaded to. Such a release can have very few package files, or none at all when only
+  descriptions changed.
+
+So a file is found through `catalog.json` (or through the snapshot, which is built from it), never by
+listing a release's assets. A release that a current `catalog.json` points into is not deleted.
+
+The snapshot's `assets[]` always lists every file of the bundle, in either mode: Apps2Samsung fills it from
+these fields, so a client that follows [Where to get it](#where-to-get-it) needs no change.
 
 ### `removed[]`
 
@@ -225,7 +259,7 @@ doesn't change faster.
 | `providers[].releases[0]` | The current bundle: `tag_name` (`community-<number>`), `published_at`, `assets[]` and `catalog_url`. |
 | `providers[].catalog` | A copy of that bundle's `catalog.json`. |
 | `assets[].name` | The file name; matches `apps[].file`. |
-| `assets[].browser_download_url` | Where to download it (HTTPS, github.com). |
+| `assets[].browser_download_url` | Where to download it (HTTPS, github.com): the catalog's `download_url`, so not always a file of the release `tag_name` names. |
 | `assets[].size` | Bytes. |
 | `assets[].digest` | `sha256:<64 lowercase hex>` of the file. |
 | `assets[].package_version`, `app_id`, `package_id`, `required_version` | As `version`, `app_id`, `package_id` and `required_version` in the catalog. |
@@ -239,7 +273,9 @@ is missing** until Apps2Samsung supports it. When you can use HTTPS, read `catal
 
 The bundle is rebuilt when an app has a new release (checked every two hours) and when a change to an app is
 merged here. Each
-rebuild is a new GitHub release, `community-<number>`, with every package, `catalog.json`, and the scan report.
+rebuild is a new GitHub release, `community-<number>`, with `catalog.json`, the scan report and the package
+files: all of them in full mode, the ones that changed in delta mode (see
+[Where the files are](#where-the-files-are)).
 The snapshot follows within 30 minutes. A file name can stay the same across bundles while its content changes:
 compare `version` or `digest`, not the name.
 

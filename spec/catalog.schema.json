@@ -40,6 +40,7 @@
     "line": { "type": "string", "minLength": 1, "pattern": "^[^\\n]+$" },
     "categoryId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,31}$" },
     "httpsUrl": { "type": "string", "maxLength": 2048, "pattern": "^https://[^\\s/@:]+(?::\\d+)?/[^\\s]*$" },
+    "releaseAsset": { "type": "string", "maxLength": 2048, "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/releases/download/[^/\\s]+/[^/\\s]+$" },
     "fileName": { "type": "string", "pattern": "^[^/\\\\\\s][^/\\\\]*\\.(wgt|tpk)$" },
     "repo": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+(/[A-Za-z0-9_.-]+)+$", "description": "owner/name on host (GitLab may have subgroups)." },
     "host": { "enum": ["github", "gitlab"], "description": "Where repo lives: github.com or gitlab.com." },
@@ -64,6 +65,9 @@
         "app_id": { "$ref": "#/$defs/id" },
         "package_id": { "$ref": "#/$defs/id" },
         "required_version": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)*$", "description": "Lowest Tizen version the package installs on." },
+        "download_url": { "$ref": "#/$defs/releaseAsset", "description": "Where the file is: an asset of a release of this repository, not always the release this catalog.json is in (docs/catalog.md, Where the files are)." },
+        "size": { "type": "integer", "minimum": 1, "description": "Size of the file in bytes." },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the file." },
         "adult": { "const": true, "description": "18+ content. Absent means false." },
         "flags": {
           "type": "array",
@@ -79,6 +83,8 @@
           "properties": {
             "file": { "type": "string", "pattern": "^[^/\\\\\\s][^/\\\\]*\\.(wgt|tpk)\\.beta$", "description": "The beta's file name in the release: this entry's file plus .beta. Not listed in apps." },
             "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the beta file." },
+            "download_url": { "$ref": "#/$defs/releaseAsset", "description": "Where the beta file is, as download_url on the entry." },
+            "size": { "type": "integer", "minimum": 1, "description": "Size of the beta file in bytes." },
             "version": { "$ref": "#/$defs/line" },
             "app_id": { "$ref": "#/$defs/id" },
             "package_id": { "$ref": "#/$defs/id" },
