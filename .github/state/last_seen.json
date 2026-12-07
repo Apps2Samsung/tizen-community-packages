@@ -164,6 +164,7 @@
   "release:stremio-origin/tizen": "v1.2.0",
   "release:sverrirs/ruv-app-samsung": "2026.08.25-2350",
   "release:sverrirs/ruv-live-samsung": "2026.08.25",
+  "release:thalesv6/scummvm-tizen": "v0.3.1",
   "release:therosaer/SubTizen": "v1.2.1",
   "release:thomasrtg/AIOStreams": "tizen6-v0.7.0-beta.1",
   "release:thomasrtg/native-aio": "v1.2.1",
@@ -172,6 +173,7 @@
   "release:titlog/telegram-tizen": "v1.2.19",
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
   "release:victorreinor/nyx-tv": "v1.12.0",
+  "release:wwns/Tizen5YouTube": "v1.0.0",
   "release:xtivio/xtivio-iptv": "v1.0.14",
   "release:yumata/lampa": "v1.4.1",
   "release:zabique/RadioActive2Samsung": "v1.0.0",
@@ -350,6 +352,7 @@
   "config:release:stremio-origin/tizen": "6240bc9ae2a695c9",
   "config:release:sverrirs/ruv-app-samsung": "5513008340ed5428",
   "config:release:sverrirs/ruv-live-samsung": "a0f535f6561d505e",
+  "config:release:thalesv6/scummvm-tizen": "94d5941832798f6c",
   "config:release:therosaer/SubTizen": "f4a8a0314017e3f9",
   "config:release:thomasrtg/AIOStreams": "92270cc862fe4f56",
   "config:release:thomasrtg/native-aio": "cc6b18a6bc8da4ea",
@@ -358,6 +361,7 @@
   "config:release:titlog/telegram-tizen": "38d448de69f16ca8",
   "config:release:toypoodlegaming/moonlight-chrome-tizen": "ccae73e62fd220db",
   "config:release:victorreinor/nyx-tv": "ed8bbc8f6b9b71b8",
+  "config:release:wwns/Tizen5YouTube": "0a52bb89cd1945aa",
   "config:release:xtivio/xtivio-iptv": "765b617c2e81a8e3",
   "config:release:yumata/lampa": "c22db37b6eba7991",
   "config:release:zabique/RadioActive2Samsung": "e364fc70066d3d6e",
@@ -372,6 +376,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-995",
-  "stale:release:christopherklint97/streamvault": "community-995"
+  "stale:release:MrSimmo/sonance3": "community-997",
+  "stale:release:christopherklint97/streamvault": "community-997"
 }
