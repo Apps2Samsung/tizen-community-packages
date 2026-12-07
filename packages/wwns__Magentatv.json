@@ -1,0 +1,15 @@
+{
+  "name": "MagentaTV",
+  "description": "Standalone MagentaTV Poland (.wgt) app for Samsung Smart TVs running Tizen 5.0 (2019), featuring an embedded Node.js transpiling proxy and Chromium 63 polyfills.",
+  "category": "iptv",
+  "repo": "wwns/Magentatv",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^MagentaTV\\.wgt$",
+      "variant": "Tizen 5.0 (PL)",
+      "output_name": "MagentaTV.wgt"
+    }
+  ]
+}
