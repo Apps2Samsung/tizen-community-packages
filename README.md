@@ -16,7 +16,7 @@
 - [What Is This?](#-what-is-this)
 - [Current Packages](#-current-packages)
 - [Contributing & Requesting Apps](#-contributing--requesting-apps)
-- [Run Your Own Repository](#-run-your-own-repository)
+- [Run Your Own Repository](#%EF%B8%8F-run-your-own-repository)
 - [Use the Catalog in Your Own Tool](#-use-the-catalog-in-your-own-tool)
 - [Security Scanning](#-security-scanning)
 - [Disclaimer](#️-disclaimer)
@@ -361,7 +361,7 @@ Your app should:
 Requests for these get closed as `wontfix`. It isn't gatekeeping: they simply can't work as side-loaded packages.
 
 > 🗂️ **Your own app doesn't fit [What we accept](packages/README.md#-what-we-accept)?** You can still offer it from
-> your [own repository](#-run-your-own-repository): users add it in Apps2Samsung themselves, and you are
+> your [own repository](#%EF%B8%8F-run-your-own-repository): users add it in Apps2Samsung themselves, and you are
 > responsible for having the right to distribute what you publish there.
 
 > 🏨 **Hospitality / hotel TVs (`HG…` models):** side-loading needs developer mode, which is enabled from the
