@@ -2,6 +2,8 @@
   "name": "Chiaki-Tizen",
   "description": "An open source PlayStation remote play project serving as the next-generation of Chiaki.",
   "category": "games",
+  "group": "PS Remote Play",
+  "variant": "Trent407 · Tizen 5.5 and up",
   "repo": "Trent407/chiaki-tizen",
   "repo_label": "Chiaki-Tizen",
   "source": "release",
