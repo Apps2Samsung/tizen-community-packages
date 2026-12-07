@@ -23,6 +23,7 @@ on:
       - 'scripts/build-catalog.sh'
       - 'scripts/build-manifests.sh'
       - 'scripts/check-categories.py'
+      - 'scripts/check-package.py'
       - 'scripts/fetch-asset.sh'
       - 'scripts/package-info.py'
       - 'scripts/scan-packages.py'
@@ -346,7 +347,12 @@ jobs:
             python3 -I scripts/bundle-index.py locate --releases "$releases_json" --tag "$prev_tag" \
               --out prev/catalog.json --files-out prev/files.json
           fi
-          prev_files=$(cat prev/files.json)
+          # A file the previous bundle shipped without being a package (no
+          # application or package id could be read from it: an APK under a
+          # .wgt name, discussion #362) is not something to reuse. Its package
+          # is refreshed in every run until a real package comes out of it.
+          prev_files=$(jq -c --slurpfile c prev/catalog.json \
+            '. - [$c[0].apps[] | select(.app_id == null and .package_id == null) | .file]' prev/files.json)
 
           # --- Full or incremental ---
           full=""
@@ -361,7 +367,7 @@ jobs:
             # rebuilds everything. Unknown diff (new branch, API error) does too.
             changed_files=$(api "https://api.github.com/repos/$GITHUB_REPOSITORY/compare/$BEFORE...$GITHUB_SHA" 2>/dev/null \
               | jq -r '.files[].filename' || true)
-            BUNDLE_SCRIPTS='^scripts/(build-catalog\.sh|build-manifests\.sh|check-categories\.py|fetch-asset\.sh|package-info\.py|scan-packages\.py|unwrap-zip\.sh)$'
+            BUNDLE_SCRIPTS='^scripts/(build-catalog\.sh|build-manifests\.sh|check-categories\.py|check-package\.py|fetch-asset\.sh|package-info\.py|scan-packages\.py|unwrap-zip\.sh)$'
             if [ -z "$changed_files" ] || echo "$changed_files" | grep -qE "$BUNDLE_SCRIPTS"; then
               full="a bundle script changed"
             fi
@@ -996,6 +1002,24 @@ jobs:
           echo "Carried $got of $want files (previous bundle: $PREV_TAG)"
           [ "$got" -eq "$want" ] || { echo "::error::Expected $want carried files, got $got"; exit 1; }
 
+      - name: Drop refreshed files that are not packages
+        # A file without config.xml or tizen-manifest.xml at its root cannot be
+        # installed on a TV (scripts/check-package.py). Removing it here makes
+        # its package come up short, so the next step ships the previous good
+        # version instead and marks the package for a retry.
+        run: |
+          shopt -s nullglob
+          files=(built/*/*.wgt built/*/*.beta external/*.wgt external/*.tpk external/*.beta)
+          [ "${#files[@]}" -gt 0 ] || { echo "No refreshed files."; exit 0; }
+          dropped=0
+          while IFS=$'\t' read -r f why; do
+            echo "::warning title=Not a package::$(basename "$f"): $why. Dropped; the previous version is kept when there is one."
+            echo "- \`$(basename "$f")\` is not a package: $why" >> "$GITHUB_STEP_SUMMARY"
+            rm -f "$f"
+            dropped=$((dropped + 1))
+          done < <(python3 -I scripts/check-package.py "${files[@]}")
+          echo "$dropped of ${#files[@]} refreshed files dropped."
+
       - name: Keep previous files where the refresh came up short
         # A failed build or a new upstream release without the expected asset
         # would drop the app from the bundle. Ship what the last good bundle had
@@ -1004,6 +1028,8 @@ jobs:
         # "located" files are the previous catalog's: fetched in full mode,
         # left where they are in delta mode. Otherwise they come out of the
         # recent release that still holds them and ship as new files.
+        # Either way the previous files are looked at first: when they are
+        # not packages themselves, the package is dropped instead of kept.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FALLBACK: ${{ needs.detect-changes.outputs.fallback }}
@@ -1029,20 +1055,33 @@ jobs:
               args+=(-p "$f")
             done < <(echo "$p" | jq -r '.value.files[]')
             kept=false
-            if [ "$located" = "true" ] && [ "$BUNDLE_MODE" = "delta" ]; then
-              printf '%s\n' "${names[@]}" >> carried.txt
-              kept=true
-            elif [ "$located" = "true" ]; then
-              if python3 -I scripts/bundle-index.py fetch --catalog prev/catalog.json --dir fallback "${names[@]}"; then kept=true; fi
+            got=false
+            dir=fallback
+            if [ "$located" = "true" ]; then
+              # Delta mode: fetched only to be looked at, the files stay where they are.
+              [ "$BUNDLE_MODE" != "delta" ] || dir=$(mktemp -d)
+              if python3 -I scripts/bundle-index.py fetch --catalog prev/catalog.json --dir "$dir" "${names[@]}"; then got=true; fi
             elif gh release download "$tag" -D fallback "${args[@]}"; then
-              kept=true
+              got=true
             fi
+            if [ "$got" = "true" ]; then
+              bad=$(python3 -I scripts/check-package.py "${names[@]/#/$dir/}")
+              if [ -z "$bad" ]; then
+                kept=true
+                [ "$dir" = "fallback" ] || printf '%s\n' "${names[@]}" >> carried.txt
+              else
+                while IFS=$'\t' read -r f why; do
+                  echo "::warning title=Not a package::$(basename "$f") from $tag: $why."
+                done <<< "$bad"
+              fi
+            fi
+            [ "$dir" = "fallback" ] || rm -rf "$dir"
             if [ "$kept" = "true" ]; then
               echo "::warning title=Kept previous version::$id did not refresh - shipping its files from $tag."
               stale=$(echo "$stale" | jq --arg k "stale:$id" --arg v "$tag" '. + {($k): $v}')
             else
               for f in "${names[@]}"; do rm -f "fallback/$f"; done
-              echo "::warning title=Package dropped::$id did not refresh and could not be taken from $tag."
+              echo "::warning title=Package dropped::$id did not refresh and its files from $tag could not be used."
             fi
           done < <(echo "$FALLBACK" | jq -c 'to_entries[]')
           echo "$stale" > stale.json
@@ -1073,19 +1112,21 @@ jobs:
           command -v unzip >/dev/null || sudo apt-get install -y unzip
           for f in final_wgts/*.wgt final_wgts/*.tpk final_wgts/*.beta; do
             [ -e "$f" ] || continue
-            case "${f%.beta}" in *.tpk) manifest=tizen-manifest.xml ;; *) manifest=config.xml ;; esac
+            # By what the file holds, not by its extension: a native package
+            # under a .wgt name (Kodi-Samsung.wgt) installs fine.
             entries=$(unzip -Z1 "$f" 2>/dev/null || true)
             has_manifest=false
-            echo "$entries" | grep -qx "$manifest" && has_manifest=true
+            manifest="config.xml or tizen-manifest.xml"
+            echo "$entries" | grep -qxE 'config\.xml|tizen-manifest\.xml' && has_manifest=true
             if echo "$entries" | grep -qiE '\.(wgt|tpk)$'; then
               if [ "$has_manifest" = "true" ]; then
-                echo "::warning title=Nested archive::$(basename "$f") has a .wgt/.tpk inside next to its own $manifest - shipping it as a package, the inner file is just dead weight."
+                echo "::warning title=Nested archive::$(basename "$f") has a .wgt/.tpk inside next to its own manifest - shipping it as a package, the inner file is just dead weight."
               else
                 echo "::warning title=Nested archive::$(basename "$f") contains a .wgt/.tpk - it is a zip wrapper, not a package. Set \"extract\" in its manifest. Dropping it from this bundle."
                 rm -f "$f"
               fi
             elif [ "$has_manifest" != "true" ]; then
-              echo "::warning title=No $manifest::$(basename "$f") has no $manifest at its root - it may not be a valid package."
+              echo "::warning title=No manifest::$(basename "$f") has no $manifest at its root - it may not be a valid package."
             fi
           done
 
