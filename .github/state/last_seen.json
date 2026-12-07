@@ -38,7 +38,7 @@
   "build:zonya/sendspin-cinema-tizen@main": "366de98dbe7dcb41c606477e8ef50b9a463e1766",
   "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.35",
-  "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.0",
+  "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.1",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.50",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.55",
@@ -379,6 +379,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1003",
-  "stale:release:christopherklint97/streamvault": "community-1003"
+  "stale:release:MrSimmo/sonance3": "community-1004",
+  "stale:release:christopherklint97/streamvault": "community-1004"
 }
