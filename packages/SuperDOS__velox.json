@@ -1,9 +1,10 @@
 {
   "name": "Velox",
-  "description": "Fast Plex client: opens in about a second, smooth scrolling, hardware playback. Tested on Tizen 6.0.",
+  "description": "Fast Plex client: opens in about a second, scrolls smoothly and plays most files directly on the TV, up to 4K. Make it yours: arrange the top bar and Home rows, pick a theme and how subtitles look. Built for Tizen 6.0+, tested on Tizen 10.",
   "category": "media",
   "repo": "SuperDOS/velox",
   "source": "release",
   "branch": "main",
-  "output_name": "velox.wgt"
+  "output_name": "velox.wgt",
+  "preview_image": "https://raw.githubusercontent.com/SuperDOS/velox/main/docs/media/home.jpg"
 }
