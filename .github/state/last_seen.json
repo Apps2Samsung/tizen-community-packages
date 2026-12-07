@@ -178,7 +178,6 @@
   "release:yumata/lampa": "v1.4.1",
   "release:zabique/RadioActive2Samsung": "v1.0.0",
   "release:zabique/Reolink2Samsung": "v1.1.0",
-  "direct:Ahmed-Makled/km-tv": "etag:\"85b477ee1dbcb1aad68b89458e26831c\"|mod:|len:",
   "direct:Apps2Samsung/tizen-community-packages": "etag:\"76c7abc2fc40f84b17ac2acf306749e29bf1461541ceb65d5600f2f5e6555842\"|mod:|len:3130441",
   "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
   "direct:TizenTVWebApp/TVideoPlayer": "etag:\"5ffe8d0002722208c57393676c1d5d0e8f0e0592c1a511f275505455c2d63349\"|mod:|len:61404893",
