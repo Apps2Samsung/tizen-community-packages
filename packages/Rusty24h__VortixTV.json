@@ -1,6 +1,6 @@
 {
   "name": "VortixTV",
-  "description": "High-performance IPTV player supporting Stalker MAC portals, Xtream Codes, M3U playlists, and MPEG-DASH (ClearKey & PlayReady DRM) with 2D EPG and catch-up.",
+  "description": "All in one IPTV player supporting Stalker MAG portals, Xtream Codes, M3U/M3U8, and MPEG-DASH (Widevine, PlayReady & ClearKey DRM). Includes Phone/PC QR setup, multi-profiles, 2D EPG grid with XMLTV, catch-up, Picture-in-Picture / Multi-View Preview, live DVR recording, and translated to 43 languages with RTL support.",
   "category": "iptv",
   "repo": "Rusty24h/VortixTV",
   "source": "release",
