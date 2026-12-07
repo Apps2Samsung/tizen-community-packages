@@ -1,0 +1,11 @@
+{
+  "name": "Rainbow Music Led",
+  "description": "Ambient light for Samsung TVs (2020+) with Skydimond-WiFi controllers: reads the TV picture (video plane, PPI under DRM) and drives the strip; effects, several controllers, remote-friendly launcher.",
+  "category": "tools",
+  "repo": "zippo-2024/rml-tizen-release",
+  "source": "release",
+  "branch": "main",
+  "cert_level": "partner",
+  "flags": ["closed-source"],
+  "assets": [{ "match": "^rml-tizen-v[0-9.]+[.]wgt$", "output_name": "RainbowMusicLed.wgt" }]
+}
