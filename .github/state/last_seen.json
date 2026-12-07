@@ -78,7 +78,7 @@
   "release:RitwickVerma/TizenAmbilight": "v1.0.2",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
   "release:Rusty24h/VortixTV": "2.2.5",
-  "release:Seagey/couch-tv": "v0.13.34",
+  "release:Seagey/couch-tv": "v0.13.35",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
   "release:Stashified/StashZen": "v0.45.0",
@@ -372,6 +372,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-985",
-  "stale:release:christopherklint97/streamvault": "community-985"
+  "stale:release:MrSimmo/sonance3": "community-995",
+  "stale:release:christopherklint97/streamvault": "community-995"
 }
