@@ -1,0 +1,11 @@
+{
+  "name": "Air Player",
+  "description": "IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. Free trial, then a paid license.",
+  "category": "iptv",
+  "repo": "digiplayer001/airplayer.net",
+  "repo_label": "Air Player",
+  "source": "release",
+  "branch": "main",
+  "output_name": "airplayer.wgt",
+  "flags": ["closed-source"]
+}
