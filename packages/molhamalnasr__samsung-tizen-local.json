@@ -1,0 +1,16 @@
+{
+  "name": "Samsung Tizen Local Agent",
+  "description": "100% local companion background service for Home Assistant providing instant foreground app telemetry, app launch/kill RPC, and 60s on-TV Pair Mode.",
+  "category": "tools",
+  "cert_level": "partner",
+  "repo": "molhamalnasr/samsung-tizen-local",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/molhamalnasr/samsung-tizen-local/main/docs/images/tv-pair-mode.png",
+  "assets": [
+    {
+      "match": "^samsung-tizen-local-agent\\.wgt$",
+      "output_name": "SamsungTizenLocalAgent.wgt"
+    }
+  ]
+}
