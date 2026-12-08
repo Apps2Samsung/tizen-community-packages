@@ -1,0 +1,15 @@
+{
+  "name": "Zencast",
+  "description": "Ad-free open-source DLNA video & photo receiver for Samsung TVs (Tizen 5.0+) with a built-in anti-hotlink & HLS proxy, auto-rotating photo frame, minimalist standby screen, bilingual EN/ZH UI, and QR web remote.",
+  "category": "casting",
+  "repo": "crazynomad/zencast",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/crazynomad/zencast/main/docs/assets/screenshots/standby-en.png",
+  "assets": [
+    {
+      "match": "^org\\.zencast\\.tv-.*\\.tpk$",
+      "output_name": "Zencast.tpk"
+    }
+  ]
+}
