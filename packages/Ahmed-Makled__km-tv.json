@@ -7,6 +7,6 @@
   "source": "direct",
   "url": "https://km-tv.pages.dev/downloads/km-tv-samsung.wgt",
   "output_name": "KMTV.wgt",
-  "flags": ["closed-source", "self-updating"],
+  "flags": ["closed-source", "self-updating", "freemium"],
   "preview_image": "https://km-tv.pages.dev/screens/home.webp"
 }

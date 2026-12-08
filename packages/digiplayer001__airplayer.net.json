@@ -7,5 +7,5 @@
   "source": "release",
   "branch": "main",
   "output_name": "airplayer.wgt",
-  "flags": ["closed-source"]
+  "flags": ["closed-source", "paid"]
 }
