@@ -73,7 +73,8 @@
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "enum": ["root", "closed-source", "self-updating"] }
+          "items": { "enum": ["root", "closed-source", "self-updating", "paid", "freemium"] },
+          "not": { "allOf": [{ "contains": { "const": "paid" } }, { "contains": { "const": "freemium" } }] }
         },
         "cert_level": { "const": "partner", "description": "Sign with a Partner certificate. Absent means public." },
         "beta": {

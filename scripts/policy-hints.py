@@ -14,6 +14,9 @@ For every added or changed manifest it looks for:
                  or loads an npm package without a version, but has no
                  "self-updating" flag (packages in --scan-dir, as the security scan
                  downloaded them; build-from-source packages are not downloaded here)
+  pricing        the name, the description or the repo's own description mentions a
+                 trial, premium, a licence, a subscription or similar, but the manifest
+                 has neither the "paid" nor the "freemium" flag
   new-account    the repo or its owner's account is only days old
   fork-group     the repo is a fork of an app already in the catalog and doesn't
                  share its "group"
@@ -50,6 +53,8 @@ UPDATE = re.compile(rb"self.?update|auto.?update|update.?bundle|downloadUpdate|a
 PASSIVE = re.compile(rb"\.(png|jpe?g|gif|svg|webp|ico|woff2?|ttf|otf|md|txt)$|/LICEN[SC]E|/README", re.I)
 RELEASE_FILES = re.compile(rb"browser_download_url|zipball|tarball|/releases/download/")
 WINDOW = 3000
+# pricing: wording that suggests the app itself asks for money.
+PRICING = re.compile(r"\b(?:free[ -]trial|trial|premium|licen[sc]es?|licen[sc]ed|subscriptions?|subscribe|paid|purchases?|activation|pro (?:version|plan)|(?:free|paid) plan|unlock(?:s|ed)?)\b", re.I)
 UPDATE_PATH = re.compile(rb"/updates?(?:/|$)", re.I)
 NPM = re.compile(rb"https?://(?:cdn\.jsdelivr\.net/npm|unpkg\.com)/((?:@[\w.-]+/)?[\w.-]+)(@[\w.^~-]+)?/")
 CODE_FILE = re.compile(r"\.(js|mjs|html?)$", re.I)
@@ -242,6 +247,16 @@ def hints_for(path, catalog, scan_dir, pr_author):
                 if ev:
                     out.append(("self-updating", f"`{out_name}` may download and run newer code: " + "; ".join(ev[:4])
                                 + ". If it really does, add `\"flags\": [\"self-updating\"]` (allowed only from its own repo/domain or the upstream it names). A \"new version available\" notice alone doesn't count."))
+
+    # pricing
+    if not flags & {"paid", "freemium"}:
+        texts = [("name", m.get("name", "")), ("description", m.get("description", "")),
+                 ("repo description", (info or {}).get("description") or "")]
+        words = [f"\"{safe(w.group(0).lower())}\" in the {where}" for where, text in texts for w in [PRICING.search(text)] if w]
+        if words:
+            out.append(("pricing", "Mentions " + ", ".join(words) + ". If the app itself asks for money, add `\"flags\": [\"paid\"]` "
+                        "(stops working or loses its main features without payment) or `\"flags\": [\"freemium\"]` (the main job stays free), "
+                        "and state the terms in the description. A subscription to a service the app is only a client for doesn't count."))
 
     # default-source
     if scan_dir:

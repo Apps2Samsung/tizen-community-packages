@@ -29,6 +29,11 @@ file is valid and ready to merge.
      only rules out taking GPL code and shipping it without source, which breaks its license. We
      can't check this without the source, so the submitter declares it.
   4. The manifest carries `"flags": ["closed-source"]`.
+- **Apps that cost money**, open or closed source, when the price is disclosed:
+  1. The manifest carries the pricing label: `"flags": ["paid"]` or `"flags": ["freemium"]`
+     (see [Pricing](#pricing)).
+  2. The `description` states the terms, for example "15-day free trial, then a paid licence" or
+     "Free on one TV; a paid plan adds more".
 
 ### Never accepted (open or closed source)
 
@@ -80,6 +85,27 @@ distribute it.
 
 Every package, flagged or not, goes through the same ClamAV scan in the sync. A `self-updating`
 package is only scanned at the version the catalogue ships; what it downloads later is not.
+
+### Pricing
+
+Every app is free, freemium or paid. The test: **what happens if you never pay?**
+
+| Pricing | Flag | Meaning |
+|---------|------|---------|
+| Free | none (the default) | Fully usable without paying. Donations don't count. |
+| Freemium | `freemium` | The app keeps doing its main job for free, forever. Paying unlocks extras or raises limits. |
+| Paid | `paid` | The app stops working, or loses its main features, without payment. A free trial doesn't change that. |
+
+- `paid` and `freemium` can't be combined: the schema rejects a manifest with both.
+- The label is about the app itself. A client for a service you pay for elsewhere (your own IPTV
+  subscription, an F1 TV or Spotify account) is free when the app asks for no money of its own.
+- The `description` still states the terms (the trial length, what the paid plan adds), so users
+  read them before installing.
+- A free app gets no label. Apps2Samsung and TV-Store show a "Paid" or "Freemium" badge from the
+  versions that know these labels; older versions ignore them.
+
+Modded, cracked or "premium unlocked" builds and commercial streaming apps stay excluded, with or
+without a label.
 
 ---
 
@@ -136,7 +162,7 @@ one repo with the same `source`, or without a shared `group`.
 | `beta_branch` | string | `build` only. A second branch that is built as the app's beta: see [Beta versions](#-beta-versions). |
 | `enabled` | boolean | `false` retires the package without deleting the file: see [Retiring a package](#-retiring-a-package). Defaults to `true`. |
 | `adult` | boolean | `true` marks an 18+ app: hidden in Apps2Samsung until the user turns on its 18+ toggle, listed in a collapsed README section: see [Adult (18+) apps](#-adult-18-apps). Defaults to `false`. |
-| `flags` | array | `["root"]`, `["closed-source"]`, `["self-updating"]` or a combination. See [What we accept](#-what-we-accept) and [Root packages](#-root-packages). |
+| `flags` | array | Any of `"root"`, `"closed-source"`, `"self-updating"` and one of `"paid"` / `"freemium"`, e.g. `["closed-source", "paid"]`. See [What we accept](#-what-we-accept), [Pricing](#pricing) and [Root packages](#-root-packages). |
 | `moved_to` | object | `{ "url", "fingerprint" }` of the independent repository the app moved to. Apps2Samsung offers users who have the app installed to add it. See [`../docs/repositories.md`](../docs/repositories.md#moving-an-app-out-of-the-official-catalog). |
 | `cert_level` | enum | `"partner"` for an app that only works when signed with a Samsung Partner certificate. Apps2Samsung and TV-Store then sign it with the user's Partner certificate, see [Partner certificate](#-partner-certificate). Defaults to `"public"`. |
 | `preview_image` | string | HTTPS URL of a 16:9 screenshot, shown on the app's card in Apps2Samsung and TV-Store. Host it somewhere stable, the app's own repository is fine. |
@@ -730,6 +756,8 @@ repo with a live one; it needs a distinct `name` and `output_name`:
 - Gains root on the TV? Set `"flags": ["root"]`.
 - Source not in the repository? Set `"flags": ["closed-source"]`.
 - Downloads and runs newer code after install? Set `"flags": ["self-updating"]`.
+- Costs money? Set `"flags": ["paid"]` (stops working or loses its main features without payment)
+  or `"flags": ["freemium"]` (the main job stays free), and state the terms in `description`.
 - The fields match your `source` (see the table above): the schema rejects mismatches, e.g. `url`
   on a `release`, or both `output_name` and `assets` on the same `release`.
 - `output_name` ends in `.wgt` or `.tpk`.
@@ -747,5 +775,5 @@ downloads the file your manifest picks: it fails if that file has no `config.xml
 `tizen-manifest.xml` (not an installable Tizen package). A green check means it's ready.
 
 The bot may also post **Policy hints**: guesses about [What we accept](#-what-we-accept), such as a
-missing `closed-source` or `self-updating` flag, or a fork that should share its original's `group`.
+missing `closed-source`, `self-updating` or pricing flag, or a fork that should share its original's `group`.
 They never fail the check; a maintainer reads them while reviewing.
