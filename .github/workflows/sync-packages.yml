@@ -20,6 +20,7 @@ on:
       - 'packages/*.json'
       - 'apps/**'
       - 'data/categories.json'
+      - 'scripts/added-dates.py'
       - 'scripts/build-catalog.sh'
       - 'scripts/build-manifests.sh'
       - 'scripts/check-categories.py'
@@ -380,7 +381,7 @@ jobs:
             # rebuilds everything. Unknown diff (new branch, API error) does too.
             changed_files=$(api "https://api.github.com/repos/$GITHUB_REPOSITORY/compare/$BEFORE...$GITHUB_SHA" 2>/dev/null \
               | jq -r '.files[].filename' || true)
-            BUNDLE_SCRIPTS='^scripts/(build-catalog\.sh|build-manifests\.sh|check-categories\.py|check-package\.py|fetch-asset\.sh|package-info\.py|scan-packages\.py|unwrap-zip\.sh)$'
+            BUNDLE_SCRIPTS='^scripts/(added-dates\.py|build-catalog\.sh|build-manifests\.sh|check-categories\.py|check-package\.py|fetch-asset\.sh|package-info\.py|scan-packages\.py|unwrap-zip\.sh)$'
             if [ -z "$changed_files" ] || echo "$changed_files" | grep -qE "$BUNDLE_SCRIPTS"; then
               full="a bundle script changed"
             fi
@@ -904,6 +905,10 @@ jobs:
       BUNDLE_MODE: ${{ vars.BUNDLE_MODE == 'delta' && 'delta' || 'full' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The whole history: catalog.json dates each app by the commit that
+          # added its manifest (scripts/added-dates.py).
+          fetch-depth: 0
 
       - name: Start ClamAV install (background)
         # apt runs while the artifacts download below; "Wait for ClamAV" joins it.
@@ -1221,6 +1226,8 @@ jobs:
           # from every user.
           nowhere=$(jq -r '[.apps[] | select((.download_url and .sha256 and .size) | not) | .file] | join(" ")' final_wgts/catalog.json)
           [ -z "$nowhere" ] || { echo "::error title=Bundle not published::catalog.json has no location for: $nowhere"; exit 1; }
+          undated=$(jq '[.apps[] | select(.added | not)] | length' final_wgts/catalog.json)
+          [ "$undated" = 0 ] || echo "::warning title=Apps without an added date::$undated files in catalog.json have no \"added\": is the checkout shallow?"
           now=$(jq '.apps | length' final_wgts/catalog.json)
           before=$(jq '.apps | length' prev/catalog.json)
           echo "catalog.json lists $now files (previous bundle: $before)."

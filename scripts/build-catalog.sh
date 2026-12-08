@@ -37,6 +37,9 @@
 # (sync-packages.yml), and only when the version in the
 # beta file is higher than the version in the stable file: a prerelease that carries the same
 # version is not a newer app. The ids and version are read from the beta file itself.
+# "added" (YYYY-MM-DD, UTC) is the day the file's package manifest landed in packages/, read
+# from git (scripts/added-dates.py): what a client sorts on to show the newest apps. Left out
+# when the checkout has no full history, as in a shallow clone.
 # "download_url", "size" and "sha256" say where each file is (docs/catalog.md, Where the files
 # are). A file in shipped-dir is an asset of the release being published: download-base plus its
 # name. A file named in carried-list did not change and is not in shipped-dir: its entry keeps
@@ -111,6 +114,16 @@ jq -s --slurpfile cats "$CATEGORIES" '
                | sort_by(.name | ascii_downcase) )
   }
 ' "${files[@]}" > "$OUT"
+
+# When each app joined the catalog, from the history of the manifests.
+added_file=$(mktemp)
+python3 -I "$(dirname "$0")/added-dates.py" "$PKG_DIR" > "$added_file"
+tmp=$(mktemp)
+jq --slurpfile added "$added_file" '
+  .apps |= map(. + ($added[0][.file] as $d | if $d then { added: $d } else {} end))
+' "$OUT" > "$tmp"
+mv "$tmp" "$OUT"
+rm -f "$added_file"
 
 # Removed entries: ids and first-removed date from the previous release, when there is one.
 # Read from a file, not --argjson: one argument is capped at 128 KB on Linux (exit 126,
@@ -193,4 +206,4 @@ if [ -n "$SHIPPED_DIR" ]; then
 fi
 
 rm -f "$prev_file"
-echo "Wrote $OUT: $(jq '.apps | length' "$OUT") files ($(jq '[.apps[] | select(.beta)] | length' "$OUT") with a beta), $(jq '[.apps[] | .group // .file] | unique | length' "$OUT") apps, $(jq '.removed | length' "$OUT") removed ($(jq '[.removed[] | select(.package_ids)] | length' "$OUT") with ids)"
+echo "Wrote $OUT: $(jq '.apps | length' "$OUT") files ($(jq '[.apps[] | select(.beta)] | length' "$OUT") with a beta), $(jq '[.apps[] | .group // .file] | unique | length' "$OUT") apps, $(jq '[.apps[] | select(.added)] | length' "$OUT") files with an added date, $(jq '.removed | length' "$OUT") removed ($(jq '[.removed[] | select(.package_ids)] | length' "$OUT") with ids)"

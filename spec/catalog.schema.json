@@ -65,6 +65,7 @@
         "app_id": { "$ref": "#/$defs/id" },
         "package_id": { "$ref": "#/$defs/id" },
         "required_version": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)*$", "description": "Lowest Tizen version the package installs on." },
+        "added": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "The date (UTC) the app's manifest was merged into this catalog. Sort on it to show the newest apps." },
         "download_url": { "$ref": "#/$defs/releaseAsset", "description": "Where the file is: an asset of a release of this repository, not always the release this catalog.json is in (docs/catalog.md, Where the files are)." },
         "size": { "type": "integer", "minimum": 1, "description": "Size of the file in bytes." },
         "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "SHA-256 of the file." },
