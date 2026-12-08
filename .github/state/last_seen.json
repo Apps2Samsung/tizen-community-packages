@@ -383,6 +383,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1010",
-  "stale:release:christopherklint97/streamvault": "community-1010"
+  "stale:release:MrSimmo/sonance3": "community-1011",
+  "stale:release:christopherklint97/streamvault": "community-1011"
 }
