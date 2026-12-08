@@ -104,6 +104,7 @@
   "release:d7ooye/sard-samsung": "v0.2.5",
   "release:detain/phlix-tizen-client": "v1.1.0",
   "release:developerdmar-cpu/TV-Hub": "v1.0.0",
+  "release:digiplayer001/airplayer.net": "v1.3.5",
   "release:dos-ise/GB-EMU_Tizen": "v1.2.1",
   "release:dos-ise/doom-tizen": "v1.21",
   "release:dos-ise/eduke32-tizen": "v0.11",
@@ -295,6 +296,7 @@
   "config:release:d7ooye/sard-samsung": "607b3d0ed066f615",
   "config:release:detain/phlix-tizen-client": "74eb0fa6c3b07190",
   "config:release:developerdmar-cpu/TV-Hub": "78334443f3d28aff",
+  "config:release:digiplayer001/airplayer.net": "4e0a1aeae952cf59",
   "config:release:dos-ise/GB-EMU_Tizen": "3944346e2bca7c79",
   "config:release:dos-ise/doom-tizen": "b412ba5e472bf29f",
   "config:release:dos-ise/eduke32-tizen": "c0c7d154241f5bcc",
@@ -381,6 +383,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1009",
-  "stale:release:christopherklint97/streamvault": "community-1009"
+  "stale:release:MrSimmo/sonance3": "community-1010",
+  "stale:release:christopherklint97/streamvault": "community-1010"
 }
