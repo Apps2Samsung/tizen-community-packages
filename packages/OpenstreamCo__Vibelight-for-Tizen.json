@@ -1,0 +1,12 @@
+{
+  "name": "Vibelight",
+  "description": "Native Moonlight client for Samsung TVs with Tizen 7 or newer, written from scratch in C# for low latency: H.264, HEVC and AV1 up to 4K60, HDR10, gamepads, keyboard and mouse. Streams from Sunshine, Apollo or Vibepollo on the PC.",
+  "category": "games",
+  "repo": "OpenstreamCo/Vibelight-for-Tizen",
+  "repo_label": "OpenstreamCo",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^Vibelight[.]tpk$", "output_name": "Vibelight.tpk" }
+  ]
+}
