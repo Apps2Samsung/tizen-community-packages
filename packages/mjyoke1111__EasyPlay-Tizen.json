@@ -1,6 +1,6 @@
 {
-  "name": "EasyPlay Tizen",
-  "description": "Bring-your-own-sources media and IPTV player for Samsung Tizen 5.0+ TVs: direct HLS/DASH/MP4 streams, M3U playlists, Stremio-compatible addons, QR/6-digit Quick-Pair to your own self-hosted Easy Play LAN server, cross-device sync, remote channel zapping and gamepad support. Hosts no media.",
+  "name": "easyPLAY Tizen",
+  "description": "Bring-your-own-sources cinema, Stremio/Nuvio addon, AIOMetadata, and IPTV player for Samsung Tizen 5.0+ TVs: direct HLS/DASH/MP4 playback, 24h EPG timeline, 2x2 Multi-View, 0-9 numpad zapping, 5% overscan mode, 6-digit QR Quick-Pair to your own self-hosted easyPLAY LAN server, and gamepad support. Hosts no media.",
   "category": "media",
   "repo": "mjyoke1111/EasyPlay-Tizen",
   "source": "release",
