@@ -40,7 +40,7 @@
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.35",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.2",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
-  "release:Apps2Samsung/TV-Store": "v0.3.50",
+  "release:Apps2Samsung/TV-Store": "v0.3.51",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.56",
   "release:Artic0din/Auger-Tizen": "v0.32.1",
   "release:BQRA/televis-tizen": "2.2.4",
@@ -387,6 +387,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1014",
-  "stale:release:christopherklint97/streamvault": "community-1014"
+  "stale:release:MrSimmo/sonance3": "community-1015",
+  "stale:release:christopherklint97/streamvault": "community-1015"
 }
