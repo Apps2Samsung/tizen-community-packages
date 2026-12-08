@@ -9,7 +9,8 @@ description) come from the manifests; the Version column comes from
 .github/state/last_seen.json. Manifests with "enabled": false are retired - the
 sync no longer ships them, so they are left out of the tables and the badge.
 Manifests with "adult": true are kept out of the category sections and listed
-in their own collapsed 18+ section after them.
+in their own collapsed 18+ section after them. A manifest flagged "paid" or
+"freemium" gets that label after its name; a free app (neither flag) gets none.
 
 Everything between the packages:start / packages:end markers is replaced;
 the rest of the README is left untouched. Likewise between categories:start /
@@ -72,10 +73,18 @@ def manifests():
             yield d
 
 
+PRICING = {"paid": "Paid", "freemium": "Freemium"}
+
+
+def pricing(d):
+    """The pricing label after a manifest's name in the table: '' for a free app."""
+    return "".join(f" `{PRICING[f]}`" for f in d.get("flags", []) if f in PRICING)
+
+
 def table(items):
     out = ["| \U0001F9E9 Application | \U0001F4DD Description | ⚙️ Version |",
            "|----------------|----------------|------------|"]
-    out += [f"| **{n}**<br>{link} | {desc} | `{v}` |" for n, link, desc, v in items]
+    out += [f"| **{n}**{price}<br>{link} | {desc} | `{v}` |" for n, price, link, desc, v in items]
     return out
 
 
@@ -95,7 +104,7 @@ def section():
         forge = "gitlab.com" if d.get("host") == "gitlab" else "github.com"
         cat = d.get("category") if d.get("category") in titles else "other"
         (adult if d.get("adult") is True else groups[cat]).append((
-            d["name"], f"[{label}](https://{forge}/{repo})",
+            d["name"], pricing(d), f"[{label}](https://{forge}/{repo})",
             first_sentence(d["description"]).replace("|", "\\|"),
             ver.get(f"{d['source']}:{repo.lower()}", "n/a"),
         ))

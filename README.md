@@ -331,7 +331,8 @@ Each app is defined by **one JSON file** in the [`packages/`](packages/) folder.
 
 Your app should:
 - Meet [What we accept](packages/README.md#-what-we-accept): open source under any license that allows redistribution, or closed
-  source with the author's permission and the `closed-source` label
+  source with the author's permission and the `closed-source` label. An app that costs money carries
+  the `paid` or `freemium` label and states its terms in the description
 - Be virus/malware-free
 - Be tested on at least one Tizen device or emulator
 

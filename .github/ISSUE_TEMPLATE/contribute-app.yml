@@ -96,6 +96,24 @@ body:
     validations:
       required: true
 
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: "💶 Pricing"
+      description: |
+        What happens if the user never pays?
+        • **Free**: fully usable without paying (donations don't count)
+        • **Freemium**: the app keeps doing its main job for free, forever; paying unlocks extras or raises limits
+        • **Paid**: the app stops working, or loses its main features, without payment (also after a free trial)
+        Freemium or Paid: state the terms in the description, e.g. "15-day free trial, then a paid licence".
+        See [Pricing](https://github.com/Apps2Samsung/tizen-community-packages/blob/main/packages/README.md#pricing).
+      options:
+        - Free
+        - Freemium
+        - Paid
+    validations:
+      required: true
+
   - type: input
     id: output_name
     attributes:
