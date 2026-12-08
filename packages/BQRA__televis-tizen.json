@@ -8,6 +8,7 @@
   "branch": "main",
   "output_name": "Televis.wgt",
   "flags": [
-    "closed-source"
+    "closed-source",
+    "paid"
   ]
 }
