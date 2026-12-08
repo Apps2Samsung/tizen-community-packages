@@ -59,7 +59,7 @@
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
   "release:MrSimmo/sonance3": "v3.15",
   "release:Nur-allhi/en-tvplayer": "v3.2.0",
-  "release:NuvioMedia/NuvioTVSmart": "1.5.5",
+  "release:NuvioMedia/NuvioTVSmart": "1.5.6",
   "release:OneLiberty/moonlight-chrome-tizen": "v1.2.1",
   "beta:OneLiberty/moonlight-chrome-tizen": "testing-12465150096|Moonlight-Chrome.wgt.beta",
   "release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "v2.4.0",
@@ -69,7 +69,7 @@
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.43.0-20261207-1348",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.45.0-20261208-1744",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.17.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.4",
@@ -387,6 +387,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1013",
-  "stale:release:christopherklint97/streamvault": "community-1013"
+  "stale:release:MrSimmo/sonance3": "community-1014",
+  "stale:release:christopherklint97/streamvault": "community-1014"
 }
