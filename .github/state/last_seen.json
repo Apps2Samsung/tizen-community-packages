@@ -180,6 +180,7 @@
   "release:yumata/lampa": "v1.4.1",
   "release:zabique/RadioActive2Samsung": "v1.0.0",
   "release:zabique/Reolink2Samsung": "v1.1.0",
+  "release:zippo-2024/rml-tizen-release": "0.1.0",
   "direct:Ahmed-Makled/km-tv": "etag:\"65408bbf7c748f8799d990561904fc50\"|mod:|len:",
   "direct:Apps2Samsung/tizen-community-packages": "etag:\"76c7abc2fc40f84b17ac2acf306749e29bf1461541ceb65d5600f2f5e6555842\"|mod:|len:3130441",
   "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
@@ -369,6 +370,7 @@
   "config:release:yumata/lampa": "c22db37b6eba7991",
   "config:release:zabique/RadioActive2Samsung": "e364fc70066d3d6e",
   "config:release:zabique/Reolink2Samsung": "de4596b8a09b7ccb",
+  "config:release:zippo-2024/rml-tizen-release": "e8c28412b5f4e61b",
   "config:direct:Ahmed-Makled/km-tv": "2fff01fa9413dfc4",
   "config:direct:Apps2Samsung/tizen-community-packages": "ddd29c308be438d0",
   "config:direct:KaashDev/TVapp": "8b70a432757fe0ce",
@@ -379,6 +381,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1008",
-  "stale:release:christopherklint97/streamvault": "community-1008"
+  "stale:release:MrSimmo/sonance3": "community-1009",
+  "stale:release:christopherklint97/streamvault": "community-1009"
 }
