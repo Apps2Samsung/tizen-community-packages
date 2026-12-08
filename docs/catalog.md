@@ -61,6 +61,7 @@ not in bundle order (it had `community-999` before `community-1001`).
       "package_id": "org.example.retrogame",
       "required_version": "6.0",
       "version": "2.0.1",
+      "added": "2026-09-14",
       "download_url": "https://github.com/Apps2Samsung/tizen-community-packages/releases/download/community-941/RetroGame.tpk",
       "size": 19922944,
       "sha256": "5d0e5f2c1f1a4f6f9a3f0a7c2b9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d"
@@ -104,6 +105,7 @@ not in bundle order (it had `community-999` before `community-1001`).
 | `app_id`, `package_id` | | The ids in the package's manifest. Match installed apps on these. A `.wgt` has a 10-character package id (`AbCdE12345`), a `.tpk` a reverse-DNS one. |
 | `required_version` | | The lowest Tizen version the package installs on (`required_version` of a `.wgt`, `api-version` of a `.tpk`). Don't offer it to an older TV: the install fails with error 118. |
 | `download_url`, `size`, `sha256` | ✅ (bundles since December 2026) | Where the file is, its size in bytes and its SHA-256 (64 lowercase hex). See [Where the files are](#where-the-files-are). |
+| `added` | | The date (UTC, `YYYY-MM-DD`) the app was added to this catalog. See [Newest apps](#newest-apps). |
 | `adult` | | `true` for 18+ content. **Hide it until the user opts in.** Absent means false. |
 | `flags` | | Any of `root` (gains root and runs a service from boot; the user must then set Developer Mode's Host PC IP to `127.0.0.1`), `closed-source` (the source is not public; the author allows this catalog to ship it), `self-updating` (downloads and runs newer code after install, outside this catalog and its scan), `paid` (stops working, or loses its main features, without payment; a trial may come first) and `freemium` (the main job stays free forever; paying unlocks extras or raises limits). `paid` and `freemium` never come together, and an entry with neither is free. Show them to the user before install. |
 | `cert_level` | | `partner`: the app only works when signed with a Samsung **Partner** certificate. Absent means a Public certificate is enough. |
@@ -114,6 +116,19 @@ not in bundle order (it had `community-999` before `community-1001`).
 
 `version`, `app_id`, `package_id` and `required_version` are read from the package itself. They are
 left out, never empty, when the package doesn't carry them.
+
+### Newest apps
+
+`added` is the day the app's manifest was merged into this repository. It never changes afterwards: not
+when the app gets an update, not when its files are renamed, and not when it is disabled for a while and
+comes back. To show the newest apps, sort on it, newest first.
+
+- Every file of one manifest has the same date, so a new variant of an old app is not new. Files of one
+  `group` can still come from different manifests: **take the earliest `added` of the group**.
+- An entry without `added` (bundles before December 2026, or a build without the git history) is not new.
+  Sort it last.
+- `download_url` is not a substitute. The release in it says when the file last **changed**, which is what
+  to sort on for "recently updated": the higher the number in `community-<number>`, the later.
 
 ### Beta versions
 

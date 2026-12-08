@@ -268,6 +268,10 @@ compares `version` with what the TV reports after an install. TV-Store labels an
 it with `install failed[118, -19]` (TV-Store#44). None of these come from the manifest in this
 folder; they are read from the package itself.
 
+Each entry also gets `added`, the day this manifest was merged, read from the git history
+([`../scripts/added-dates.py`](../scripts/added-dates.py)). Clients sort on it to show the newest apps.
+There is nothing to fill in: renaming the manifest file or disabling the package for a while keeps the date.
+
 Other tools read `catalog.json` too. Its format, and what may change without notice, is in
 [`../docs/catalog.md`](../docs/catalog.md): a field added to the catalog goes there and into
 [`../spec/catalog.schema.json`](../spec/catalog.schema.json) in the same pull request.

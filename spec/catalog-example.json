@@ -27,6 +27,7 @@
       "package_id": "ExmplPlyr0",
       "required_version": "5.5",
       "version": "1.2.0",
+      "added": "2026-12-01",
       "download_url": "https://github.com/Apps2Samsung/tizen-community-packages/releases/download/community-1002/ExamplePlayer.wgt",
       "size": 3145728,
       "sha256": "24a5619fe29b3826453d60100ef9a4cefe87ee0aaa0099de90d4de5bba217e20",
@@ -98,6 +99,7 @@
       "package_id": "org.example.retrogame",
       "required_version": "4.0",
       "version": "2.0.1",
+      "added": "2026-09-14",
       "download_url": "https://github.com/Apps2Samsung/tizen-community-packages/releases/download/community-941/RetroGame-legacy.tpk",
       "size": 18874368,
       "sha256": "9e80c833b91791bac10aa9170eba9031e8545b727a60ab837dcb0042b4920cf3"
@@ -117,6 +119,7 @@
       "package_id": "org.example.retrogame",
       "required_version": "6.0",
       "version": "2.0.1",
+      "added": "2026-09-14",
       "download_url": "https://github.com/Apps2Samsung/tizen-community-packages/releases/download/community-941/RetroGame.tpk",
       "size": 19922944,
       "sha256": "61e5304bd4500cac9c236226b55c2f19f0543a5f5f813b02674e3840c5055f9b"

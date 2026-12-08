@@ -16,6 +16,8 @@ on:
       - 'scripts/test-repo-spec.py'
       - 'scripts/package-info.py'
       - 'scripts/scan-packages.py'
+      - 'scripts/added-dates.py'
+      - 'scripts/test-added-dates.py'
       - 'scripts/build-catalog.sh'
       - 'scripts/check-categories.py'
       - 'scripts/test-catalog-spec.py'
@@ -31,6 +33,8 @@ on:
       - 'scripts/test-repo-spec.py'
       - 'scripts/package-info.py'
       - 'scripts/scan-packages.py'
+      - 'scripts/added-dates.py'
+      - 'scripts/test-added-dates.py'
       - 'scripts/build-catalog.sh'
       - 'scripts/check-categories.py'
       - 'scripts/test-catalog-spec.py'
@@ -113,6 +117,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          # The whole history, so the built catalog carries "added" as a release's does.
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
@@ -123,6 +129,8 @@ jobs:
         run: |
           bash scripts/build-catalog.sh packages "$RUNNER_TEMP/built.json"
           python3 -I scripts/test-catalog-spec.py "$RUNNER_TEMP/built.json"
+      - name: The added dates come out of the git history
+        run: python3 -I scripts/test-added-dates.py
       - name: The latest release's catalog.json matches the schema
         # The published file has what a fresh build can't: version and ids read from the packages.
         env:
