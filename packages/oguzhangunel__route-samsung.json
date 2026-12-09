@@ -1,0 +1,12 @@
+{
+  "name": "Route",
+  "description": "IPTV player for your own Xtream login or M3U list: films and series with posters, Live TV with a now/next guide, profiles with PIN and age limits. No channels included. Needs Route Premium, bought in Route's iPhone or Android app (14-day free trial for new subscribers); Watch free plays openly licensed films and videos without an account.",
+  "category": "iptv",
+  "repo": "oguzhangunel/route-samsung",
+  "repo_label": "Route",
+  "source": "release",
+  "branch": "main",
+  "output_name": "Route.wgt",
+  "flags": ["closed-source", "paid"],
+  "preview_image": "https://raw.githubusercontent.com/oguzhangunel/route-samsung/main/preview.png"
+}
