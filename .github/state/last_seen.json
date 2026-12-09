@@ -27,7 +27,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "d17d0651d687653acfb201ac82bf4d19c8a975d5",
-  "build:pley-media-server/pley@master": "faaffd49f03bed9433cd2d226ba6db2f9c6c9392",
+  "build:pley-media-server/pley@master": "e6196923d1e60669cf6c094d5c3f271fe73ea631",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -80,7 +80,7 @@
   "release:RitwickVerma/TizenAmbilight": "v1.0.2",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
   "release:Rusty24h/VortixTV": "2.2.6",
-  "release:Seagey/couch-tv": "v0.13.37",
+  "release:Seagey/couch-tv": "v0.13.38",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
   "release:Stashified/StashZen": "v0.45.0",
@@ -389,6 +389,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1017",
-  "stale:release:christopherklint97/streamvault": "community-1017"
+  "stale:release:MrSimmo/sonance3": "community-1018",
+  "stale:release:christopherklint97/streamvault": "community-1018"
 }
