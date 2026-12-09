@@ -1,0 +1,14 @@
+{
+  "name": "Lumen",
+  "description": "Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. Needs Vetro and its Lumen Shard (Vetro Shards catalog); then choose it in Vetro › Launcher › Custom launcher. Formerly Vetro Home.",
+  "category": "home",
+  "flags": ["self-updating"],
+  "repo": "itsjustdeepred/lumen",
+  "repo_label": "itsjustdeepred",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^Lumen[.]wgt$", "output_name": "Lumen.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/itsjustdeepred/lumen/main/docs/screenshots/home.png"
+}
