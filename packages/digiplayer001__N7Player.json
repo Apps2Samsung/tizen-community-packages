@@ -1,0 +1,14 @@
+{
+  "name": "N7Player IPTV",
+  "description": "IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist, synced with a free N7Player account. Free trial, then a paid license.",
+  "category": "iptv",
+  "repo": "digiplayer001/N7Player",
+  "repo_label": "N7Player",
+  "source": "release",
+  "branch": "main",
+  "output_name": "n7player.wgt",
+  "flags": [
+    "closed-source",
+    "paid"
+  ]
+}
