@@ -1,0 +1,20 @@
+{
+  "name": "Moonlight (Tizen 5.0)",
+  "description": "Native Moonlight client for NVIDIA GameStream, Sunshine and Wolf on Tizen 5.0 TVs, where the other Moonlight builds do not run: hardware H.264 and HEVC up to 4K, no root. Install both files: the host first, then the app. Tested on one TV model so far.",
+  "category": "games",
+  "repo": "WMP/moonlight-tizen50",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^org[.]moonlight[.]host-[0-9.]+[.]tpk$",
+      "variant": "1. Host (install first)",
+      "output_name": "Moonlight-Tizen50-Host.tpk"
+    },
+    {
+      "match": "^Moonlight-[0-9.]+[.]wgt$",
+      "variant": "2. App",
+      "output_name": "Moonlight-Tizen50.wgt"
+    }
+  ]
+}
