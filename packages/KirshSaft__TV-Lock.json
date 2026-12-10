@@ -1,0 +1,10 @@
+{
+  "name": "TV-Lock",
+  "description": "Offline 4-digit PIN parental lock for Samsung Tizen TVs: lock individual apps, Live TV, HDMI inputs, or all apps using Samsung's native 123 number bar.",
+  "category": "tools",
+  "repo": "KirshSaft/TV-Lock",
+  "source": "release",
+  "branch": "master",
+  "output_name": "TV-Lock.wgt",
+  "preview_image": "https://raw.githubusercontent.com/KirshSaft/TV-Lock/master/docs/screenshot-lock.png"
+}
