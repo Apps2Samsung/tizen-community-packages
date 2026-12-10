@@ -1,5 +1,7 @@
 {
   "name": "Vetro Home",
+  "enabled": false,
+  "removed": {"reason": "superseded", "note": "Renamed to Lumen, which replaces it.", "package_ids": ["VHomeTV001"], "app_ids": ["VHomeTV001.VetroHome"]},
   "description": "Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. Needs Vetro and its Vetro Home Shard (Vetro Shards catalog); then choose it in Vetro › Launcher › Custom launcher.",
   "category": "home",
   "flags": ["self-updating"],
