@@ -126,7 +126,7 @@
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
   "release:iqui27/nuvio-native-legacy": "v2.0.8",
   "release:itsjustdeepred/frigate-viewer": "v0.1.0",
-  "release:itsjustdeepred/vetro-home": "v0.6.0",
+  "release:itsjustdeepred/lumen": "v0.7.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
   "release:josepvarela/OsmTwichPlayer": "v3.0.6",
   "release:kingflooow/floh-iptv": "v1.7.0",
@@ -323,7 +323,7 @@
   "config:release:igFr0sty/kick-tv-tizen-tr": "0032000b4eba897b",
   "config:release:iqui27/nuvio-native-legacy": "f9c67db7aef9adc5",
   "config:release:itsjustdeepred/frigate-viewer": "9cda325b1e17b08a",
-  "config:release:itsjustdeepred/vetro-home": "71b5e45280389344",
+  "config:release:itsjustdeepred/lumen": "2fcf6a957e411970",
   "config:release:janrydzewski/kick-tv-2.0": "cb85c20f71e895c0",
   "config:release:josepvarela/OsmTwichPlayer": "6aac09e421ed216c",
   "config:release:kingflooow/floh-iptv": "bb1c6e5df427e704",
@@ -394,6 +394,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1023",
-  "stale:release:christopherklint97/streamvault": "community-1023"
+  "stale:release:MrSimmo/sonance3": "community-1024",
+  "stale:release:christopherklint97/streamvault": "community-1024"
 }
