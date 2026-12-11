@@ -1,0 +1,13 @@
+{
+  "name": "Famcue",
+  "description": "Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. Needs a free Famcue account. No channels or addons included.",
+  "category": "iptv",
+  "flags": ["closed-source"],
+  "repo": "VMrenato/famcue-downloads",
+  "repo_label": "Famcue",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "Famcue.wgt", "output_name": "Famcue.wgt" }
+  ]
+}
