@@ -1,0 +1,13 @@
+{
+  "name": "OmarchyTV",
+  "description": "Omarchy-style home screen for the TV: your installed apps and inputs in a tiling layout, 32 themes with TV wallpapers, the Omarchy Pulse screensaver, an arcade and the Cinemarchy media hub. Optionally links to an Omarchy, Linux or macOS PC. Unofficial fan project.",
+  "category": "home",
+  "repo": "piermark/omarchytv",
+  "repo_label": "Marco Porro",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^OmarchyTV-tizen-.*-unsigned[.]wgt$", "output_name": "OmarchyTV.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/piermark/omarchytv/main/docs/media/tizen-home.jpg"
+}
