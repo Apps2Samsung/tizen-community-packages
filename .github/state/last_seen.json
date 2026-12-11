@@ -160,6 +160,7 @@
   "release:opencream-ai/opencream-tv": "v0.1.5",
   "release:pebeto/tizen-steam-link": "v0.4.2",
   "release:pedr/spelunkrtv-tizen-app": "v1.1.0",
+  "release:piermark/omarchytv": "v2.24.0",
   "release:pley-media-server/pley": "release-2026-12-10",
   "release:popdollar/Fladder-Tizen": "Tizen",
   "release:reisxd/HyperTizen": "v1.0.0",
@@ -191,7 +192,7 @@
   "release:zabique/RadioActive2Samsung": "v1.0.0",
   "release:zabique/Reolink2Samsung": "v1.1.0",
   "release:zippo-2024/rml-tizen-release": "0.1.2",
-  "direct:Ahmed-Makled/km-tv": "etag:\"14cf6df4b0c13a2365ce26b64c8b0a42\"|mod:|len:",
+  "direct:Ahmed-Makled/km-tv": "etag:\"7f708f84ee3575b8daa6e8eb90ea5419\"|mod:|len:",
   "direct:Apps2Samsung/tizen-community-packages": "etag:\"76c7abc2fc40f84b17ac2acf306749e29bf1461541ceb65d5600f2f5e6555842\"|mod:|len:3130441",
   "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
   "direct:TizenTVWebApp/TVideoPlayer": "etag:\"5ffe8d0002722208c57393676c1d5d0e8f0e0592c1a511f275505455c2d63349\"|mod:|len:61404893",
@@ -360,6 +361,7 @@
   "config:release:opencream-ai/opencream-tv": "e095dc5655cc5ba0",
   "config:release:pebeto/tizen-steam-link": "e5c1fd2591ce77a1",
   "config:release:pedr/spelunkrtv-tizen-app": "f5a62b3cc6bf6525",
+  "config:release:piermark/omarchytv": "7ee7fd90a1021f4b",
   "config:release:pley-media-server/pley": "5b4ff0f77c1b20ba",
   "config:release:popdollar/Fladder-Tizen": "94ba722553f6eec2",
   "config:release:reisxd/HyperTizen": "285843a688c535b6",
@@ -400,6 +402,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1028",
-  "stale:release:christopherklint97/streamvault": "community-1028"
+  "stale:release:MrSimmo/sonance3": "community-1029",
+  "stale:release:christopherklint97/streamvault": "community-1029"
 }
