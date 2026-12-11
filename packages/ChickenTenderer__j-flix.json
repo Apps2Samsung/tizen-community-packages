@@ -1,0 +1,10 @@
+{
+  "name": "J-FLIX",
+  "description": "Plex client for Samsung TVs: opens fast, direct-plays your media, with music, insights, live settings previews and a customisable UI.",
+  "category": "media",
+  "repo": "ChickenTenderer/j-flix",
+  "source": "release",
+  "branch": "main",
+  "output_name": "j-flix.wgt",
+  "preview_image": "https://raw.githubusercontent.com/ChickenTenderer/j-flix/main/docs/media/home.jpg"
+}
