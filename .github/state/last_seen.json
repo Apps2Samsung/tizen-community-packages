@@ -1,4 +1,5 @@
 {
+  "build:Amedeo2027/nour-tv@main": "8e435bfd6000b1d5963aad6b4bf217eb6fb3b12f",
   "build:Bryan-Cee/Ambient@main": "73bc869632ddb9567cde24989fdb137743d0b5b9",
   "build:CtznSniiips/Lobby@main": "1c239ce809fede593771ce1146dc194d32cab992",
   "build:DmitryMaksakov/samsung-tv-iperf3@main": "d20ac9f65531ff754f79a8490efb548c5fefdbb5",
@@ -72,7 +73,7 @@
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.46.0-20261210-1051",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.47.0-20261211-1044",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.17.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.4",
@@ -194,7 +195,7 @@
   "release:zabique/RadioActive2Samsung": "v1.0.0",
   "release:zabique/Reolink2Samsung": "v1.1.0",
   "release:zippo-2024/rml-tizen-release": "0.1.2",
-  "direct:Ahmed-Makled/km-tv": "etag:\"a426b16d3dbb3d3289b8807fbd9ef5c5\"|mod:|len:",
+  "direct:Ahmed-Makled/km-tv": "etag:\"98307ec84c551863df9e801d62c8a44b\"|mod:|len:",
   "direct:Apps2Samsung/tizen-community-packages": "etag:\"76c7abc2fc40f84b17ac2acf306749e29bf1461541ceb65d5600f2f5e6555842\"|mod:|len:3130441",
   "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
   "direct:TizenTVWebApp/TVideoPlayer": "etag:\"5ffe8d0002722208c57393676c1d5d0e8f0e0592c1a511f275505455c2d63349\"|mod:|len:61404893",
@@ -204,6 +205,7 @@
   "direct:jhassan8/crunchyroll-tizen": "etag:\"ea42374bad2f0c3e13e33095f7e617e2b025641aea2039e9d4ad9b1838bbba3c\"|mod:|len:978485",
   "direct:prog4food/ottplay-foss-thin-clients": "etag:\"0x8DAFBC24D128479\"|mod:Sat, 21 Jan 2023 15:15:16 GMT|len:10090",
   "direct:yadPe/PlayerAVPlay": "etag:\"86d18fae091a6bb45afea7897ba07656ac8c1c6123440d25cddd8ca944129b26\"|mod:|len:32385",
+  "config:build:Amedeo2027/nour-tv": "da332cea211d603f",
   "config:build:Bryan-Cee/Ambient": "039fb62c4d9056cb",
   "config:build:CtznSniiips/Lobby": "bbd8e8699f71ea29",
   "config:build:DmitryMaksakov/samsung-tv-iperf3": "1c30d7758a87a630",
@@ -406,6 +408,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1032",
-  "stale:release:christopherklint97/streamvault": "community-1032"
+  "stale:release:MrSimmo/sonance3": "community-1033",
+  "stale:release:christopherklint97/streamvault": "community-1033"
 }
