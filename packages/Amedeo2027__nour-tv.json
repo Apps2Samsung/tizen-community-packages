@@ -1,0 +1,11 @@
+{
+  "name": "Nour TV",
+  "description": "30-day free trial, then activation required (introductory pricing for the first 1000 subscribers: 2.50/year or 4.99 lifetime). IPTV player for Samsung Tizen TVs: live TV, movies and series from your own M3U or Xtream playlist. No channels or subscription included.",
+  "category": "iptv",
+  "flags": ["paid"],
+  "repo": "Amedeo2027/nour-tv",
+  "source": "build",
+  "branch": "main",
+  "skip_npm": true,
+  "output_name": "Nour-TV.wgt"
+}
