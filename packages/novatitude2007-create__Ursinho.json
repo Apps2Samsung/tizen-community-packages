@@ -1,0 +1,9 @@
+{
+  "name": "O Ursinho Faminto",
+  "description": "Ajude o ursinho faminto a pegar as maçãs que caem do céu movendo-o para a esquerda e direita, em um jogo colorido e sem game over focado na diversão.",
+  "category": "games",
+  "repo": "novatitude2007-create/Ursinho",
+  "source": "release",
+  "branch": "main",
+  "output_name": "ursinho-faminto.wgt"
+}
