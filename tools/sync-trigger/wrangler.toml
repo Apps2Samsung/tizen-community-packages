@@ -1,0 +1,12 @@
+name = "tizen-sync-trigger"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[triggers]
+# UTC, every two hours. Offset from the 23 */2 schedule in sync-packages.yml
+# so the two do not start together when GitHub does fire its own.
+crons = ["53 1-23/2 * * *"]
+
+[observability]
+enabled = true
