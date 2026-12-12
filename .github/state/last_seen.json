@@ -182,13 +182,12 @@
   "release:therosaer/SubTizen": "v1.2.1",
   "release:thomasrtg/AIOStreams": "tizen6-v0.7.0-beta.1",
   "release:thomasrtg/native-aio": "v1.3.0",
-  "release:titlog/bilibili-tizen": "v1.6.5",
+  "release:titlog/bilibili-tizen": "v1.6.6",
   "release:titlog/douyin-tizen": "v1.4.15",
   "release:titlog/telegram-tizen": "v1.2.20",
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
   "release:victorreinor/nyx-tv": "v1.12.0",
-  "release:wrongsounds/chiaki-for-samsung-tv": "v0.5.3",
-  "beta:wrongsounds/chiaki-for-samsung-tv": "v0.5.7|ChiakiForSamsungTV.wgt.beta",
+  "release:wrongsounds/chiaki-for-samsung-tv": "v0.5.8",
   "release:wwns/Tizen5YouTube": "v1.0.0",
   "release:xtivio/xtivio-iptv": "v1.0.14",
   "release:yumata/lampa": "v1.4.1",
@@ -407,6 +406,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1039",
-  "stale:release:christopherklint97/streamvault": "community-1039"
+  "stale:release:MrSimmo/sonance3": "community-1041",
+  "stale:release:christopherklint97/streamvault": "community-1041"
 }
