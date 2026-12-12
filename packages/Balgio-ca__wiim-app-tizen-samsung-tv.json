@@ -1,0 +1,14 @@
+{
+  "name": "WiiM TV",
+  "description": "Now playing screen and remote for a WiiM streamer. REQUIRES the free WiiM TV server, installed with Docker on an always-on device on your network (a NAS, a Raspberry Pi or a Linux computer): the app does nothing without it. On first start, the app looks for the server and shows a QR code to the install guide if it finds none. Shows the cover and audio quality, queue, library, source, EQ, subwoofer and multiroom settings, a vinyl turntable, VU meters and a fireplace mode.",
+  "category": "media",
+  "repo": "Balgio-ca/wiim-app-tizen-samsung-tv",
+  "repo_label": "Balgio-ca",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "WiiM-TV-.*[.]wgt$", "output_name": "WiiM-TV.wgt" }
+  ],
+  "flags": ["self-updating"],
+  "preview_image": "https://raw.githubusercontent.com/Balgio-ca/wiim-app-tizen-samsung-tv/main/docs/images/now-playing.jpg"
+}
