@@ -46,6 +46,7 @@
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.56",
   "release:Artic0din/Auger-Tizen": "v0.32.2",
   "release:BQRA/televis-tizen": "2.2.4",
+  "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.60.0",
   "release:ChickenTenderer/j-flix": "v1.1.4",
   "release:Dysprohol/duobeam": "v0.8.9",
   "release:Edsol/go2rtc-tizen": "v0.1.0",
@@ -250,6 +251,7 @@
   "config:release:AquaPlayIPTV/aquaplay-samsung": "9d9d1bcb279d9c04",
   "config:release:Artic0din/Auger-Tizen": "1d9cbea41bb09b05",
   "config:release:BQRA/televis-tizen": "0222d47ea0000dc1",
+  "config:release:Balgio-ca/wiim-app-tizen-samsung-tv": "8d6dcea3843d8c1f",
   "config:release:ChickenTenderer/j-flix": "5ea8bd726ae8e415",
   "config:release:Dysprohol/duobeam": "9613046a01a55b19",
   "config:release:Edsol/go2rtc-tizen": "da80145037335943",
@@ -406,6 +408,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1041",
-  "stale:release:christopherklint97/streamvault": "community-1041"
+  "stale:release:MrSimmo/sonance3": "community-1042",
+  "stale:release:christopherklint97/streamvault": "community-1042"
 }
