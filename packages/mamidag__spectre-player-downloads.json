@@ -1,10 +1,10 @@
 {
   "name": "Spectre Player",
-  "description": "Play your own authorized live TV and on-demand playlists with a program guide, favorites and subtitles. No channels included. Personal playback has a 7-day trial, then requires a paid player license.",
+  "description": "Free player for live TV and on-demand playlists with a program guide, favorites and subtitles. Bring your own authorized TV service. No channels or subscriptions included.",
   "category": "iptv",
   "repo": "mamidag/spectre-player-downloads",
   "source": "direct",
-  "flags": ["closed-source", "paid"],
+  "flags": ["closed-source"],
   "url": "https://panel.spectreplayers.com/tv/SpectrePlayer.wgt",
   "output_name": "SpectrePlayer.wgt"
 }
