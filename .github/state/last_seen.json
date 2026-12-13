@@ -189,8 +189,7 @@
   "release:titlog/telegram-tizen": "v1.2.20",
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
   "release:victorreinor/nyx-tv": "v1.12.0",
-  "release:wrongsounds/chiaki-for-samsung-tv": "v0.5.8",
-  "beta:wrongsounds/chiaki-for-samsung-tv": "v0.5.9|ChiakiForSamsungTV.wgt.beta",
+  "release:wrongsounds/chiaki-for-samsung-tv": "v0.5.10",
   "release:wwns/Tizen5YouTube": "v1.0.0",
   "release:xtivio/xtivio-iptv": "v1.0.14",
   "release:yumata/lampa": "v1.4.1",
@@ -410,7 +409,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1049",
-  "stale:release:christopherklint97/streamvault": "community-1049",
-  "stale:release:pley-media-server/pley": "community-1049"
+  "stale:release:MrSimmo/sonance3": "community-1051",
+  "stale:release:christopherklint97/streamvault": "community-1051",
+  "stale:release:pley-media-server/pley": "community-1051"
 }
