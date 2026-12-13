@@ -28,7 +28,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "d17d0651d687653acfb201ac82bf4d19c8a975d5",
-  "build:pley-media-server/pley@master": "280997b265c4bb95c20116b99af4db6047bc1b8b",
+  "build:pley-media-server/pley@master": "3b8abc207d801db5140ddaf0db5d79f7f554ab03",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -55,7 +55,7 @@
   "release:Kepler75/StremioK": "v2.4.24",
   "release:KirshSaft/TV-Lock": "v1.5.0",
   "release:Knikt/APL-Launcher": "v1.3.13",
-  "release:Knikt/APL-TV": "v2.1.2",
+  "release:Knikt/APL-TV": "v2.1.3",
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.14",
@@ -410,6 +410,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1045",
-  "stale:release:christopherklint97/streamvault": "community-1045"
+  "stale:release:MrSimmo/sonance3": "community-1046",
+  "stale:release:christopherklint97/streamvault": "community-1046"
 }
