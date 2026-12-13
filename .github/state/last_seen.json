@@ -11,7 +11,7 @@
   "build:ReCaptionAS/recaption-tv@main": "a6c8155049eba8672ce9c95d8d495cef70ebf757",
   "build:aleksilassila/reiverr@master": "5923207efa3a537f1c9b6eec6364ad884ce1d06e",
   "build:anandhuremanan/samsung-tizen-clock-app@main": "1b9ad6fa9000c477039367f6dac6bdac7b7f3f6f",
-  "build:andrearicci93/vetro@main": "07b4bdfe8a29f443d438427b2cc21129d78a3d94",
+  "build:andrearicci93/vetro@main": "7879bd2aedfd7aad40f1b23aa6247b4fe3725372",
   "build:aroundmyroom/Velvet@main": "533b3b293552709fb9d8af895864b23e77dcac8e",
   "build:cocodedk/copenhagen-weather-tv@main": "2b96c8acd315d2eb047404b943836dad94835e89",
   "build:detain/shmup-cup@v1.x": "ef6605c3c04e4454b6df206d8a51d8fc3ed448e7",
@@ -126,7 +126,7 @@
   "release:dx616b/arn0-tv": "v0.9.16",
   "beta:dx616b/arn0-tv": "issue96-port18123-1|Arn0Plus.wgt.beta",
   "release:dzikus/tizen-camera-pip": "v1.3.0",
-  "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v2.0.3",
+  "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v3.0.0",
   "release:exzos28/reel": "v0.7.3",
   "release:exzos28/tizen-os-ambilight": "v1.4.2",
   "release:fidoboy/moonlight-tizen-ac3": "v1.3.5",
@@ -142,7 +142,7 @@
   "release:kromatv/kroma": "v0.1.39",
   "release:labanmne/padthru": "v0.5.0",
   "release:lucjedi/DefinitiveTV": "v1.1.6",
-  "release:mahmutisik/light-kick-tv": "v1.3.1",
+  "release:mahmutisik/light-kick-tv": "v1.3.2",
   "release:mdluex/mdluex-iptv": "v1.6.10",
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.1.9",
   "release:meocong/prj-tv-samsung": "v1.4.0",
@@ -411,7 +411,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1055",
-  "stale:release:christopherklint97/streamvault": "community-1055",
-  "stale:release:pley-media-server/pley": "community-1055"
+  "stale:release:MrSimmo/sonance3": "community-1056",
+  "stale:release:christopherklint97/streamvault": "community-1056",
+  "stale:release:pley-media-server/pley": "community-1056"
 }
