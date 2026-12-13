@@ -166,7 +166,7 @@
   "release:pebeto/tizen-steam-link": "v0.4.2",
   "release:pedr/spelunkrtv-tizen-app": "v1.1.0",
   "release:piermark/omarchytv": "v2.24.0",
-  "release:pley-media-server/pley": "release-2026-12-12",
+  "release:pley-media-server/pley": "release-2026-12-13",
   "release:popdollar/Fladder-Tizen": "Tizen",
   "release:reisxd/HyperTizen": "v1.0.0",
   "release:reisxd/TizenBrew": "v2.0.5",
@@ -410,6 +410,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1046",
-  "stale:release:christopherklint97/streamvault": "community-1046"
+  "stale:release:MrSimmo/sonance3": "community-1048",
+  "stale:release:christopherklint97/streamvault": "community-1048",
+  "stale:release:pley-media-server/pley": "community-1048"
 }
