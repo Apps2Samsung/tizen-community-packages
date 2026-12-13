@@ -1,0 +1,15 @@
+{
+  "name": "Bro: TV",
+  "description": "A fast, simple player for the IPTV service you already have. Add your own Xtream or M3U source; Bro: TV includes no channels, films or playlists. Live TV, movies and series, profiles, subtitles, MKV playback.",
+  "category": "iptv",
+  "flags": ["closed-source"],
+  "repo": "ahmad-crossplatform/bro-tv-installables",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^BroTV.*[.]wgt$",
+      "output_name": "BroTV.wgt"
+    }
+  ]
+}
