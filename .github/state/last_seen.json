@@ -95,7 +95,7 @@
   "release:TAGISWILD/beam-tv": "v1.0.1",
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
-  "release:VMrenato/famcue-downloads": "v2.0.9",
+  "release:VMrenato/famcue-downloads": "v2.1.0",
   "release:Viren070/AIOStreams": "smart-tv-v0.17.0",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
@@ -411,7 +411,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1056",
-  "stale:release:christopherklint97/streamvault": "community-1056",
-  "stale:release:pley-media-server/pley": "community-1056"
+  "stale:release:MrSimmo/sonance3": "community-1057",
+  "stale:release:christopherklint97/streamvault": "community-1057",
+  "stale:release:pley-media-server/pley": "community-1057"
 }
