@@ -59,7 +59,7 @@
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.14",
-  "release:Megatro-nn/megatron-tizen-tv": "v1.0.3",
+  "release:Megatro-nn/megatron-tizen-tv": "v1.0.4",
   "release:MrHumanRebel/airtizen": "2.3.4",
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
   "release:MrSimmo/sonance3": "v3.15",
@@ -78,7 +78,7 @@
   "release:PatrickSt1991/tessel-tizen-tv": "v1.51.0-20261213-0703",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.17.0",
-  "release:Prairie-Server/prairie-smarttv": "v0.5.4",
+  "release:Prairie-Server/prairie-smarttv": "v0.5.5",
   "release:REFFIXX/TizenTubeX": "v1.0.6",
   "release:Replexo/kick-tizen": "v1.3.5",
   "release:Ricrdsson1/kodi-tizen-wasm": "Alpha-0.0.13",
@@ -411,7 +411,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1057",
-  "stale:release:christopherklint97/streamvault": "community-1057",
-  "stale:release:pley-media-server/pley": "community-1057"
+  "stale:release:MrSimmo/sonance3": "community-1058",
+  "stale:release:christopherklint97/streamvault": "community-1058",
+  "stale:release:pley-media-server/pley": "community-1058"
 }
