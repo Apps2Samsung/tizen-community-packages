@@ -47,7 +47,7 @@
   "release:Artic0din/Auger-Tizen": "v0.32.2",
   "release:BQRA/televis-tizen": "2.2.4",
   "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.61.0",
-  "release:ChickenTenderer/j-flix": "v1.1.4",
+  "release:ChickenTenderer/j-flix": "v1.1.5",
   "release:Dysprohol/duobeam": "v0.8.9",
   "release:Edsol/go2rtc-tizen": "v0.1.0",
   "release:IIyn/omegatube": "v1.7.2",
@@ -75,7 +75,7 @@
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.49.0-20261212-1256",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.51.0-20261213-0703",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.17.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.4",
@@ -410,7 +410,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1048",
-  "stale:release:christopherklint97/streamvault": "community-1048",
-  "stale:release:pley-media-server/pley": "community-1048"
+  "stale:release:MrSimmo/sonance3": "community-1049",
+  "stale:release:christopherklint97/streamvault": "community-1049",
+  "stale:release:pley-media-server/pley": "community-1049"
 }
