@@ -1,6 +1,6 @@
 {
   "name": "Spectre Player",
-  "description": "Free player for your own authorized live TV and on-demand playlists. Browse the guide, save favorites and select subtitles. Users supply their own TV service.",
+  "description": "Free player for your own live TV and on-demand playlists. Pair the TV with the Spectre Player web panel to add an authorized source from your phone or computer. No TV service is included.",
   "category": "iptv",
   "repo": "mamidag/spectre-player-downloads",
   "source": "direct",
