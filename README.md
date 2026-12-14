@@ -305,7 +305,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Baobab Signage**<br>[Gonqas](https://github.com/Gonqas/baobab) | Player for Baobab, open-source local digital signage: plays the playlist your own Baobab server on the LAN assigns to this screen. | `6ee8491` |
 | **Calm Book**<br>[chekuhakim](https://github.com/chekuhakim/calm-book) | Offline low-stimulation picture book for young readers on Samsung TVs: calm colours, one idea per page, pre-recorded narration with word highlighting, comprehension prompts with parent answers, and a TV-remote bookshelf. | `v1.0.0` |
 | **SO-Regelvideos**<br>[UbivisMedia](https://github.com/UbivisMedia/SO-Regelvideo-SamsungTizenTVApp) | Board game rule video player for licensed rule videos (german) from spiele-offensive.de | `v1.3.0` |
-| **Sportlink Club Viewer**<br>[PatrickSt1991](https://github.com/PatrickSt1991/Sportlink.Club.Info.Viewer) | Solution for sports clubs to display match information in real time and in a clear, organized way on screens throughout the club! | `v1.2.1` |
+| **Sportlink Club Viewer**<br>[PatrickSt1991](https://github.com/PatrickSt1991/Sportlink.Club.Info.Viewer) | Solution for sports clubs to display match information in real time and in a clear, organized way on screens throughout the club! | `v1.2.3` |
 | **TizenTVAudioRecorder**<br>[TizenTVWebApp](https://github.com/TizenTVWebApp/TizenTVAudioRecorder) | HTML5 Audio Recorder (kalaoke App). | `latest` |
 
 </details>
