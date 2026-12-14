@@ -1,8 +1,11 @@
 {
   "name": "KLC IPTV Player",
-  "description": "IPTV player for your own M3U, Xtream Codes and Stalker sources, with guide, movies and series; no channels included. 8-day free trial (14 with an account), then a paid subscription",
+  "description": "IPTV player for your own M3U, Xtream Codes and Stalker sources, with guide, movies and series; no channels included. Free with 2 sources and 2 profiles; a subscription removes the limits and adds sync and resume",
   "category": "iptv",
-  "flags": ["closed-source", "paid"],
+  "flags": [
+    "closed-source",
+    "freemium"
+  ],
   "repo": "nicolagues/klc-iptv-player",
   "repo_label": "KLC IPTV",
   "source": "release",
