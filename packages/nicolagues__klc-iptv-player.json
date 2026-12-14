@@ -1,6 +1,6 @@
 {
   "name": "KLC IPTV Player",
-  "description": "IPTV player for your own M3U, Xtream Codes and Stalker sources, with guide, movies and series; no channels included. Free with 2 sources and 2 profiles; a subscription removes the limits and adds sync and resume",
+  "description": "IPTV player for your own M3U, Xtream Codes and Stalker sources, with guide, movies and series; no channels included. Free with no account (2 sources, 2 profiles); an optional subscription removes the limits and adds sync and resume.",
   "category": "iptv",
   "flags": [
     "closed-source",
