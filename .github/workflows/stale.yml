@@ -1,0 +1,48 @@
+name: Close inactive issues and PRs
+
+# An issue or pull request without any activity (comment, commit, label,
+# edit) for 3 days gets the "stale" label and a warning comment. If nothing
+# happens in the 2 days after that, it is closed: 5 days without a reaction
+# in total. Any activity removes the label and restarts the count. Add the
+# "pinned" label to keep something open indefinitely.
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: stale
+  cancel-in-progress: false
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-stale: 3
+          days-before-close: 2
+          stale-issue-label: stale
+          stale-pr-label: stale
+          exempt-issue-labels: pinned
+          exempt-pr-labels: pinned
+          stale-issue-message: >
+            This issue has had no activity for 3 days. It will be closed in
+            2 days unless there is a reply or other update.
+          stale-pr-message: >
+            This pull request has had no activity for 3 days. It will be
+            closed in 2 days unless there is a reply, a new commit or other
+            update.
+          close-issue-message: >
+            Closed after 5 days without a reaction. Feel free to reopen it,
+            or open a new issue, when you have more information.
+          close-pr-message: >
+            Closed after 5 days without a reaction. Feel free to reopen it
+            when you continue working on it.
+          close-issue-reason: not_planned
+          operations-per-run: 200
