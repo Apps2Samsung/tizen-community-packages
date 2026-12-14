@@ -47,7 +47,7 @@
   "release:Artic0din/Auger-Tizen": "v0.32.3",
   "release:BQRA/televis-tizen": "2.2.4",
   "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.61.0",
-  "release:ChickenTenderer/j-flix": "v1.1.5",
+  "release:ChickenTenderer/j-flix": "v1.1.6",
   "release:Dysprohol/duobeam": "v0.8.9",
   "release:Edsol/go2rtc-tizen": "v0.1.0",
   "release:IIyn/omegatube": "v1.7.2",
@@ -101,7 +101,7 @@
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.141",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
-  "release:alibasha1212/moka1212": "v1.4.1",
+  "release:alibasha1212/moka1212": "v3.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
   "release:burkben/Overscan": "v1.2.7",
@@ -411,7 +411,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1062",
-  "stale:release:christopherklint97/streamvault": "community-1062",
-  "stale:release:pley-media-server/pley": "community-1062"
+  "stale:release:MrSimmo/sonance3": "community-1064",
+  "stale:release:christopherklint97/streamvault": "community-1064",
+  "stale:release:pley-media-server/pley": "community-1064"
 }
