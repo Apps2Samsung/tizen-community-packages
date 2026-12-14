@@ -1,0 +1,29 @@
+{
+  "name": "Miauwatch",
+  "description": "Watch movies and TV shows from your own Miauwatch server. Requires a self-hosted server. No media providers are enabled by default.",
+  "category": "media",
+  "repo": "maury91/miauwatch",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^miauwatch[.]wgt$",
+      "output_name": "miauwatch.wgt"
+    }
+  ],
+  "user_settings": {
+    "file": "index.html",
+    "fields": [
+      {
+        "key": "server_url",
+        "label": "Server URL (leave blank to choose on TV)",
+        "type": "text",
+        "required": false,
+        "default": "/",
+        "pattern": "^(/|https?://[a-zA-Z0-9.-]+(:[0-9]{1,5})?)$",
+        "find": "window.API_URL = '/';",
+        "replace": "window.API_URL = '{value}';"
+      }
+    ]
+  }
+}
