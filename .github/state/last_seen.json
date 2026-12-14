@@ -71,11 +71,11 @@
   "release:OpenstreamCo/Vibelight-for-Tizen": "v1.1.0",
   "release:Pajuodelis/apex-tv": "v0.5.14",
   "release:PardeepChahal7/RTSP-Viewer": "v1.1.0",
-  "release:PatrickSt1991/Sportlink.Club.Info.Viewer": "v1.2.3",
+  "release:PatrickSt1991/Clubscherm": "v1.2.3",
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.52.0-20261214-1017",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.52.1-20261214-1448",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.17.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.5",
@@ -278,7 +278,7 @@
   "config:release:OpenstreamCo/Vibelight-for-Tizen": "02bb50da0eb18513",
   "config:release:Pajuodelis/apex-tv": "ecde21f2acc4897d",
   "config:release:PardeepChahal7/RTSP-Viewer": "cfe7316f259347fe",
-  "config:release:PatrickSt1991/Sportlink.Club.Info.Viewer": "bf4c396e93c1cd58",
+  "config:release:PatrickSt1991/Clubscherm": "bf4c396e93c1cd58",
   "config:release:PatrickSt1991/chorus2-tizen": "ceddd02ad8e944f1",
   "config:release:PatrickSt1991/flixor-tizen": "5e87ccb773733c02",
   "config:release:PatrickSt1991/tailscale-tizen": "0d2370b925ef4fb5",
@@ -413,7 +413,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1069",
-  "stale:release:christopherklint97/streamvault": "community-1069",
-  "stale:release:pley-media-server/pley": "community-1069"
+  "stale:release:MrSimmo/sonance3": "community-1070",
+  "stale:release:christopherklint97/streamvault": "community-1070",
+  "stale:release:pley-media-server/pley": "community-1070"
 }
