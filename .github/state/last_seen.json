@@ -1,5 +1,5 @@
 {
-  "build:Amedeo2027/nour-tv@main": "8e435bfd6000b1d5963aad6b4bf217eb6fb3b12f",
+  "build:Amedeo2027/nour-tv@main": "29a6a3bba9aba00a9d2477146de7d8d4f5e0ff9d",
   "build:Bryan-Cee/Ambient@main": "73bc869632ddb9567cde24989fdb137743d0b5b9",
   "build:CtznSniiips/Lobby@main": "1c239ce809fede593771ce1146dc194d32cab992",
   "build:DmitryMaksakov/samsung-tv-iperf3@main": "d20ac9f65531ff754f79a8490efb548c5fefdbb5",
@@ -112,7 +112,7 @@
   "release:cloke-tech/Lumen-TV": "v1.17.1",
   "release:corekill/kick-tv-tizen": "v2.4.2",
   "release:crazynomad/zencast": "v0.3.0",
-  "release:d7ooye/sard-samsung": "v0.2.11",
+  "release:d7ooye/sard-samsung": "v0.2.12",
   "release:detain/phlix-tizen-client": "latest",
   "release:developerdmar-cpu/TV-Hub": "v1.0.0",
   "release:digiplayer001/N7Player": "v1.0.3",
@@ -150,7 +150,7 @@
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
   "release:mjyoke1111/EasyPlay-Tizen": "v3.4.1",
-  "release:molhamalnasr/samsung-tizen-local": "v0.2.4",
+  "release:molhamalnasr/samsung-tizen-local": "v0.2.5",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nicolagues/klc-iptv-player": "v1.0.2",
   "release:nixolas1/crunchyroll-custom": "v1.0.25",
@@ -416,7 +416,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1072",
-  "stale:release:christopherklint97/streamvault": "community-1072",
-  "stale:release:pley-media-server/pley": "community-1072"
+  "stale:release:MrSimmo/sonance3": "community-1073",
+  "stale:release:christopherklint97/streamvault": "community-1073",
+  "stale:release:pley-media-server/pley": "community-1073"
 }
