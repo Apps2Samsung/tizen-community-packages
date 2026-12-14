@@ -143,6 +143,7 @@
   "release:labanmne/padthru": "v0.5.0",
   "release:lucjedi/DefinitiveTV": "v1.1.6",
   "release:mahmutisik/light-kick-tv": "v1.3.2",
+  "release:mamidag/spectre-player-downloads": "tizen-v0.1.9",
   "release:maury91/miauwatch": "v0.5.0",
   "beta:maury91/miauwatch": "beta|miauwatch.wgt.beta",
   "release:mdluex/mdluex-iptv": "v1.6.11",
@@ -351,6 +352,7 @@
   "config:release:labanmne/padthru": "5f8dc655a00fd832",
   "config:release:lucjedi/DefinitiveTV": "447b28b40684772e",
   "config:release:mahmutisik/light-kick-tv": "cf442caa69d3d2de",
+  "config:release:mamidag/spectre-player-downloads": "0e4561c9c00c4bdd",
   "config:release:maury91/miauwatch": "d3f388f2f8c1fd1a",
   "config:release:mdluex/mdluex-iptv": "58a70c972c813c37",
   "config:release:mejri02/Lumora-TV_iptv_tizen": "4bb6343afa715a0d",
@@ -416,7 +418,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1073",
-  "stale:release:christopherklint97/streamvault": "community-1073",
-  "stale:release:pley-media-server/pley": "community-1073"
+  "stale:release:MrSimmo/sonance3": "community-1074",
+  "stale:release:christopherklint97/streamvault": "community-1074",
+  "stale:release:pley-media-server/pley": "community-1074"
 }
