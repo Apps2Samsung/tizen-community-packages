@@ -75,7 +75,7 @@ jobs:
           else
             title="Check: prune run of 30 December"
             left=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/community-956" --jq .tag_name 2>/dev/null || true)
-            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/prune-releases.yml/runs?event=schedule&per_page=1" --jq '.workflow_runs[0] | "\(.conclusion // .status) (\(.created_at))"' 2>/dev/null || echo "no scheduled run found")
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/prune-releases.yml/runs?event=schedule&per_page=1" --jq 'if (.workflow_runs | length) > 0 then (.workflow_runs[0] | "\(.conclusion // .status) (\(.created_at))") else "has not run yet" end' 2>/dev/null || echo "no scheduled run found")
             {
               echo "The one-off scheduled prune was due today at 12:23 UTC."
               echo
