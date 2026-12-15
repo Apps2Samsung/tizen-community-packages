@@ -149,7 +149,7 @@
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.1.9",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
-  "release:mjyoke1111/EasyPlay-Tizen": "v3.4.5",
+  "release:mjyoke1111/EasyPlay-Tizen": "v3.4.7",
   "release:molhamalnasr/samsung-tizen-local": "v0.3.0",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nicolagues/klc-iptv-player": "v1.0.2",
@@ -417,7 +417,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1080",
-  "stale:release:christopherklint97/streamvault": "community-1080",
-  "stale:release:pley-media-server/pley": "community-1080"
+  "stale:release:MrSimmo/sonance3": "community-1081",
+  "stale:release:christopherklint97/streamvault": "community-1081",
+  "stale:release:pley-media-server/pley": "community-1081"
 }
