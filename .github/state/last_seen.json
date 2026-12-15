@@ -105,7 +105,7 @@
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
   "release:burkben/Overscan": "v1.2.10",
-  "release:cash94/MonoServer": "v2.0.7",
+  "release:cash94/MonoServer": "v2.0.8",
   "release:cash94/TorrStream-Tizen": "v1.2.0",
   "release:chekuhakim/calm-book": "v1.0.0",
   "release:christopherklint97/streamvault": "v0.1.0",
@@ -151,7 +151,7 @@
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
   "release:mjyoke1111/EasyPlay-Tizen": "v3.5.0",
-  "release:molhamalnasr/samsung-tizen-local": "v0.3.0",
+  "release:molhamalnasr/samsung-tizen-local": "v0.4.0",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nicolagues/klc-iptv-player": "v1.0.2",
   "release:nixolas1/crunchyroll-custom": "v1.0.25",
@@ -418,7 +418,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1086",
-  "stale:release:christopherklint97/streamvault": "community-1086",
-  "stale:release:pley-media-server/pley": "community-1086"
+  "stale:release:MrSimmo/sonance3": "community-1087",
+  "stale:release:christopherklint97/streamvault": "community-1087",
+  "stale:release:pley-media-server/pley": "community-1087"
 }
