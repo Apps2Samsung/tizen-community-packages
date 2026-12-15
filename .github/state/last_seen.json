@@ -47,7 +47,7 @@
   "release:Artic0din/Auger-Tizen": "v0.32.3",
   "release:BQRA/televis-tizen": "2.2.4",
   "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.61.0",
-  "release:ChickenTenderer/j-flix": "v1.1.6",
+  "release:ChickenTenderer/j-flix": "v1.1.7",
   "release:Dysprohol/duobeam": "v0.8.9",
   "release:Edsol/go2rtc-tizen": "v0.1.0",
   "release:IIyn/omegatube": "v1.7.2",
@@ -178,7 +178,7 @@
   "release:rfsmason/immich-tv-for-samsung": "v0.1.2-beta.3",
   "release:sanwhere/sky-iptv-tizen": "v1.1.1",
   "release:sfsdffesfsfg-cloud/tacplayer": "v0.1.0",
-  "release:shayanline/OpenIPTV": "2.1.4",
+  "release:shayanline/OpenIPTV": "2.2.0",
   "release:simbasjungles/free-my-tv": "v2.0.0",
   "release:smjmusavi/Lumio-IPTV": "v3.1.0",
   "release:somefosterkid/vemm": "preview-0.10.0",
@@ -418,7 +418,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1091",
-  "stale:release:christopherklint97/streamvault": "community-1091",
-  "stale:release:pley-media-server/pley": "community-1091"
+  "stale:release:MrSimmo/sonance3": "community-1092",
+  "stale:release:christopherklint97/streamvault": "community-1092",
+  "stale:release:pley-media-server/pley": "community-1092"
 }
