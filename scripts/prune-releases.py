@@ -19,16 +19,19 @@ Usage: GITHUB_TOKEN=... GITHUB_REPOSITORY=owner/repo python3 -I scripts/prune-re
 Without --delete it only prints the plan.
 """
 import argparse
+import http.client
 import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
 API = "https://api.github.com"
 TAG = re.compile(r"^community-(\d+)$")
+PAGE = 30
 URL_TAG = re.compile(r"/releases/download/([^/]+)/")
 
 
@@ -74,8 +77,21 @@ def request(method, url, accept="application/vnd.github+json"):
         "User-Agent": "tizen-community-packages-prune",
         "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
     })
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    # GitHub answers a busy repository with a 502 or 504 now and then: a read is tried again,
+    # a delete is not (the caller reports it and goes on).
+    tries = 4 if method == "GET" else 1
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == tries - 1:
+                raise
+        except (urllib.error.URLError, http.client.HTTPException, OSError):
+            # Also a body that stops halfway: a page of releases is several megabytes.
+            if attempt == tries - 1:
+                raise
+        time.sleep(5 * (attempt + 1))
 
 
 def main():
@@ -88,9 +104,10 @@ def main():
 
     raw, page = [], 1
     while True:
-        batch = json.loads(request("GET", f"{API}/repos/{repo}/releases?per_page=100&page={page}"))
+        # Small pages: every release lists all its assets, so 100 at a time is a 30 MB answer.
+        batch = json.loads(request("GET", f"{API}/repos/{repo}/releases?per_page={PAGE}&page={page}"))
         raw += batch
-        if len(batch) < 100:
+        if len(batch) < PAGE:
             break
         page += 1
     by_tag = {r["tag_name"]: r for r in raw}
@@ -107,7 +124,7 @@ def main():
             return None
         try:
             return json.loads(request("GET", asset["url"], accept="application/octet-stream"))
-        except (urllib.error.URLError, ValueError):
+        except (urllib.error.URLError, http.client.HTTPException, OSError, ValueError):
             return None
 
     try:
