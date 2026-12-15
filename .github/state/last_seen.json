@@ -1,7 +1,7 @@
 {
   "build:Amedeo2027/nour-tv@main": "8a980cfd1641c0a9462607e0963502f8db29f186",
   "build:Bryan-Cee/Ambient@main": "73bc869632ddb9567cde24989fdb137743d0b5b9",
-  "build:CtznSniiips/Lobby@main": "0efbe3d4bf21da7afce7a1940a55d7b1bc0d253d",
+  "build:CtznSniiips/Lobby@main": "bff9ae59c37017f6592bd44b1f28340bec499239",
   "build:DmitryMaksakov/samsung-tv-iperf3@main": "d20ac9f65531ff754f79a8490efb548c5fefdbb5",
   "build:DvzZDev/VexonTV@main": "9aa670ed641f8fe5e0980cd04b65a75ffbcd14ed",
   "build:Gonqas/baobab@main": "6ee8491cb332d45772451eb8d7aa036f92b1c32e",
@@ -96,7 +96,7 @@
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:VMrenato/famcue-downloads": "v2.1.0",
-  "release:Viren070/AIOStreams": "smart-tv-v0.17.0",
+  "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.142",
@@ -418,7 +418,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1087",
-  "stale:release:christopherklint97/streamvault": "community-1087",
-  "stale:release:pley-media-server/pley": "community-1087"
+  "stale:release:MrSimmo/sonance3": "community-1088",
+  "stale:release:christopherklint97/streamvault": "community-1088",
+  "stale:release:pley-media-server/pley": "community-1088"
 }
