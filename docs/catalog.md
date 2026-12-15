@@ -191,6 +191,10 @@ sync runs in one of two modes, and a client must work with both:
 So a file is found through `catalog.json` (or through the snapshot, which is built from it), never by
 listing a release's assets. A release that a current `catalog.json` points into is not deleted.
 
+Older releases are removed: one that is more than 30 days old and that no `catalog.json` of the last 30 days
+points into goes away, with its files. So **do not store a `download_url`** in your own list or app: read it
+from the current catalog each time, or it will stop working.
+
 The snapshot's `assets[]` always lists every file of the bundle, in either mode: Apps2Samsung fills it from
 these fields, so a client that follows [Where to get it](#where-to-get-it) needs no change.
 
