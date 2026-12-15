@@ -11,6 +11,20 @@
       "const": 1,
       "description": "The catalog format version. Raised only for a breaking change (docs/catalog.md, Versioning). A client that sees a higher number warns the user that it needs an update."
     },
+    "license": {
+      "const": "CC-BY-SA-4.0",
+      "description": "SPDX id of the licence the catalog data is under (docs/catalog.md, Licence and attribution)."
+    },
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "description": "The name to credit the catalog under." },
+        "url": { "type": "string", "pattern": "^https://", "description": "The link the credit points to." }
+      },
+      "description": "How to credit the catalog when its data is shown or redistributed."
+    },
     "categories": {
       "type": "object",
       "minProperties": 1,

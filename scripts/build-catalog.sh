@@ -8,6 +8,9 @@
 # "variant" labels a file inside its group; it defaults to the file name.
 # Disabled packages are left out, like everywhere else downstream.
 # "user_settings" is copied through as-is when the package declares it.
+# "license" and "attribution" ({name, url}) say under which terms the catalog data may be
+# reused and how to credit it (docs/catalog.md, Licence and attribution): they travel with
+# every copy of the file.
 # "categories" ({id: English name}, key order = display order) and "category_colors"
 # ({id: "#RRGGBB"}) come from data/categories.json, the one list of categories; the
 # manifests are checked against it first (scripts/check-categories.py).
@@ -102,6 +105,11 @@ jq -s --slurpfile cats "$CATEGORIES" '
         + (if $p.moved_to then { moved_to: $p.moved_to } else {} end));
   {
     schemaVersion: 1,
+    license: "CC-BY-SA-4.0",
+    attribution: {
+      name: "Apps2Samsung community catalog",
+      url: "https://github.com/Apps2Samsung/tizen-community-packages"
+    },
     categories: ( $cats[0] | map({ (.id): .name }) | add ),
     category_colors: ( $cats[0] | map(select(.color) | { (.id): .color }) | add ),
     apps: ( map(select(.enabled != false)) | map(entries) | add | sort_by(.file | ascii_downcase) ),

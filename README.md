@@ -1,6 +1,7 @@
 # 🌐 Tizen Community Packages
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+[![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
 [![Packages](https://img.shields.io/badge/packages-208-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
@@ -420,8 +421,15 @@ keeping your own list. Every release ships a `catalog.json`, and
 signed SHA-256 for every file. Both are described in **[`docs/catalog.md`](docs/catalog.md)**, with a schema
 and a version number, so a breaking change is announced before it happens.
 
-Two requests: send your users to **each app's own repository** for help with that app, and **credit the
-catalog** with a link back here.
+The catalog data is under [CC BY-SA 4.0](LICENSE-DATA), so two things are required:
+
+- **Credit the catalog where your users see it**, with a link back here:
+  "App catalog by [Apps2Samsung community packages](https://github.com/Apps2Samsung/tizen-community-packages), CC BY-SA 4.0".
+- **Publish your own version of the catalog under the same licence**, if you make one (another format,
+  translated descriptions, your own apps added). Your tool's code is not affected.
+
+And one request: send your users to **each app's own repository** for help with that app.
+The details are in [Licence and attribution](docs/catalog.md#licence-and-attribution).
 
 ---
 
@@ -481,7 +489,14 @@ You need to make a Samsung Certificate (Tools > Certificate Manager) to run any 
 
 ## 📄 License
 
-This repository (including the bundling scripts and metadata) is licensed under the [MIT License](LICENSE).
+- **Scripts and workflows**: [MIT License](LICENSE).
+- **Catalog data** (the manifests in `packages/`, the files in `data/`, every `catalog.json` and the
+  descriptions and categories in them): [Creative Commons Attribution-ShareAlike 4.0](LICENSE-DATA).
+  What that asks of a tool that uses the catalog is in
+  [Licence and attribution](docs/catalog.md#licence-and-attribution). Catalog data published before
+  15 December 2026 was MIT licensed.
+- By adding or changing a manifest in `packages/`, you agree that your contribution to the catalog data is
+  under CC BY-SA 4.0.
 
 Each included application retains its **original license**.  
 Please refer to the source links in the *Current Packages* table for individual licensing information.
