@@ -28,7 +28,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "223d1868413f456c7b2f1807b783be8517295ad0",
-  "build:pley-media-server/pley@master": "3b8abc207d801db5140ddaf0db5d79f7f554ab03",
+  "build:pley-media-server/pley@master": "0c49e51e5d76bae3dfa69f5a371bbe053e8f7b1b",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -101,7 +101,7 @@
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.142",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
-  "release:alibasha1212/moka1212": "v3.1.0",
+  "release:alibasha1212/moka1212": "v4.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v1.20.0",
   "release:burkben/Overscan": "v1.2.10",
@@ -149,7 +149,7 @@
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.1.9",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
-  "release:mjyoke1111/EasyPlay-Tizen": "v3.4.4",
+  "release:mjyoke1111/EasyPlay-Tizen": "v3.4.5",
   "release:molhamalnasr/samsung-tizen-local": "v0.3.0",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nicolagues/klc-iptv-player": "v1.0.2",
@@ -417,7 +417,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1078",
-  "stale:release:christopherklint97/streamvault": "community-1078",
-  "stale:release:pley-media-server/pley": "community-1078"
+  "stale:release:MrSimmo/sonance3": "community-1080",
+  "stale:release:christopherklint97/streamvault": "community-1080",
+  "stale:release:pley-media-server/pley": "community-1080"
 }
