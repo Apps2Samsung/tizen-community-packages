@@ -2,8 +2,12 @@ name: Prune old releases
 
 # Removes community-<N> releases that are older than 30 days and that no catalog.json of the
 # last 30 days points into (scripts/prune-releases.py, docs/catalog.md "Where the files are").
-# Started by hand, and a dry run unless "delete" is ticked.
+# Runs every day and deletes what the rule allows. Started by hand it is a dry run unless
+# "delete" is ticked.
 on:
+  schedule:
+    # After noon UTC, at an odd minute: GitHub delays schedules that fire on the hour.
+    - cron: '23 12 * * *'
   workflow_dispatch:
     inputs:
       delete:
@@ -37,8 +41,9 @@ jobs:
       - name: Prune
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          DELETE: ${{ inputs.delete }}
-          KEEP_DAYS: ${{ inputs.keep_days }}
+          # A scheduled run has no inputs: it deletes, with the default of 30 days.
+          DELETE: ${{ github.event_name == 'schedule' || inputs.delete }}
+          KEEP_DAYS: ${{ inputs.keep_days || 30 }}
         run: |
           args=(--keep-days "$KEEP_DAYS")
           if [ "$DELETE" = "true" ]; then args+=(--delete); fi
