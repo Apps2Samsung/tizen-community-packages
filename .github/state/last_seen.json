@@ -40,7 +40,7 @@
   "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.35",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.3",
-  "release:Ahmed-Makled/km-tv": "v1.0.230",
+  "release:Ahmed-Makled/km-tv": "v1.0.237",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.54",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.57",
@@ -178,7 +178,7 @@
   "release:rfsmason/immich-tv-for-samsung": "v0.1.2-beta.3",
   "release:sanwhere/sky-iptv-tizen": "v1.1.1",
   "release:sfsdffesfsfg-cloud/tacplayer": "v0.1.0",
-  "release:shayanline/OpenIPTV": "2.1.2",
+  "release:shayanline/OpenIPTV": "2.1.4",
   "release:simbasjungles/free-my-tv": "v2.0.0",
   "release:smjmusavi/Lumio-IPTV": "v3.1.0",
   "release:somefosterkid/vemm": "preview-0.10.0",
@@ -418,7 +418,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1088",
-  "stale:release:christopherklint97/streamvault": "community-1088",
-  "stale:release:pley-media-server/pley": "community-1088"
+  "stale:release:MrSimmo/sonance3": "community-1089",
+  "stale:release:christopherklint97/streamvault": "community-1089",
+  "stale:release:pley-media-server/pley": "community-1089"
 }
