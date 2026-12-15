@@ -1,5 +1,10 @@
 {
   "schemaVersion": 1,
+  "license": "CC-BY-SA-4.0",
+  "attribution": {
+    "name": "Apps2Samsung community catalog",
+    "url": "https://github.com/Apps2Samsung/tizen-community-packages"
+  },
   "categories": {
     "media": "Media servers & players",
     "games": "Games & emulators",

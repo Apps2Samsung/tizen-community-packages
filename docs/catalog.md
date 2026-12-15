@@ -86,6 +86,8 @@ not in bundle order (it had `community-999` before `community-1001`).
 | Field | Meaning |
 |-------|---------|
 | `schemaVersion` | `1`. See [Versioning](#versioning). |
+| `license` | `CC-BY-SA-4.0`: the licence of the catalog data. See [Licence and attribution](#licence-and-attribution). |
+| `attribution` | `name` and `url`: how to credit the catalog. Keep both fields in any copy you publish. |
 | `categories` | Category id to English display name. **The key order is the display order.** Always contains `other`. |
 | `category_colors` | Category id to tile colour, `#RRGGBB`. |
 | `apps[]` | One entry **per shipped file**, sorted by file name. Several files can be one app (see `group`). |
@@ -297,6 +299,35 @@ files: all of them in full mode, the ones that changed in delta mode (see
 [Where the files are](#where-the-files-are)).
 The snapshot follows within 30 minutes. A file name can stay the same across bundles while its content changes:
 compare `version` or `digest`, not the name.
+
+## Licence and attribution
+
+The catalog data is licensed under **[Creative Commons Attribution-ShareAlike 4.0](../LICENSE-DATA)**
+(CC BY-SA 4.0). The data is everything that describes the apps: the manifests in `packages/`, the files in
+`data/`, every `catalog.json`, and the copy of the catalog inside the snapshot. The scripts and workflows of
+this repository stay under the [MIT License](../LICENSE). Each app keeps the licence its author gave it.
+
+You may use the catalog in your own tool, free or paid, open or closed, when you do these two things:
+
+1. **Credit it where your users see it.** Show the line below, with the link, on the screen that lists the
+   apps or on your About screen, and put it in your README or store listing:
+
+   > App catalog by [Apps2Samsung community packages](https://github.com/Apps2Samsung/tizen-community-packages), CC BY-SA 4.0
+
+   The same name and link are in the `attribution` field of every `catalog.json`.
+2. **Share your version of the catalog under the same licence.** If you publish a changed copy (another
+   format, other field names, translated descriptions, your own apps added to ours), that copy is CC BY-SA
+   4.0 too, says that it was changed, and keeps the credit. This covers the catalog you publish, not the
+   code of your tool.
+
+Reading the catalog from the URLs in [Where to get it](#where-to-get-it) every time, instead of publishing
+your own copy, needs only the credit.
+
+Also send your users to **each app's own repository** for help with that app.
+
+Catalog data published before 15 December 2026 was under the MIT License, which asks you to keep the
+copyright notice (`Copyright (c) 2025 Patrick Stel`) and the licence text with every copy. That still
+holds for copies taken then.
 
 ## Versioning
 
