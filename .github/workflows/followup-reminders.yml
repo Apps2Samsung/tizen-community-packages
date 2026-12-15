@@ -1,0 +1,93 @@
+name: Follow-up reminders
+
+# Two dated reminders that open an issue assigned to the maintainer, so GitHub sends a mail:
+#   29 December: is there an answer to the credit request at sunic007/tvinstaller (issue 4)?
+#   30 December: did the scheduled prune run remove the last old full bundles?
+# Remove this workflow, and the schedule in prune-releases.yml, once both have fired.
+on:
+  schedule:
+    - cron: '7 8 29 12 *'
+    - cron: '47 12 30 12 *'
+  workflow_dispatch:
+    inputs:
+      which:
+        description: Which reminder
+        type: choice
+        options: [credit, prune]
+        default: credit
+      dry_run:
+        description: Only print the issue text, don't open an issue
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SCHEDULE: ${{ github.event.schedule }}
+      WHICH: ${{ inputs.which }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+      ASSIGNEE: ${{ github.repository_owner == 'Apps2Samsung' && 'PatrickSt1991' || github.repository_owner }}
+      THEIRS: sunic007/tvinstaller
+    steps:
+      - name: Write the reminder
+        run: |
+          set -euo pipefail
+          which="$WHICH"
+          if [ -z "$which" ]; then
+            case "$SCHEDULE" in '47 12 30 12 *') which=prune ;; *) which=credit ;; esac
+          fi
+          raw() { gh api "repos/$THEIRS/contents/$1" -H "Accept: application/vnd.github.raw" 2>/dev/null || true; }
+          yesno() { if [ "$1" -gt 0 ]; then echo "yes ($1)"; else echo "no"; fi; }
+
+          if [ "$which" = "credit" ]; then
+            title="Follow-up due: credit request at tvinstaller (issue 4)"
+            state=$(gh api "repos/$THEIRS/issues/4" --jq .state 2>/dev/null || echo unknown)
+            replies=$(gh api "repos/$THEIRS/issues/4/comments" --jq '[.[] | .user.login] | join(", ")' 2>/dev/null || echo unknown)
+            readme=$( { raw .github/README.md; raw .github/README.ru.md; raw .github/README.uz.md; raw docs/index.html; } | grep -c -i 'apps2samsung' || true)
+            notice=$( { raw LICENSE; raw .github/README.md; raw NOTICE; raw NOTICE.md; } | grep -c -i 'patrick stel' || true)
+            catalog=$(raw docs/catalog.json)
+            links=$(printf '%s' "$catalog" | grep -c 'Apps2Samsung/tizen-community-packages/releases/download' || true)
+            tags=$(printf '%s' "$catalog" | grep -o 'tizen-community-packages/releases/download/[^/]*' | sed 's#.*/##' | sort | uniq -c | awk '{print $2" ("$1")"}' | paste -sd, - | sed 's/,/, /g')
+            credit=$(printf '%s' "$catalog" | grep -c -i '"attribution"\|"license"' || true)
+            latest=$(gh api "repos/$THEIRS/releases?per_page=1" --jq '.[0] | "\(.tag_name) (\(.published_at[0:10]))"' 2>/dev/null || echo unknown)
+            {
+              echo "The two weeks asked for in issue 4 at \`$THEIRS\` are over. What the repository shows today:"
+              echo
+              echo "| Check | Result |"
+              echo "|---|---|"
+              echo "| Issue 4 | $state |"
+              echo "| Comments on it, by | ${replies:-nobody} |"
+              echo "| READMEs or site mention Apps2Samsung | $(yesno "$readme") |"
+              echo "| Licence, README or NOTICE name Patrick Stel (MIT notice) | $(yesno "$notice") |"
+              echo "| \`docs/catalog.json\` has a license or attribution field | $(yesno "$credit") |"
+              echo "| \`docs/catalog.json\` links into our releases | $(yesno "$links") |"
+              echo "| ...into these releases | ${tags:-none} |"
+              echo "| Latest release | $latest |"
+              echo
+              echo "Next: answer on the issue, or send the reminder."
+            } > body.md
+          else
+            title="Check: prune run of 30 December"
+            left=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/community-956" --jq .tag_name 2>/dev/null || true)
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/prune-releases.yml/runs?event=schedule&per_page=1" --jq '.workflow_runs[0] | "\(.conclusion // .status) (\(.created_at))"' 2>/dev/null || echo "no scheduled run found")
+            {
+              echo "The one-off scheduled prune was due today at 12:23 UTC."
+              echo
+              echo "| Check | Result |"
+              echo "|---|---|"
+              echo "| Last scheduled run of Prune old releases | $run |"
+              echo "| \`community-956\` | $( [ -n "$left" ] && echo "still there" || echo "gone" ) |"
+              echo
+              echo "Next: remove the \`schedule\` trigger from \`.github/workflows/prune-releases.yml\` (it would fire again next 30 December) and remove \`.github/workflows/followup-reminders.yml\`."
+            } > body.md
+          fi
+
+          echo "== $title"; cat body.md
+          if [ "$DRY_RUN" = "true" ]; then echo "Dry run: no issue opened."; exit 0; fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file body.md --assignee "$ASSIGNEE"
