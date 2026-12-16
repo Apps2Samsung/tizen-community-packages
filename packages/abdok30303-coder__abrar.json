@@ -5,6 +5,8 @@
   "repo": "abdok30303-coder/abrar",
   "source": "release",
   "branch": "main",
-  "output_name": "Abrar.wgt",
+  "assets": [
+    { "match": "^abrar-v.*[.]wgt$", "output_name": "Abrar.wgt" }
+  ],
   "flags": ["self-updating"]
 }
