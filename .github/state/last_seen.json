@@ -68,7 +68,7 @@
   "release:OneLiberty/moonlight-chrome-tizen": "v1.2.1",
   "beta:OneLiberty/moonlight-chrome-tizen": "testing-12465150096|Moonlight-Chrome.wgt.beta",
   "release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "v2.4.0",
-  "release:OpenstreamCo/Vibelight-for-Tizen": "v1.1.0",
+  "release:OpenstreamCo/Vibelight-for-Tizen": "v1.2.0",
   "release:Pajuodelis/apex-tv": "v0.5.14",
   "release:PardeepChahal7/RTSP-Viewer": "v1.1.0",
   "release:PatrickSt1991/Clubscherm": "v1.2.3",
@@ -124,8 +124,7 @@
   "release:dos-ise/freeserf-tizen": "v1.0",
   "release:dos-ise/openttd-tizen": "v15.3",
   "release:dust-7/retroarch-tizen": "v0.2.0",
-  "release:dx616b/arn0-tv": "v0.9.17",
-  "beta:dx616b/arn0-tv": "issue117-nav-fade-test-1|Arn0Plus.wgt.beta",
+  "release:dx616b/arn0-tv": "v0.9.18",
   "release:dzikus/tizen-camera-pip": "v1.3.0",
   "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v3.0.0",
   "release:exzos28/reel": "v0.7.3",
@@ -190,7 +189,7 @@
   "release:thalesv6/scummvm-tizen": "v0.3.1",
   "release:therosaer/SubTizen": "v1.2.1",
   "release:thomasrtg/AIOStreams": "tizen6-v0.7.0-beta.1",
-  "release:thomasrtg/native-aio": "v1.3.0",
+  "release:thomasrtg/native-aio": "v1.3.1",
   "release:titlog/bilibili-tizen": "v1.6.8",
   "release:titlog/douyin-tizen": "v1.4.16",
   "release:titlog/telegram-tizen": "v1.2.21",
@@ -421,7 +420,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1106",
-  "stale:release:christopherklint97/streamvault": "community-1106",
-  "stale:release:pley-media-server/pley": "community-1106"
+  "stale:release:MrSimmo/sonance3": "community-1107",
+  "stale:release:christopherklint97/streamvault": "community-1107",
+  "stale:release:pley-media-server/pley": "community-1107"
 }
