@@ -1,0 +1,12 @@
+{
+  "name": "Abrar",
+  "description": "Free Islamic prayer app for Samsung Tizen TVs (Tizen 6.0 and newer): prayer times and adhan alerts, qibla, Hijri date, tasbih, adhkar, Quran and hadith pages, radio, and Islamic calculators. Arabic and English, works offline. Open source, MIT.",
+  "category": "home",
+  "repo": "abdok30303-coder/abrar",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^abrar-v.*[.]wgt$", "output_name": "Abrar.wgt" }
+  ],
+  "flags": ["self-updating"]
+}
