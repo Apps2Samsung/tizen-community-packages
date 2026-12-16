@@ -39,7 +39,7 @@
   "build:zonya/sendspin-cinema-tizen@main": "366de98dbe7dcb41c606477e8ef50b9a463e1766",
   "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.35",
-  "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.3",
+  "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
   "release:Ahmed-Makled/km-tv": "v1.0.239",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.54",
@@ -84,7 +84,7 @@
   "release:Ricrdsson1/kodi-tizen-wasm": "Alpha-0.0.13",
   "release:RitwickVerma/TizenAmbilight": "v1.0.2",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
-  "release:Rusty24h/VortixTV": "2.2.7",
+  "release:Rusty24h/VortixTV": "2.2.8",
   "release:Seagey/couch-tv": "v0.13.38",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
@@ -103,7 +103,7 @@
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
-  "release:brightcraft/moonlight-tizen": "v1.20.0",
+  "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
   "release:cash94/MonoServer": "v2.0.8",
   "release:cash94/TorrStream-Tizen": "v1.2.0",
@@ -419,7 +419,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1100",
-  "stale:release:christopherklint97/streamvault": "community-1100",
-  "stale:release:pley-media-server/pley": "community-1100"
+  "stale:release:MrSimmo/sonance3": "community-1101",
+  "stale:release:christopherklint97/streamvault": "community-1101",
+  "stale:release:pley-media-server/pley": "community-1101"
 }
