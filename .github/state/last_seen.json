@@ -1,5 +1,5 @@
 {
-  "build:Amedeo2027/nour-tv@main": "8a980cfd1641c0a9462607e0963502f8db29f186",
+  "build:Amedeo2027/nour-tv@main": "ca2fed74e0f9d246da957511aae078c4725bb3fc",
   "build:Bryan-Cee/Ambient@main": "73bc869632ddb9567cde24989fdb137743d0b5b9",
   "build:CtznSniiips/Lobby@main": "bff9ae59c37017f6592bd44b1f28340bec499239",
   "build:DmitryMaksakov/samsung-tv-iperf3@main": "d20ac9f65531ff754f79a8490efb548c5fefdbb5",
@@ -40,7 +40,7 @@
   "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.35",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.3",
-  "release:Ahmed-Makled/km-tv": "v1.0.237",
+  "release:Ahmed-Makled/km-tv": "v1.0.239",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.54",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.57",
@@ -64,7 +64,7 @@
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
   "release:MrSimmo/sonance3": "v3.15",
   "release:Nur-allhi/en-tvplayer": "v3.2.0",
-  "release:NuvioMedia/NuvioTVSmart": "1.6.0",
+  "release:NuvioMedia/NuvioTVSmart": "1.6.1",
   "release:OneLiberty/moonlight-chrome-tizen": "v1.2.1",
   "beta:OneLiberty/moonlight-chrome-tizen": "testing-12465150096|Moonlight-Chrome.wgt.beta",
   "release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "v2.4.0",
@@ -124,6 +124,7 @@
   "release:dos-ise/openttd-tizen": "v15.3",
   "release:dust-7/retroarch-tizen": "v0.2.0",
   "release:dx616b/arn0-tv": "v0.9.17",
+  "beta:dx616b/arn0-tv": "issue117-nav-fade-test-1|Arn0Plus.wgt.beta",
   "release:dzikus/tizen-camera-pip": "v1.3.0",
   "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v3.0.0",
   "release:exzos28/reel": "v0.7.3",
@@ -418,7 +419,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1097",
-  "stale:release:christopherklint97/streamvault": "community-1097",
-  "stale:release:pley-media-server/pley": "community-1097"
+  "stale:release:MrSimmo/sonance3": "community-1100",
+  "stale:release:christopherklint97/streamvault": "community-1100",
+  "stale:release:pley-media-server/pley": "community-1100"
 }
