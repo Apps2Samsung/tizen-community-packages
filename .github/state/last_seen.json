@@ -81,7 +81,7 @@
   "release:Prairie-Server/prairie-smarttv": "v0.5.9",
   "release:REFFIXX/TizenTubeX": "v1.0.7",
   "release:REFFIXX/blink-tizen-security-dashboard": "v1.1.1",
-  "release:Replexo/kick-tizen": "v1.3.5",
+  "release:Replexo/kick-tizen": "v1.3.6",
   "release:Ricrdsson1/kodi-tizen-wasm": "Alpha-0.0.13",
   "release:RitwickVerma/TizenAmbilight": "v1.1.0",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
@@ -100,7 +100,7 @@
   "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
-  "release:abdok30303-coder/abrar": "v1.0.33",
+  "release:abdok30303-coder/abrar": "v1.0.34",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.146",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
@@ -139,7 +139,7 @@
   "release:itsjustdeepred/frigate-viewer": "v0.1.0",
   "release:itsjustdeepred/lumen": "v0.7.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
-  "release:josepvarela/OsmTwichPlayer": "v4.2.0",
+  "release:josepvarela/OsmTwichPlayer": "v4.3.0",
   "release:kingflooow/floh-iptv": "v1.7.0",
   "release:kromatv/kroma": "v0.1.39",
   "release:labanmne/padthru": "v0.5.0",
@@ -424,6 +424,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1123",
-  "stale:release:christopherklint97/streamvault": "community-1123"
+  "stale:release:MrSimmo/sonance3": "community-1124",
+  "stale:release:christopherklint97/streamvault": "community-1124"
 }
