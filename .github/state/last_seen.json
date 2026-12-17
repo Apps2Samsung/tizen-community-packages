@@ -64,7 +64,7 @@
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
   "release:MrSimmo/sonance3": "v3.15",
   "release:Nur-allhi/en-tvplayer": "v3.2.0",
-  "release:NuvioMedia/NuvioTVSmart": "1.6.1",
+  "release:NuvioMedia/NuvioTVSmart": "1.6.2",
   "release:OneLiberty/moonlight-chrome-tizen": "v1.2.1",
   "beta:OneLiberty/moonlight-chrome-tizen": "testing-12465150096|Moonlight-Chrome.wgt.beta",
   "release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "v2.4.0",
@@ -138,7 +138,7 @@
   "release:itsjustdeepred/frigate-viewer": "v0.1.0",
   "release:itsjustdeepred/lumen": "v0.7.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
-  "release:josepvarela/OsmTwichPlayer": "v4.0.0",
+  "release:josepvarela/OsmTwichPlayer": "v4.1.0",
   "release:kingflooow/floh-iptv": "v1.7.0",
   "release:kromatv/kroma": "v0.1.39",
   "release:labanmne/padthru": "v0.5.0",
@@ -420,7 +420,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1108",
-  "stale:release:christopherklint97/streamvault": "community-1108",
-  "stale:release:pley-media-server/pley": "community-1108"
+  "stale:release:MrSimmo/sonance3": "community-1109",
+  "stale:release:christopherklint97/streamvault": "community-1109",
+  "stale:release:pley-media-server/pley": "community-1109"
 }
