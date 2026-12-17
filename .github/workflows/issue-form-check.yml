@@ -1,0 +1,112 @@
+name: Check issue forms
+
+# An issue opened from the "Contribute an App" or "Request a New App" form that is
+# not filled in well enough to review gets one comment that lists what is missing,
+# and the "incomplete" label. The check runs again on every edit of the issue: the
+# comment is kept up to date, and the label comes off once the form is complete.
+# Nobody reviews an incomplete issue; stale.yml closes it after 5 days without
+# activity. Issues that were not made from a form are left alone.
+#
+# The issue body is untrusted: scripts/check-issue-form.py only parses it (see
+# there), and this workflow never puts it into a shell command.
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Issue number to check again
+        required: true
+        type: number
+      dry_run:
+        description: Only print the result, don't comment or label
+        type: boolean
+        default: true
+  pull_request:
+    paths:
+      - 'scripts/check-issue-form.py'
+      - 'scripts/test-issue-form.py'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/workflows/issue-form-check.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: issue-form-check-${{ github.event.issue.number || inputs.issue || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      NUMBER: ${{ github.event.issue.number || inputs.issue }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+      LABEL: incomplete
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check the form
+        run: |
+          set -euo pipefail
+          # Always the issue as it is now, not as it was when the event fired.
+          gh api "repos/$GITHUB_REPOSITORY/issues/$NUMBER" > "$RUNNER_TEMP/issue.json"
+          if [ "$(jq -r '.state' "$RUNNER_TEMP/issue.json")" != "open" ] || [ "$(jq -r 'has("pull_request")' "$RUNNER_TEMP/issue.json")" = "true" ]; then
+            echo "Not an open issue: nothing to check."
+            : > "$RUNNER_TEMP/comment.md"; echo '{"form": null, "problems": [], "notes": []}' > "$RUNNER_TEMP/result.json"
+            exit 0
+          fi
+          python3 -I scripts/check-issue-form.py --issue "$RUNNER_TEMP/issue.json" \
+            --md "$RUNNER_TEMP/comment.md" --json "$RUNNER_TEMP/result.json"
+          cat "$RUNNER_TEMP/result.json"
+          { echo "### Issue $NUMBER"; echo; echo '```json'; cat "$RUNNER_TEMP/result.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Comment and label
+        if: env.DRY_RUN != 'true'
+        run: |
+          set -euo pipefail
+          marker='<!-- form-check -->'
+          form=$(jq -r '.form // ""' "$RUNNER_TEMP/result.json")
+          problems=$(jq -r '.problems | length' "$RUNNER_TEMP/result.json")
+          [ -n "$form" ] || { echo "Not made from a form: left alone."; exit 0; }
+
+          id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments" \
+                 -q ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | head -n 1)
+          if [ ! -s "$RUNNER_TEMP/comment.md" ] && [ -n "$id" ]; then
+            # It was incomplete before and nothing is left to say.
+            printf '%s\n%s\n' "$marker" "The form is complete now, thanks. A maintainer will take a look." > "$RUNNER_TEMP/comment.md"
+          fi
+          if [ -s "$RUNNER_TEMP/comment.md" ]; then
+            if [ -n "$id" ]; then
+              gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@"$RUNNER_TEMP/comment.md" > /dev/null
+            else
+              gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments" -F body=@"$RUNNER_TEMP/comment.md" > /dev/null
+            fi
+          fi
+
+          if [ "$problems" -gt 0 ]; then
+            gh label create "$LABEL" --repo "$GITHUB_REPOSITORY" --color D93F0B \
+              --description "The issue form is not filled in completely; not reviewed until it is" 2>/dev/null || true
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$NUMBER/labels" -f "labels[]=$LABEL" > /dev/null
+          elif jq -e --arg l "$LABEL" 'any(.labels[]; .name == $l)' "$RUNNER_TEMP/issue.json" > /dev/null; then
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/issues/$NUMBER/labels/$LABEL" > /dev/null || true
+          fi
+
+  # The checker against form bodies with known gaps. No secrets, so fork PRs are safe to run.
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -I scripts/test-issue-form.py
