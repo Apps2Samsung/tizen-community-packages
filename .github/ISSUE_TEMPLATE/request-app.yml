@@ -9,6 +9,9 @@ body:
         Suggesting an app you didn't build yourself? You're in the right place.
         If you *have* packaged it, use the **Contribute an App** form (or open a pull request) instead.
 
+        A request without a link to the app, or without the box at the bottom ticked, gets an automatic reply
+        and is not looked at until you have edited the issue to complete it.
+
   - type: markdown
     attributes:
       value: |

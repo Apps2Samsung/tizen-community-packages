@@ -11,6 +11,8 @@ body:
         and it's validated automatically. Use this form only if you'd prefer a maintainer to create the file for you.
 
         The fields below map directly onto a package manifest, so please fill them in precisely.
+        A form with gaps (no `owner/repo`, no branch, a release without a `.wgt`) gets an automatic reply and
+        is not reviewed until you have edited the issue to complete it.
 
         Your app doesn't fit [What we accept](https://github.com/Apps2Samsung/tizen-community-packages/blob/main/packages/README.md#-what-we-accept)?
         Publish it from your [own repository](https://github.com/Apps2Samsung/tizen-community-packages#%EF%B8%8F-run-your-own-repository) instead.

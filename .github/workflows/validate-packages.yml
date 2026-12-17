@@ -331,3 +331,38 @@ jobs:
               [ "$code" = "200" ] || echo "::warning file=$f::repo $repo ($host) returned HTTP $code"
             fi
           done
+      # A PR whose manifest fails any check above gets one comment saying so, kept up
+      # to date on later pushes: nobody reviews it until the check is green. Fixed
+      # text and a link only; nothing from the PR goes into the comment.
+      - name: Tell the author when validation failed
+        if: always() && github.event_name == 'pull_request_target'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          STATUS: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          marker='<!-- validation-failed -->'
+          id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$PR/comments" \
+                 -q ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | head -n 1)
+          if [ "$STATUS" = "failure" ]; then
+            {
+              echo "$marker"
+              echo "@$PR_AUTHOR thanks for the pull request. The manifest does not pass validation yet, so it will not be reviewed until this is fixed."
+              echo
+              echo "What is wrong is in the [output of the validate check]($RUN_URL): open the step with the red cross. The fields a manifest needs are in [packages/README.md](https://github.com/$GITHUB_REPOSITORY/blob/main/packages/README.md)."
+              echo
+              echo "Push the fix to this branch instead of opening a new pull request: the check runs again on every push. A pull request that stays as it is, is closed automatically after 5 days without activity."
+            } > failed.md
+          elif [ "$STATUS" = "success" ] && [ -n "$id" ]; then
+            printf '%s\n%s\n' "$marker" "Validation passes now, thanks. A maintainer will take a look." > failed.md
+          else
+            exit 0
+          fi
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@failed.md > /dev/null
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F body=@failed.md > /dev/null
+          fi
