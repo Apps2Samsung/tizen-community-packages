@@ -75,11 +75,12 @@
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.55.0-20261216-1451",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.55.2-20261217-0847",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.18.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.9",
   "release:REFFIXX/TizenTubeX": "v1.0.7",
+  "release:REFFIXX/blink-tizen-security-dashboard": "v1.1.1",
   "release:Replexo/kick-tizen": "v1.3.5",
   "release:Ricrdsson1/kodi-tizen-wasm": "Alpha-0.0.13",
   "release:RitwickVerma/TizenAmbilight": "v1.1.0",
@@ -292,6 +293,7 @@
   "config:release:PelagicaApp/pelagica": "515e843b7e4229b5",
   "config:release:Prairie-Server/prairie-smarttv": "94ff0a81e902f4d7",
   "config:release:REFFIXX/TizenTubeX": "e993d778f451fbbf",
+  "config:release:REFFIXX/blink-tizen-security-dashboard": "500c56749459c846",
   "config:release:Replexo/kick-tizen": "9b367c250f6c8cf5",
   "config:release:Ricrdsson1/kodi-tizen-wasm": "2e6a286a09dec632",
   "config:release:RitwickVerma/TizenAmbilight": "76785aa38cf8e857",
@@ -422,6 +424,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1114",
-  "stale:release:christopherklint97/streamvault": "community-1114"
+  "stale:release:MrSimmo/sonance3": "community-1116",
+  "stale:release:christopherklint97/streamvault": "community-1116"
 }
