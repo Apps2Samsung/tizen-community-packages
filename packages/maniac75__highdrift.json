@@ -1,0 +1,10 @@
+{
+  "name": "Highdrift",
+  "description": "Apple's aerial videos full screen, streamed from Apple's servers: random order, categories, clock and sleep timer. Only 0.34 MB. Tested on Tizen 5.0 and 10.",
+  "category": "home",
+  "repo": "maniac75/highdrift",
+  "source": "release",
+  "branch": "main",
+  "output_name": "highdrift.wgt",
+  "cert_level": "partner"
+}
