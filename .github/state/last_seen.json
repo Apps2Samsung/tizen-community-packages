@@ -100,7 +100,7 @@
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/abrar": "v1.0.29",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.9.145",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.9.146",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
@@ -420,7 +420,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1111",
-  "stale:release:christopherklint97/streamvault": "community-1111",
-  "stale:release:pley-media-server/pley": "community-1111"
+  "stale:release:MrSimmo/sonance3": "community-1112",
+  "stale:release:christopherklint97/streamvault": "community-1112",
+  "stale:release:pley-media-server/pley": "community-1112"
 }
