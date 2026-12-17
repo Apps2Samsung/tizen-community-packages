@@ -100,7 +100,7 @@
   "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
-  "release:abdok30303-coder/abrar": "v1.0.31",
+  "release:abdok30303-coder/abrar": "v1.0.32",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.146",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
@@ -125,7 +125,7 @@
   "release:dos-ise/freeserf-tizen": "v1.0",
   "release:dos-ise/openttd-tizen": "v15.3",
   "release:dust-7/retroarch-tizen": "v0.2.0",
-  "release:dx616b/arn0-tv": "v0.9.18",
+  "release:dx616b/arn0-tv": "v0.9.19",
   "release:dzikus/tizen-camera-pip": "v1.3.0",
   "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v3.0.0",
   "release:exzos28/reel": "v0.7.3",
@@ -424,6 +424,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1120",
-  "stale:release:christopherklint97/streamvault": "community-1120"
+  "stale:release:MrSimmo/sonance3": "community-1122",
+  "stale:release:christopherklint97/streamvault": "community-1122"
 }
