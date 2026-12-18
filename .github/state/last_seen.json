@@ -40,7 +40,7 @@
   "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.35",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
-  "release:Ahmed-Makled/km-tv": "v1.0.255",
+  "release:Ahmed-Makled/km-tv": "v1.0.259",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.54",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.57",
@@ -107,7 +107,7 @@
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.3",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
-  "release:cash94/MonoServer": "v2.0.10",
+  "release:cash94/MonoServer": "v2.0.11",
   "release:cash94/TorrStream-Tizen": "v1.2.0",
   "release:chekuhakim/calm-book": "v1.0.0",
   "release:christopherklint97/streamvault": "v0.1.0",
@@ -194,7 +194,7 @@
   "release:thomasrtg/native-aio": "v1.3.1",
   "release:titlog/bilibili-tizen": "v1.6.8",
   "release:titlog/douyin-tizen": "v1.4.16",
-  "release:titlog/telegram-tizen": "v1.2.21",
+  "release:titlog/telegram-tizen": "v1.2.22",
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
   "release:victorreinor/nyx-tv": "v1.13.3",
   "release:wrongsounds/chiaki-for-samsung-tv": "v0.6.0",
@@ -424,6 +424,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1133",
-  "stale:release:christopherklint97/streamvault": "community-1133"
+  "stale:release:MrSimmo/sonance3": "community-1134",
+  "stale:release:christopherklint97/streamvault": "community-1134"
 }
