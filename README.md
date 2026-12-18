@@ -121,7 +121,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Nour TV** `Paid`<br>[Amedeo2027](https://github.com/Amedeo2027/nour-tv) | 30-day free trial, then activation required (introductory pricing for the first 1000 subscribers: 2.50/year or 4.99 lifetime). | `1e7f505` |
 | **Nyx**<br>[victorreinor](https://github.com/victorreinor/nyx-tv) | IPTV player for your own Xtream or M3U playlist with a simple, remote-first interface. | `v1.13.3` |
 | **opencream TV**<br>[opencream-ai](https://github.com/opencream-ai/opencream-tv) | A calm home screen for Samsung TVs with your own Xtream Codes IPTV built in: live TV, films, series, guide search. | `v0.1.5` |
-| **OpenIPTV**<br>[shayanline](https://github.com/shayanline/OpenIPTV) | OpenIPTV supports M3U playlists and Xtream Codes accounts on Samsung Tizen TVs. | `2.3.1` |
+| **OpenIPTV**<br>[shayanline](https://github.com/shayanline/OpenIPTV) | OpenIPTV supports M3U playlists and Xtream Codes accounts on Samsung Tizen TVs. | `2.3.2` |
 | **OTTplay FOSS**<br>[prog4food](https://github.com/prog4food/ottplay-foss-thin-clients) | FOSS OTT / IPTV thin client for Tizen. | `Sat, 21 Jan 2023 15:15:16 GMT` |
 | **Route** `Paid`<br>[Route](https://github.com/oguzhangunel/route-samsung) | IPTV player for your own Xtream login or M3U list: films and series with posters, Live TV with a now/next guide, profiles with PIN and age limits. | `v1.0.7` |
 | **RÚV**<br>[RÚV VOD](https://github.com/sverrirs/ruv-app-samsung) | Apps for RÚV, the Icelandic national broadcaster: Sarpur on demand, Barnaefni for children, Unglingar for teens, Menntun for education, and Útvarp radio (not affiliated with RÚV) | `2026.08.25-2350` |

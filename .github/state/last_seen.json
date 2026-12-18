@@ -181,7 +181,7 @@
   "release:rfsmason/immich-tv-for-samsung": "v0.1.2-beta.3",
   "release:sanwhere/sky-iptv-tizen": "v1.1.1",
   "release:sfsdffesfsfg-cloud/tacplayer": "v0.1.0",
-  "release:shayanline/OpenIPTV": "2.3.1",
+  "release:shayanline/OpenIPTV": "2.3.2",
   "release:simbasjungles/free-my-tv": "v2.0.0",
   "release:smjmusavi/Lumio-IPTV": "v3.1.0",
   "release:somefosterkid/vemm": "preview-0.10.0",
@@ -424,6 +424,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1127",
-  "stale:release:christopherklint97/streamvault": "community-1127"
+  "stale:release:MrSimmo/sonance3": "community-1128",
+  "stale:release:christopherklint97/streamvault": "community-1128"
 }
