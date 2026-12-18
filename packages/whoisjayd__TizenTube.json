@@ -1,0 +1,14 @@
+{
+  "name": "tube (TizenTube fork)",
+  "description": "Maintained fork of TizenTube: YouTube without ads, with SponsorBlock, update notices and 47 interface languages. Credits and GPL-3.0 license of the original kept.",
+  "category": "streaming",
+  "group": "TizenTube",
+  "repo": "whoisjayd/TizenTube",
+  "repo_label": "whoisjayd",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^TizenTubeCobalt[.]wgt$", "variant": "whoisjayd · Tizen 6+", "output_name": "TizenTubeCobalt.wgt" },
+    { "match": "^TizenTubeOld[.]wgt$", "variant": "whoisjayd · Tizen 3 to 5.5", "output_name": "TizenTubeOld.wgt" }
+  ]
+}
