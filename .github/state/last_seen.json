@@ -101,7 +101,7 @@
   "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
-  "release:abdok30303-coder/abrar": "v1.0.69",
+  "release:abdok30303-coder/abrar": "v1.0.77",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.146",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
@@ -150,7 +150,7 @@
   "release:maury91/miauwatch": "v0.5.0",
   "beta:maury91/miauwatch": "beta|miauwatch.wgt.beta",
   "release:mdluex/mdluex-iptv": "v1.6.11",
-  "release:mejri02/Lumora-TV_iptv_tizen": "v5.2.0",
+  "release:mejri02/Lumora-TV_iptv_tizen": "v5.2.1",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
   "release:mjyoke1111/EasyPlay-Tizen": "v3.9.5",
@@ -210,7 +210,7 @@
   "direct:TizenTVWebApp/TizenTVAudioRecorder": "etag:\"ee5fea95757fb79a31daae30de7054e27323fe8b30e8fca6f38cb195e7f03c02\"|mod:|len:29724428",
   "direct:futo-org/fcast": "etag:\"ffdc59301ed48f6a265c93ec27b7b263\"|mod:Wed, 08 Oct 2025 17:07:02 GMT|len:6669120",
   "direct:ihovsky/Reelo": "etag:\"6b25647d-d4e3f0\"|mod:Fri, 18 Dec 2026 16:51:09 GMT|len:13951984",
-  "direct:jhassan8/crunchyroll-tizen": "etag:\"ea42374bad2f0c3e13e33095f7e617e2b025641aea2039e9d4ad9b1838bbba3c\"|mod:|len:978485",
+  "direct:jhassan8/crunchyroll-tizen": "etag:\"e396965cc960ca53d074b0e43935c3090ad64fbb642a5ff0987e191b97911ced\"|mod:|len:1200018",
   "direct:prog4food/ottplay-foss-thin-clients": "etag:\"0x8DAFBC24D128479\"|mod:Sat, 21 Jan 2023 15:15:16 GMT|len:10090",
   "direct:yadPe/PlayerAVPlay": "etag:\"86d18fae091a6bb45afea7897ba07656ac8c1c6123440d25cddd8ca944129b26\"|mod:|len:32385",
   "config:build:Amedeo2027/nour-tv": "da332cea211d603f",
@@ -425,6 +425,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1140",
-  "stale:release:christopherklint97/streamvault": "community-1140"
+  "stale:release:MrSimmo/sonance3": "community-1141",
+  "stale:release:christopherklint97/streamvault": "community-1141"
 }
