@@ -40,7 +40,7 @@
   "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.35",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
-  "release:Ahmed-Makled/km-tv": "v1.0.252",
+  "release:Ahmed-Makled/km-tv": "v1.0.255",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.54",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.57",
@@ -424,6 +424,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1131",
-  "stale:release:christopherklint97/streamvault": "community-1131"
+  "stale:release:MrSimmo/sonance3": "community-1132",
+  "stale:release:christopherklint97/streamvault": "community-1132"
 }
