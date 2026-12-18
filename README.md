@@ -104,7 +104,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.3.3` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.57` |
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.0.0-b5` |
-| **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `18f41e0` |
+| **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `d399e29` |
 | **DefinitiveTV**<br>[Lucjedi](https://github.com/lucjedi/DefinitiveTV) | IPTV player for Xtream Codes and M3U lists: live TV with EPG, movies and series, multi-audio, styled subtitles, parental control and 15 languages. | `v1.1.8` |
 | **EN TV Player**<br>[Nur-allhi](https://github.com/Nur-allhi/en-tvplayer) | IPTV player for Samsung Tizen TVs with DRM support, M3U/M3U8 playlists, groups and live TV. | `v3.2.0` |
 | **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v2.1.1` |
@@ -251,7 +251,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **/dev/null on TV**<br>[HelgeSverre](https://github.com/HelgeSverre/devnull-tv) | Big-screen client for dev-null.sh, the social network for developers: the commit log of the people you add, drawn as a git graph, with ambient modes. | `8bc5f09` |
-| **Abrar**<br>[abdok30303-coder](https://github.com/abdok30303-coder/abrar) | Free Islamic prayer app for Samsung Tizen TVs (Tizen 6.0 and newer): prayer times and adhan alerts, qibla, Hijri date, tasbih, adhkar, Quran and hadith pages, radio, and Islamic calculators. | `v1.0.61` |
+| **Abrar**<br>[abdok30303-coder](https://github.com/abdok30303-coder/abrar) | Free Islamic prayer app for Samsung Tizen TVs (Tizen 6.0 and newer): prayer times and adhan alerts, qibla, Hijri date, tasbih, adhkar, Quran and hadith pages, radio, and Islamic calculators. | `v1.0.68` |
 | **Aerial Screensaver**<br>[jeancarlos](https://github.com/jeancarlos/aerial-tizen) | Apple TV Aerial screensavers: 115 videos streamed from Apple's CDN and decoded in hardware as HEVC 4K via AVPlay. | `835b7cf` |
 | **Ambient TV**<br>[Bryan-Cee](https://github.com/Bryan-Cee/Ambient) | Ambient dashboard for Samsung Tizen 5.5+ TVs: clock, weather, calendar, Google Photos slideshow and daily quotes. | `73bc869` |
 | **APL Launcher**<br>[Knikt](https://github.com/Knikt/APL-Launcher) | Apple-TV-style home screen: Top Shelf, glass dock, Control Center over any app, Settings and Sources. | `v1.3.14` |

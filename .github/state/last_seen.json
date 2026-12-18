@@ -19,7 +19,7 @@
   "build:fgl27/smarttv-twitch@master": "ca315126b2c432cab82df746c7998e29ad10ae0f",
   "build:guhcostan/retro-tv@main": "5d0cadd3724af375022d80b99b643647c845016e",
   "build:ihiqhaim/SeanimeTV-Tizen@main": "4da9288c48c6ac378d4d23212e62f983680afd3a",
-  "build:ipaifix/chouette-tv@main": "18f41e027bf3ad82b9135ee7b463af1355ad8580",
+  "build:ipaifix/chouette-tv@main": "d399e29ce3930289fd22de6137c0368ab69a045d",
   "build:jeancarlos/aerial-tizen@main": "835b7cf6e43f8f9960b95caa4608011a6f3b43de",
   "build:jellyfin/jellyfin-tizen@master": "31408c121e34e73c9f50c4e201c05e95140675df",
   "build:joseamijares/frame-dashboard@main": "8cc81feaca6fd3a14b3d799a83abba512f4ec1ad",
@@ -100,7 +100,7 @@
   "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
-  "release:abdok30303-coder/abrar": "v1.0.61",
+  "release:abdok30303-coder/abrar": "v1.0.68",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.146",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
@@ -423,6 +423,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1136",
-  "stale:release:christopherklint97/streamvault": "community-1136"
+  "stale:release:MrSimmo/sonance3": "community-1137",
+  "stale:release:christopherklint97/streamvault": "community-1137"
 }
