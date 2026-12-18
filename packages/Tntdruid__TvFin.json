@@ -1,0 +1,12 @@
+{
+  "name": "TvFin",
+  "description": "Minimal Jellyfin player without jellyfin-web: Quick Connect sign-in, AVPlay direct play with HLS transcode fallback, chapters, skip intro, several users, and Play all / Shuffle for folders and YouTube channel libraries.",
+  "category": "media",
+  "repo": "Tntdruid/TvFin",
+  "source": "build",
+  "branch": "main",
+  "project_path": "app",
+  "skip_npm": true,
+  "output_name": "TvFin.wgt",
+  "preview_image": "https://raw.githubusercontent.com/Tntdruid/TvFin/main/docs/screenshots/home.png"
+}
