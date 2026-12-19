@@ -61,7 +61,7 @@
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.14",
   "release:Megatro-nn/megatron-tizen-tv": "v1.0.4",
-  "release:MrHumanRebel/airtizen": "v2.5.2",
+  "release:MrHumanRebel/airtizen": "v2.5.3",
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
   "release:MrSimmo/sonance3": "v3.15",
   "release:Nur-allhi/en-tvplayer": "v3.2.0",
@@ -102,7 +102,7 @@
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/abrar": "v1.0.81",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.9.163",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.9.167",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
@@ -427,6 +427,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1154",
-  "stale:release:christopherklint97/streamvault": "community-1154"
+  "stale:release:MrSimmo/sonance3": "community-1155",
+  "stale:release:christopherklint97/streamvault": "community-1155"
 }
