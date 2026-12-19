@@ -45,7 +45,7 @@
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.54",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.57",
-  "release:Artic0din/Auger-Tizen": "v0.32.5",
+  "release:Artic0din/Auger-Tizen": "v0.33.0",
   "release:BQRA/televis-tizen": "2.2.4",
   "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.61.0",
   "release:ChickenTenderer/j-flix": "v1.1.7",
@@ -101,7 +101,7 @@
   "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
-  "release:abdok30303-coder/abrar": "v1.0.80",
+  "release:abdok30303-coder/abrar": "v1.0.81",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.146",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.0.0-b5",
   "release:alibasha1212/moka1212": "v4.0.0",
@@ -425,6 +425,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1147",
-  "stale:release:christopherklint97/streamvault": "community-1147"
+  "stale:release:MrSimmo/sonance3": "community-1148",
+  "stale:release:christopherklint97/streamvault": "community-1148"
 }
