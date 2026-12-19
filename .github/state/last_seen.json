@@ -150,7 +150,7 @@
   "release:maniac75/highdrift": "v0.2.3",
   "release:maury91/miauwatch": "v0.5.0",
   "beta:maury91/miauwatch": "beta|miauwatch.wgt.beta",
-  "release:mdluex/mdluex-iptv": "v1.6.11",
+  "release:mdluex/mdluex-iptv": "v1.6.12",
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.2.3",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
@@ -429,6 +429,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1161",
-  "stale:release:christopherklint97/streamvault": "community-1161"
+  "stale:release:MrSimmo/sonance3": "community-1162",
+  "stale:release:christopherklint97/streamvault": "community-1162"
 }
