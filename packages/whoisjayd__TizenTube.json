@@ -7,6 +7,7 @@
   "repo_label": "whoisjayd",
   "source": "release",
   "branch": "main",
+  "flags": ["self-updating"],
   "assets": [
     { "match": "^TizenTubeCobalt[.]wgt$", "variant": "whoisjayd · Tizen 6+", "output_name": "TizenTubeCobalt.wgt" },
     { "match": "^TizenTubeOld[.]wgt$", "variant": "whoisjayd · Tizen 3 to 5.5", "output_name": "TizenTubeOld.wgt" }
