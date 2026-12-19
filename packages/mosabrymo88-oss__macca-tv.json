@@ -1,0 +1,13 @@
+{
+  "name": "Macca TV",
+  "description": "Arabic IPTV player for your own Xtream or M3U subscription, with a Quran section and recitations. No channels included.",
+  "category": "iptv",
+  "repo": "mosabrymo88-oss/macca-tv",
+  "repo_label": "mosabrymo88-oss",
+  "source": "release",
+  "branch": "main",
+  "flags": ["closed-source"],
+  "assets": [
+    { "match": "^MaccaTV[^/]*\\.wgt$", "output_name": "MaccaTV.wgt" }
+  ]
+}
