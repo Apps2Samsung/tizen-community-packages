@@ -8,7 +8,7 @@
   "build:HelgeSverre/devnull-tv@main": "8bc5f09fc5cb5f5e315bed77ff4ee78881fd6cc0",
   "build:NelsonEU/arn0-tv@main": "b35c292e5bc63648cb8fef576bf5eacd9ea488d1",
   "build:Pablitorox/AmorecoFlix@master": "e6212b35df62414067626cb2419576ad266c6e5b",
-  "build:ReCaptionAS/recaption-tv@main": "3dbd85f3ed84f0990b47bf9453bbb5ec3a6b5206",
+  "build:ReCaptionAS/recaption-tv@main": "e9466149a648c75b5f69ea971cc0a951ab26c71e",
   "build:Tntdruid/TvFin@main": "a43eb0147d98771116e1959864d821d957dab2b1",
   "build:aleksilassila/reiverr@master": "5923207efa3a537f1c9b6eec6364ad884ce1d06e",
   "build:anandhuremanan/samsung-tizen-clock-app@main": "1b9ad6fa9000c477039367f6dac6bdac7b7f3f6f",
@@ -147,7 +147,7 @@
   "release:lucjedi/DefinitiveTV": "v1.1.8",
   "release:mahmutisik/light-kick-tv": "v1.3.2",
   "release:mamidag/spectre-player-downloads": "tizen-v0.1.14",
-  "release:maniac75/highdrift": "v0.2.1",
+  "release:maniac75/highdrift": "v0.2.3",
   "release:maury91/miauwatch": "v0.5.0",
   "beta:maury91/miauwatch": "beta|miauwatch.wgt.beta",
   "release:mdluex/mdluex-iptv": "v1.6.11",
@@ -197,7 +197,7 @@
   "release:titlog/douyin-tizen": "v1.4.16",
   "release:titlog/telegram-tizen": "v1.2.22",
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
-  "release:victorreinor/nyx-tv": "v1.13.3",
+  "release:victorreinor/nyx-tv": "v1.14.0",
   "release:whoisjayd/TizenTube": "v2.4.1",
   "release:wrongsounds/chiaki-for-samsung-tv": "v0.6.0",
   "release:wwns/Tizen5YouTube": "v1.0.0",
@@ -428,6 +428,6 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1158",
-  "stale:release:christopherklint97/streamvault": "community-1158"
+  "stale:release:MrSimmo/sonance3": "community-1159",
+  "stale:release:christopherklint97/streamvault": "community-1159"
 }
