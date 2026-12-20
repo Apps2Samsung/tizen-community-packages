@@ -217,7 +217,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **RetroArch**<br>[Sype0](https://github.com/Sype0/retroarch-tizen) | RetroArch (libretro WebAssembly) for Samsung Tizen 6.5+ TVs: remote-driven launcher, gamepad support, ROMs from a USB drive or a network folder. | `v0.3.4` |
 | **RetroArch (dust-7)**<br>[dust-7](https://github.com/dust-7/retroarch-tizen) | Tizen port of RetroArch, for Samsung TVs running Tizen OS 5.5 and above. | `v0.3.0` |
 | **RetroTV**<br>[guhcostan](https://github.com/guhcostan/retro-tv) | Retro game console for Samsung Tizen 5.0+ TVs: WebAssembly emulator cores (jsnes and kazuki-4ys builds, hash-pinned) downloaded on first use, games copied over the LAN from the project's companion server on a PC, or streamed from that PC. | `5d0cadd` |
-| **SARD**<br>[d7ooye](https://github.com/d7ooye/sard-samsung) | Arabic subtitles for console games on your TV, with the SARD phone app. | `v0.2.18` |
+| **SARD**<br>[d7ooye](https://github.com/d7ooye/sard-samsung) | Arabic subtitles for console games on your TV, with the SARD phone app. | `v0.3.0` |
 | **ScummVM (unofficial)**<br>[thalesv6](https://github.com/thalesv6/scummvm-tizen) | Unofficial ScummVM port for classic point-and-click adventures, played with the TV remote. | `v0.3.1` |
 | **Shmup Cup**<br>[detain](https://github.com/detain/shmup-cup) | A side-scrolling shoot-'em-up written for the TV remote: nine zones, two ships, sixteen routes and a boss at the end of each. | `ef6605c` |
 | **Snake**<br>[pvk689](https://github.com/pvk689/snake-game-tizen) | Snake game for Samsung Tizen TVs, played with the remote. | `62ccffc` |
@@ -261,7 +261,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Arn0 Launcher**<br>[NelsonEU](https://github.com/NelsonEU/arn0-tv) | Minimal remote-friendly home screen for Samsung TVs: a clock, your apps, your consoles and rotating wallpapers. | `b35c292` |
 | **Arn0+**<br>[dx616b](https://github.com/dx616b/arn0-tv) | Fork of Arn0 Launcher: quiet Samsung Tizen home screen with Immich/Mix live wallpapers, weather and Navidrome music. | `v0.9.19` |
 | **Athan TV**<br>[hvmzx](https://github.com/hvmzx/Athan-TV) | Prayer times on your TV, powered by mawaqit.net: pick your mosque and see its adhan and iqama times, Jumu'ah and announcements. | `v0.1.0` |
-| **Copenhagen Weather**<br>[cocodedk](https://github.com/cocodedk/copenhagen-weather-tv) | Current conditions, hourly and 7-day forecast for Copenhagen on Samsung Tizen 6.0+ TVs. | `4b9d912` |
+| **Copenhagen Weather**<br>[cocodedk](https://github.com/cocodedk/copenhagen-weather-tv) | Current conditions, hourly and 7-day forecast for Copenhagen on Samsung Tizen 6.0+ TVs. | `78f55b7` |
 | **Couch TV**<br>[Seagey](https://github.com/Seagey/couch-tv) | Home screen app for Samsung TVs: scenes, clock, weather, your apps in your own order and Keep watching. | `v0.13.38` |
 | **DeAmbient Mode**<br>[dropdream](https://github.com/dropdream/DeAmbient-Mode) | Replacement for Samsung's discontinued Ambient Mode, for The Frame and other Tizen TVs: looping nature videos, public-domain art and NASA galleries, your own photos framed with a mat, clocks, weather and internet radio. | `b1750d3` |
 | **DirigeraTizen**<br>[3n9](https://github.com/3n9/DirigeraTizenJS) | IKEA DIRIGERA dashboard for Samsung Tizen 5.0+: lights, scenes, clock, weather and indoor sensors. | `v0.4.0-beta` |
