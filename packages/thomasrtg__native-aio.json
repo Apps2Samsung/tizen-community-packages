@@ -1,6 +1,6 @@
 {
   "name": "Native AIO",
-  "description": "Unofficial native .NET client for your own AIOStreams server, built for the TV remote.",
+  "description": "Unofficial native .NET client for your own AIOStreams server, built for the TV remote. For Tizen 6 and later, with an experimental build for Tizen 5 and 5.5.",
   "category": "streaming",
   "repo": "thomasrtg/native-aio",
   "source": "release",
@@ -8,7 +8,13 @@
   "assets": [
     {
       "match": "^io[.]github[.]thomasrtg[.]nativeaio-[0-9.]+[.]tpk$",
+      "variant": "Tizen 6 and later",
       "output_name": "NativeAIO.tpk"
+    },
+    {
+      "match": "^io[.]github[.]thomasrtg[.]nativeaio-[0-9.]+-tizen5[.]tpk$",
+      "variant": "Tizen 5 and 5.5 (experimental)",
+      "output_name": "NativeAIO-tizen5.tpk"
     }
   ]
 }
