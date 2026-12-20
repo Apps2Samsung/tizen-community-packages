@@ -1,5 +1,5 @@
 {
-  "build:Amedeo2027/nour-tv@main": "c27e571b234431d9ea526911f0e081663a660b61",
+  "build:Amedeo2027/nour-tv@main": "47c90c0f4ae9c2a76a4d24ca668d6c1b06ab5b32",
   "build:Bryan-Cee/Ambient@main": "73bc869632ddb9567cde24989fdb137743d0b5b9",
   "build:CtznSniiips/Lobby@main": "bff9ae59c37017f6592bd44b1f28340bec499239",
   "build:DmitryMaksakov/samsung-tv-iperf3@main": "d20ac9f65531ff754f79a8490efb548c5fefdbb5",
@@ -9,7 +9,7 @@
   "build:NelsonEU/arn0-tv@main": "b35c292e5bc63648cb8fef576bf5eacd9ea488d1",
   "build:Pablitorox/AmorecoFlix@master": "e6212b35df62414067626cb2419576ad266c6e5b",
   "build:ReCaptionAS/recaption-tv@main": "e9466149a648c75b5f69ea971cc0a951ab26c71e",
-  "build:Tntdruid/TvFin@main": "b622b386eeca89d25fc5b041a9a9c83c64f4cd57",
+  "build:Tntdruid/TvFin@main": "d7a4efa855868c8b814d4d71f9c82101a79d5b88",
   "build:aleksilassila/reiverr@master": "5923207efa3a537f1c9b6eec6364ad884ce1d06e",
   "build:anandhuremanan/samsung-tizen-clock-app@main": "1b9ad6fa9000c477039367f6dac6bdac7b7f3f6f",
   "build:andrearicci93/vetro@main": "7879bd2aedfd7aad40f1b23aa6247b4fe3725372",
@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "2d7d201bc2f153ca7711925a46b342545e0ff569",
+  "build:pley-media-server/pley@master": "37b13f8745731eb8d4f05b57562096d058df93ea",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -431,7 +431,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1178",
-  "stale:release:christopherklint97/streamvault": "community-1178",
-  "stale:release:pley-media-server/pley": "community-1178"
+  "stale:release:MrSimmo/sonance3": "community-1179",
+  "stale:release:christopherklint97/streamvault": "community-1179",
+  "stale:release:pley-media-server/pley": "community-1179"
 }
