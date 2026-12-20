@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "9db0311dae0cedabcf36489212f04bf5a0d2d9e1",
+  "build:pley-media-server/pley@master": "2d7d201bc2f153ca7711925a46b342545e0ff569",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -77,7 +77,7 @@
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.58.1-20261220-0804",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.58.2-20261220-1829",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.20.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.9",
@@ -198,7 +198,7 @@
   "release:titlog/douyin-tizen": "v1.4.17",
   "release:titlog/telegram-tizen": "v1.3.3",
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
-  "release:victorreinor/nyx-tv": "v1.15.0",
+  "release:victorreinor/nyx-tv": "v1.16.0",
   "release:whoisjayd/TizenTube": "v2.4.1",
   "release:wrongsounds/chiaki-for-samsung-tv": "v0.6.0",
   "beta:wrongsounds/chiaki-for-samsung-tv": "v0.6.1|ChiakiForSamsungTV.wgt.beta",
@@ -431,7 +431,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1176",
-  "stale:release:christopherklint97/streamvault": "community-1176",
-  "stale:release:pley-media-server/pley": "community-1176"
+  "stale:release:MrSimmo/sonance3": "community-1177",
+  "stale:release:christopherklint97/streamvault": "community-1177",
+  "stale:release:pley-media-server/pley": "community-1177"
 }
