@@ -297,7 +297,7 @@
   "config:release:PatrickSt1991/tex-tizen": "b0b23ccb4631e345",
   "config:release:PelagicaApp/pelagica": "515e843b7e4229b5",
   "config:release:Prairie-Server/prairie-smarttv": "94ff0a81e902f4d7",
-  "config:release:REFFIXX/TizenTubeX": "e993d778f451fbbf",
+  "config:release:REFFIXX/TizenTubeX": "d08dda799a114195",
   "config:release:REFFIXX/blink-tizen-security-dashboard": "500c56749459c846",
   "config:release:Replexo/kick-tizen": "9b367c250f6c8cf5",
   "config:release:Ricrdsson1/kodi-tizen-wasm": "2e6a286a09dec632",
@@ -431,7 +431,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1167",
-  "stale:release:christopherklint97/streamvault": "community-1167",
-  "stale:release:pley-media-server/pley": "community-1167"
+  "stale:release:MrSimmo/sonance3": "community-1168",
+  "stale:release:christopherklint97/streamvault": "community-1168",
+  "stale:release:pley-media-server/pley": "community-1168"
 }
