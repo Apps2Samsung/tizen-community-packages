@@ -408,7 +408,7 @@
   "config:release:thalesv6/scummvm-tizen": "94d5941832798f6c",
   "config:release:therosaer/SubTizen": "f4a8a0314017e3f9",
   "config:release:thomasrtg/AIOStreams": "92270cc862fe4f56",
-  "config:release:thomasrtg/native-aio": "cc6b18a6bc8da4ea",
+  "config:release:thomasrtg/native-aio": "58a3cdcfd44f0c72",
   "config:release:titlog/bilibili-tizen": "9114acf12f07c827",
   "config:release:titlog/douyin-tizen": "f210492b6aeb4b91",
   "config:release:titlog/telegram-tizen": "38d448de69f16ca8",
@@ -431,7 +431,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1168",
-  "stale:release:christopherklint97/streamvault": "community-1168",
-  "stale:release:pley-media-server/pley": "community-1168"
+  "stale:release:MrSimmo/sonance3": "community-1169",
+  "stale:release:christopherklint97/streamvault": "community-1169",
+  "stale:release:pley-media-server/pley": "community-1169"
 }
