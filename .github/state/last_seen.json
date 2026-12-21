@@ -109,7 +109,7 @@
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
-  "release:cash94/MonoServer": "v2.0.11",
+  "release:cash94/MonoServer": "v2.0.12",
   "release:cash94/TorrStream-Tizen": "v1.2.0",
   "release:chekuhakim/calm-book": "v1.0.0",
   "release:christopherklint97/streamvault": "v0.1.0",
@@ -431,8 +431,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1185",
-  "stale:release:christopherklint97/streamvault": "community-1185",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1185",
-  "stale:release:pley-media-server/pley": "community-1185"
+  "stale:release:MrSimmo/sonance3": "community-1188",
+  "stale:release:christopherklint97/streamvault": "community-1188",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1188",
+  "stale:release:pley-media-server/pley": "community-1188"
 }
