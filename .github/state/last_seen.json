@@ -108,6 +108,7 @@
   "release:alibasha1212/moka1212": "v4.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:arifstia/tv-iptv": "v2.2.1",
+  "release:arifstia/youtube-mod-rust": "v2.3.10",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
   "release:cash94/MonoServer": "v2.0.13",
@@ -327,6 +328,7 @@
   "config:release:alibasha1212/moka1212": "9c0dc9b9c5adfc38",
   "config:release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "915a854dc2a4a743",
   "config:release:arifstia/tv-iptv": "75f65b309fd6e14c",
+  "config:release:arifstia/youtube-mod-rust": "52b3963a777c2422",
   "config:release:brightcraft/moonlight-tizen": "4c5e01d38a504adf",
   "config:release:burkben/Overscan": "4a36fbf8557868f8",
   "config:release:cash94/MonoServer": "e60ca424ff0e106f",
@@ -437,8 +439,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1195",
-  "stale:release:christopherklint97/streamvault": "community-1195",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1195",
-  "stale:release:pley-media-server/pley": "community-1195"
+  "stale:release:MrSimmo/sonance3": "community-1196",
+  "stale:release:christopherklint97/streamvault": "community-1196",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1196",
+  "stale:release:pley-media-server/pley": "community-1196"
 }
