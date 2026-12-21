@@ -8,5 +8,6 @@
   "branch": "main",
   "assets": [
     { "match": "^Vibelight[.]tpk$", "output_name": "Vibelight.tpk" }
-  ]
+  ],
+  "preview_image": "https://raw.githubusercontent.com/OpenstreamCo/Vibelight-for-Tizen/main/docs/images/home.png"
 }
