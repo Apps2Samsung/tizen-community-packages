@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-216-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-217-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -144,7 +144,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🎬 Streaming</b> (43)</summary>
+<summary><b>🎬 Streaming</b> (44)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
@@ -182,6 +182,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Tizen5YouTube**<br>[wwns](https://github.com/wwns/Tizen5YouTube) | Tizen 5.0 fork of YouTube for Tizen with Polish and English UI localization, exit confirmation lifecycle fixes, and pre-filtered 1280x720 icons. | `v1.0.0` |
 | **TizenTube 2.4 Native**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-2.4-Native) | YouTube client with SponsorBlock for Samsung TVs running Tizen 2.4, with a custom remote-friendly interface and native hardware playback. | `v1.0.21` |
 | **TizenTube Old Tizen**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-old-tizen) | Standalone YouTube with SponsorBlock for older Samsung TVs (Tizen 2.4 and 3.0). | `v2.5.7` |
+| **TizenTube Shadow**<br>[peteramir](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0) | Fork of TizenTube standalone (v2.0.1) tuned for Tizen 4.0 TVs: working play/pause keys, word-by-word subtitles, an Arabic keyboard and other fixes. | `n/a` |
 | **TizenTubeX**<br>[REFFIXX](https://github.com/REFFIXX/TizenTubeX) | YouTube without ads or sponsor segments for Samsung TVs, with hardware 4K HDR playback. | `v2.0.0` |
 | **TorrStream**<br>[cash94](https://github.com/cash94/TorrStream-Tizen) | Movies and TV shows through TorrServer, with TMDB catalogs and audio and subtitle track names read on the TV. | `v1.2.0` |
 | **tube (TizenTube fork)**<br>[whoisjayd](https://github.com/whoisjayd/TizenTube) | Maintained fork of TizenTube: YouTube without ads, with SponsorBlock, update notices and 47 interface languages. | `v2.4.1` |
@@ -298,7 +299,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Tizen Debug App**<br>[no-cover](https://github.com/no-cover/tizendebugapp) | Developer toolkit for troubleshooting apps and monitoring system state on real Samsung Tizen TV hardware. | `1.0.0` |
 | **Tizen OS Ambilight**<br>[exzos28](https://github.com/exzos28/tizen-os-ambilight) | DIY ambilight: reads the screen-edge colors from the TV's video processor and streams them to an ESP32 LED controller or HyperHDR; the launcher shows whether your TV supports capture. | `v1.6.0` |
 | **TizenAmbilight**<br>[RitwickVerma](https://github.com/RitwickVerma/TizenAmbilight) | Real-frame ambilight: reads the TV's own video plane in memory and drives a WLED strip over UDP. | `v1.1.0` |
-| **TizenAmbilightZen**<br>[ninjaduck90](https://github.com/ninjaduck90/TizenAmbilightZen) | Calm ambilight for Samsung Tizen TVs with a WLED LED strip, tuned for streaming apps: glitch filter, still-picture calm, per-zone glide and presets. | `n/a` |
+| **TizenAmbilightZen**<br>[ninjaduck90](https://github.com/ninjaduck90/TizenAmbilightZen) | Calm ambilight for Samsung Tizen TVs with a WLED LED strip, tuned for streaming apps: glitch filter, still-picture calm, per-zone glide and presets. | `v1.2.2` |
 | **TizenBrew**<br>[reisxd](https://github.com/reisxd/TizenBrew) | A way to experience modded websites and you can install newer apps without fighting with Tizen Studio. | `v2.0.5` |
 | **TizenUtility**<br>[no-cover](https://github.com/no-cover/tizenutility) | System utility for Samsung Tizen TVs: detailed device, firmware and network info, plus a launcher for hidden built-in Samsung apps that are not reachable from the normal UI. | `1.1.1` |
 | **Torr Streaming**<br>[no-cover](https://github.com/no-cover/torr-streaming) | Runs TorrServer as a background service on the TV itself, so local web apps can stream torrents directly without a separate box. | `1.0.0` |

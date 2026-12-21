@@ -160,6 +160,7 @@
   "release:mosabrymo88-oss/macca-tv": "v1.0.0",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nicolagues/klc-iptv-player": "v1.0.2",
+  "release:ninjaduck90/TizenAmbilightZen": "v1.2.2",
   "release:nixolas1/crunchyroll-custom": "v1.0.25",
   "release:no-cover/appmanager": "1.0.3",
   "release:no-cover/tizendebugapp": "1.0.0",
@@ -376,6 +377,7 @@
   "config:release:mosabrymo88-oss/macca-tv": "dc545fa9d5f45b57",
   "config:release:nicbra/f1tv-tizen": "5ab9f382d463c9cd",
   "config:release:nicolagues/klc-iptv-player": "6e5fc16ae4094ad7",
+  "config:release:ninjaduck90/TizenAmbilightZen": "5214e92c2d32cb2f",
   "config:release:nixolas1/crunchyroll-custom": "a8c82747ac7fa84d",
   "config:release:no-cover/appmanager": "ff3952ec95fd2455",
   "config:release:no-cover/tizendebugapp": "c162deddb759d200",
@@ -433,8 +435,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1192",
-  "stale:release:christopherklint97/streamvault": "community-1192",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1192",
-  "stale:release:pley-media-server/pley": "community-1192"
+  "stale:release:MrSimmo/sonance3": "community-1194",
+  "stale:release:christopherklint97/streamvault": "community-1194",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1194",
+  "stale:release:pley-media-server/pley": "community-1194"
 }
