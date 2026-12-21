@@ -150,12 +150,12 @@
   "release:maniac75/highdrift": "v0.2.3",
   "release:maury91/miauwatch": "v0.5.0",
   "beta:maury91/miauwatch": "beta|miauwatch.wgt.beta",
-  "release:mdluex/mdluex-iptv": "v1.6.12",
+  "release:mdluex/mdluex-iptv": "v1.6.13",
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.2.7",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
   "release:mjyoke1111/EasyPlay-Tizen": "v3.9.10",
-  "release:molhamalnasr/samsung-tizen-local": "v0.6.0",
+  "release:molhamalnasr/samsung-tizen-local": "v0.6.1",
   "release:mosabrymo88-oss/macca-tv": "v1.0.0",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nicolagues/klc-iptv-player": "v1.0.2",
@@ -431,8 +431,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1189",
-  "stale:release:christopherklint97/streamvault": "community-1189",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1189",
-  "stale:release:pley-media-server/pley": "community-1189"
+  "stale:release:MrSimmo/sonance3": "community-1190",
+  "stale:release:christopherklint97/streamvault": "community-1190",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1190",
+  "stale:release:pley-media-server/pley": "community-1190"
 }
