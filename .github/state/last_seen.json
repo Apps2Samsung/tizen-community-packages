@@ -57,7 +57,7 @@
   "beta:Kepler75/StremioK": "probe-tizen24-1|StremioK.wgt.beta",
   "release:KirshSaft/TV-Lock": "v1.5.0",
   "release:Knikt/APL-Launcher": "v1.3.16",
-  "release:Knikt/APL-TV": "v2.4.0",
+  "release:Knikt/APL-TV": "v2.4.1",
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.15",
@@ -431,7 +431,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1181",
-  "stale:release:christopherklint97/streamvault": "community-1181",
-  "stale:release:pley-media-server/pley": "community-1181"
+  "stale:release:MrSimmo/sonance3": "community-1182",
+  "stale:release:christopherklint97/streamvault": "community-1182",
+  "stale:release:pley-media-server/pley": "community-1182"
 }
