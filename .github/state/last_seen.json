@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "6dcc5b94111e8c37116fdab71b76ada904505125",
+  "build:pley-media-server/pley@master": "f0fe2a04493be9e57807075ac3b78019c9a52733",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -88,7 +88,7 @@
   "release:RitwickVerma/TizenAmbilight": "v1.1.0",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
   "release:Rusty24h/VortixTV": "2.2.9",
-  "release:Seagey/couch-tv": "v0.13.39",
+  "release:Seagey/couch-tv": "v0.13.40",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
   "release:Stashified/StashZen": "v0.45.0",
@@ -196,7 +196,7 @@
   "release:thomasrtg/native-aio": "v1.3.1",
   "release:titlog/bilibili-tizen": "v1.6.9",
   "release:titlog/douyin-tizen": "v1.4.17",
-  "release:titlog/telegram-tizen": "v1.3.3",
+  "release:titlog/telegram-tizen": "v1.3.4",
   "release:toypoodlegaming/moonlight-chrome-tizen": "samsung_wasm-21031332442",
   "release:victorreinor/nyx-tv": "v1.16.0",
   "release:whoisjayd/TizenTube": "v2.4.1",
@@ -431,7 +431,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1182",
-  "stale:release:christopherklint97/streamvault": "community-1182",
-  "stale:release:pley-media-server/pley": "community-1182"
+  "stale:release:MrSimmo/sonance3": "community-1183",
+  "stale:release:christopherklint97/streamvault": "community-1183",
+  "stale:release:pley-media-server/pley": "community-1183"
 }
