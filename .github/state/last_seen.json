@@ -136,7 +136,7 @@
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
-  "release:iqui27/nuvio-native-legacy": "v2.0.8",
+  "release:iqui27/nuvio-native-legacy": "v2.1.0",
   "release:itsjustdeepred/frigate-viewer": "v0.1.0",
   "release:itsjustdeepred/lumen": "v0.7.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
@@ -431,7 +431,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1184",
-  "stale:release:christopherklint97/streamvault": "community-1184",
-  "stale:release:pley-media-server/pley": "community-1184"
+  "stale:release:MrSimmo/sonance3": "community-1185",
+  "stale:release:christopherklint97/streamvault": "community-1185",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1185",
+  "stale:release:pley-media-server/pley": "community-1185"
 }
