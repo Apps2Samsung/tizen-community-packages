@@ -1,0 +1,21 @@
+{
+  "name": "TizenAmbilightZen",
+  "description": "Calm ambilight for Samsung Tizen TVs with a WLED LED strip, tuned for streaming apps: glitch filter, still-picture calm, per-zone glide and presets. Install both files, the Engine (background service) and the Settings app; a setup assistant asks for the WLED address on first start. Fork of TizenAmbilight by Ritwick Verma (via dulfer/TizenAmbilight).",
+  "category": "tools",
+  "repo": "ninjaduck90/TizenAmbilightZen",
+  "source": "release",
+  "branch": "master",
+  "cert_level": "partner",
+  "assets": [
+    {
+      "match": "^TizenAmbilightZen-.*\\.tpk$",
+      "variant": "Engine (service)",
+      "output_name": "TizenAmbilightZen.tpk"
+    },
+    {
+      "match": "^TizenAmbilightZenSettings-.*\\.tpk$",
+      "variant": "Settings app",
+      "output_name": "TizenAmbilightZenSettings.tpk"
+    }
+  ]
+}
