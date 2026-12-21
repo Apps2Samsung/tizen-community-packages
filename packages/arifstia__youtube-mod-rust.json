@@ -1,0 +1,15 @@
+{
+  "name": "YouTube Mod Rust",
+  "description": "Ad-free YouTube TV for Samsung Tizen 6.5+ TVs with SponsorBlock, ad blocking, an on-TV settings menu (quality, subtitles, speed, sleep timer) and a clean watch overlay, built as a Rust/WASM loader (Chromium 80+).",
+  "category": "streaming",
+  "repo": "arifstia/youtube-mod-rust",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://github.com/arifstia/youtube-mod-rust/releases/latest/download/settings-menu.png",
+  "assets": [
+    {
+      "match": "^youtube-mod-rust[.]wgt$",
+      "output_name": "youtube-mod-rust.wgt"
+    }
+  ]
+}
