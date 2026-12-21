@@ -77,7 +77,7 @@
   "release:PatrickSt1991/chorus2-tizen": "tizen-v21.x-1.0.1-2026-05-21-1443",
   "release:PatrickSt1991/flixor-tizen": "v1.0.1-2026-11-08-0607",
   "release:PatrickSt1991/tailscale-tizen": "tpk-f3a7b39",
-  "release:PatrickSt1991/tessel-tizen-tv": "v1.58.3-20261220-1846",
+  "release:PatrickSt1991/tessel-tizen-tv": "v1.58.4-20261221-0536",
   "release:PatrickSt1991/tex-tizen": "tex-tizen-v1.3.0-2026-06-09-0952",
   "release:PelagicaApp/pelagica": "4.20.0",
   "release:Prairie-Server/prairie-smarttv": "v0.5.9",
@@ -176,7 +176,7 @@
   "release:pebeto/tizen-steam-link": "v0.4.2",
   "release:pedr/spelunkrtv-tizen-app": "v1.1.0",
   "release:piermark/omarchytv": "v2.24.0",
-  "release:pley-media-server/pley": "release-2026-12-20",
+  "release:pley-media-server/pley": "release-2026-12-21",
   "release:popdollar/Fladder-Tizen": "Tizen",
   "release:reisxd/HyperTizen": "v1.0.0",
   "release:reisxd/TizenBrew": "v2.0.5",
@@ -320,7 +320,7 @@
   "config:release:Zoraz01/zorofin-tizen-releases": "e145fd4b3a38d26d",
   "config:release:abdok30303-coder/abrar": "50cce0f136c42bd9",
   "config:release:abdok30303-coder/apl-plus-musalla": "7ba581e256d25e66",
-  "config:release:ahmad-crossplatform/bro-tv-installables": "59023731e835d658",
+  "config:release:ahmad-crossplatform/bro-tv-installables": "d3373c279e7d5d02",
   "config:release:alibasha1212/moka1212": "9c0dc9b9c5adfc38",
   "config:release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "915a854dc2a4a743",
   "config:release:brightcraft/moonlight-tizen": "4c5e01d38a504adf",
@@ -431,7 +431,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1183",
-  "stale:release:christopherklint97/streamvault": "community-1183",
-  "stale:release:pley-media-server/pley": "community-1183"
+  "stale:release:MrSimmo/sonance3": "community-1184",
+  "stale:release:christopherklint97/streamvault": "community-1184",
+  "stale:release:pley-media-server/pley": "community-1184"
 }
