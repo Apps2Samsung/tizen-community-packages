@@ -1,0 +1,14 @@
+{
+  "name": "TizenTube Shadow",
+  "description": "Fork of TizenTube standalone (v2.0.1) tuned for Tizen 4.0 TVs: working play/pause keys, word-by-word subtitles, an Arabic keyboard and other fixes. Loads its userscript from the author's npm package at each start. Tested on Tizen 4.0 only.",
+  "category": "streaming",
+  "group": "TizenTube",
+  "repo": "peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0",
+  "repo_label": "peteramir",
+  "source": "release",
+  "branch": "main",
+  "flags": ["self-updating"],
+  "assets": [
+    { "match": "^TizenTube_Shadow_Version[.]wgt$", "variant": "Shadow · Tizen 4.0", "output_name": "TizenTube-Shadow.wgt" }
+  ]
+}
