@@ -8,8 +8,14 @@
   "branch": "main",
   "assets": [
     {
-      "match": "^BroTV.*[.]wgt$",
+      "match": "^BroTV[.]wgt$",
+      "variant": "Tizen 6 and newer",
       "output_name": "BroTV.wgt"
+    },
+    {
+      "match": "^Legacy-BroTV-Tizen5[.]wgt$",
+      "variant": "Tizen 5 (older TVs)",
+      "output_name": "BroTV-Tizen5.wgt"
     }
   ]
 }
