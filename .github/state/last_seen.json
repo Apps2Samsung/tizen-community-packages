@@ -57,7 +57,7 @@
   "beta:Kepler75/StremioK": "probe-tizen24-1|StremioK.wgt.beta",
   "release:KirshSaft/TV-Lock": "v1.5.0",
   "release:Knikt/APL-Launcher": "v1.4.1",
-  "release:Knikt/APL-TV": "v2.4.4",
+  "release:Knikt/APL-TV": "v2.4.5",
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.15",
@@ -69,7 +69,7 @@
   "release:NuvioMedia/NuvioTVSmart": "1.8.0",
   "release:OneLiberty/moonlight-chrome-tizen": "v1.2.1",
   "beta:OneLiberty/moonlight-chrome-tizen": "testing-12465150096|Moonlight-Chrome.wgt.beta",
-  "release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "v2.4.0",
+  "release:OpenstreamCo/Monlight-Tizen-WebRtc-Client": "v2.4.1",
   "release:OpenstreamCo/Vibelight-for-Tizen": "v1.3.0",
   "release:Pajuodelis/apex-tv": "v0.5.14",
   "release:PardeepChahal7/RTSP-Viewer": "v1.1.0",
@@ -439,8 +439,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1200",
-  "stale:release:christopherklint97/streamvault": "community-1200",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1200",
-  "stale:release:pley-media-server/pley": "community-1200"
+  "stale:release:MrSimmo/sonance3": "community-1201",
+  "stale:release:christopherklint97/streamvault": "community-1201",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1201",
+  "stale:release:pley-media-server/pley": "community-1201"
 }
