@@ -71,7 +71,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Pelagica**<br>[PelagicaApp](https://github.com/PelagicaApp/pelagica) | A modern web, desktop and TV client for Jellyfin | `4.20.0` |
 | **Phlix**<br>[detain](https://github.com/detain/phlix-tizen-client) | Samsung Tizen TV client for the Phlix media server: HLS streaming and spatial navigation. | `latest` |
 | **PlayerAVPlay**<br>[yadPe](https://github.com/yadPe/PlayerAVPlay) | AVPlayer app | `latest` |
-| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `f0fe2a0` |
+| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `531024c` |
 | **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-21` |
 | **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.5.9` |
 | **RadioActive2Samsung**<br>[zabique](https://github.com/zabique/RadioActive2Samsung) | Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages. | `v1.0.0` |
@@ -102,7 +102,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **Air Player** `Paid`<br>[Air Player](https://github.com/digiplayer001/airplayer.net) | IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. | `v1.3.5` |
-| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.4.2` |
+| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.4.3` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.58` |
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.0-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `02a10bf` |
@@ -129,7 +129,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **RÚV**<br>[RÚV VOD](https://github.com/sverrirs/ruv-app-samsung) | Apps for RÚV, the Icelandic national broadcaster: Sarpur on demand, Barnaefni for children, Unglingar for teens, Menntun for education, and Útvarp radio (not affiliated with RÚV) | `2026.08.25-2350` |
 | **RÚV Live**<br>[RÚV Live](https://github.com/sverrirs/ruv-live-samsung) | Live TV from RÚV, the Icelandic national broadcaster: the RÚV and RÚV 2 channels, with the running schedule and rewind inside the live window (not affiliated with RÚV) | `2026.08.25` |
 | **SKY IPTV**<br>[sanwhere](https://github.com/sanwhere/sky-iptv-tizen) | IPTV player for Samsung Tizen 5.0+ TVs: M3U and Xtream playlists, remote-friendly UI, audio and subtitle track switching, embedded mov_text subtitles. | `v1.1.1` |
-| **Spectre Player**<br>[mamidag](https://github.com/mamidag/spectre-player-downloads) | Free player for your own live TV and on-demand playlists. | `tizen-v0.1.15` |
+| **Spectre Player**<br>[mamidag](https://github.com/mamidag/spectre-player-downloads) | Free player for your own live TV and on-demand playlists. | `tizen-v0.1.16` |
 | **StreamVault**<br>[StreamVault](https://github.com/christopherklint97/streamvault) | IPTV streaming app for Samsung Tizen TVs built with React, TypeScript, and Zustand. | `v0.1.0` |
 | **Televis** `Paid`<br>[Televis](https://github.com/BQRA/televis-tizen) | IPTV player for Samsung TVs targeting Tizen 5.0+ (2019+), with live TV, movies and series from user-provided Xtream Codes accounts. | `2.3.1` |
 | **Tizen IPTV Player by mhma26395**<br>[mhma26395-ctrl](https://github.com/mhma26395-ctrl/tizen-iptv-player) | Lightweight IPTV player for compatible Samsung Tizen TVs. | `V1.0` |
@@ -275,7 +275,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Lumen**<br>[itsjustdeepred](https://github.com/itsjustdeepred/lumen) | Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. | `v0.7.0` |
 | **Nhà Mình**<br>[meocong](https://github.com/meocong/prj-tv-samsung) | Apple TV-style home screen for Samsung Tizen TVs: your installed apps, a YouTube shelf, weather, a lunar calendar, news, an English word of the day read aloud, Bing wallpapers and a family photo screensaver. | `v1.4.0` |
 | **OmarchyTV**<br>[Marco Porro](https://github.com/piermark/omarchytv) | Omarchy-style home screen for the TV: your installed apps and inputs in a tiling layout, 32 themes with TV wallpapers, the Omarchy Pulse screensaver, an arcade and the Cinemarchy media hub. | `v2.24.0` |
-| **Salah Launcher**<br>[abdok30303-coder](https://github.com/abdok30303-coder/apl-plus-musalla) | Arabic home screen launcher with prayer times, Quran radio and an offline Mushaf with tafsir. | `v8.9.181` |
+| **Salah Launcher**<br>[abdok30303-coder](https://github.com/abdok30303-coder/apl-plus-musalla) | Arabic home screen launcher with prayer times, Quran radio and an offline Mushaf with tafsir. | `v8.9.188` |
 | **Settle**<br>[SherrySingh03](https://github.com/SherrySingh03/settle) | Calm home screen: an icon dock, rows of films and shows to watch tonight on the apps you have, Up next from Trakt, search and trailers. | `v1.1.1` |
 | **TV Clock**<br>[anandhuremanan](https://github.com/anandhuremanan/samsung-tizen-clock-app) | Simple clock and screen saver for Samsung Tizen 6.0+ TVs. | `1b9ad6f` |
 | **TV Dashboard**<br>[lvndry](https://github.com/lvndry/tv-dashboard) | A calm remote-first home screen: weather and news as a short letter, an app rack, and an ambient art gallery. | `d2b0c47` |
