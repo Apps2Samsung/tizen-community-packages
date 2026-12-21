@@ -1,0 +1,15 @@
+{
+    "name": "HLS Stream Player",
+    "description": "Free, open-source player for your own HLS / M3U playlists and Xtream Codes accounts, with Live TV, Movies and Series",
+    "category": "iptv",
+    "repo": "yavuzKomecoglu/hls-stream-player",
+    "repo_label": "HLS Stream Player",
+    "source": "release",
+    "branch": "main",
+    "assets": [
+      {
+        "match": "^HLSStreamPlayer-[0-9.]+-Tizen\\.wgt$",
+        "output_name": "HLSStreamPlayer.wgt"
+      }
+    ]
+  }
