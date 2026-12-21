@@ -57,7 +57,7 @@
   "beta:Kepler75/StremioK": "probe-tizen24-1|StremioK.wgt.beta",
   "release:KirshSaft/TV-Lock": "v1.5.0",
   "release:Knikt/APL-Launcher": "v1.4.0",
-  "release:Knikt/APL-TV": "v2.4.1",
+  "release:Knikt/APL-TV": "v2.4.2",
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.15",
@@ -177,6 +177,7 @@
   "release:opencream-ai/opencream-tv": "v0.1.5",
   "release:pebeto/tizen-steam-link": "v0.4.2",
   "release:pedr/spelunkrtv-tizen-app": "v1.1.0",
+  "release:peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0": "v2.0.1-shadow.1",
   "release:piermark/omarchytv": "v2.24.0",
   "release:pley-media-server/pley": "release-2026-12-21",
   "release:popdollar/Fladder-Tizen": "Tizen",
@@ -394,6 +395,7 @@
   "config:release:opencream-ai/opencream-tv": "e095dc5655cc5ba0",
   "config:release:pebeto/tizen-steam-link": "e5c1fd2591ce77a1",
   "config:release:pedr/spelunkrtv-tizen-app": "f5a62b3cc6bf6525",
+  "config:release:peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0": "a65363bc6a62cd6b",
   "config:release:piermark/omarchytv": "7ee7fd90a1021f4b",
   "config:release:pley-media-server/pley": "5b4ff0f77c1b20ba",
   "config:release:popdollar/Fladder-Tizen": "94ba722553f6eec2",
@@ -435,8 +437,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1194",
-  "stale:release:christopherklint97/streamvault": "community-1194",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1194",
-  "stale:release:pley-media-server/pley": "community-1194"
+  "stale:release:MrSimmo/sonance3": "community-1195",
+  "stale:release:christopherklint97/streamvault": "community-1195",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1195",
+  "stale:release:pley-media-server/pley": "community-1195"
 }
