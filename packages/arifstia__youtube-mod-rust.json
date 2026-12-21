@@ -5,7 +5,7 @@
   "repo": "arifstia/youtube-mod-rust",
   "source": "release",
   "branch": "main",
-  "preview_image": "https://raw.githubusercontent.com/arifstia/youtube-mod-rust/main/settings-menu.png",
+  "preview_image": "https://github.com/arifstia/youtube-mod-rust/releases/latest/download/settings-menu.png",
   "assets": [
     {
       "match": "^youtube-mod-rust[.]wgt$",
