@@ -1,0 +1,15 @@
+{
+  "name": "TV IPTV",
+  "description": "IPTV player for Samsung Tizen TVs with M3U/M3U8 playlists, Xtream Codes, XMLTV EPG, programme reminders, stream info and six colour themes.",
+  "category": "iptv",
+  "repo": "arifstia/tv-iptv",
+  "source": "release",
+  "branch": "master",
+  "preview_image": "https://raw.githubusercontent.com/arifstia/tv-iptv/master/docs/screenshots/en/home.jpg",
+  "assets": [
+    {
+      "match": "^TV-IPTV[.]wgt$",
+      "output_name": "TV-IPTV.wgt"
+    }
+  ]
+}
