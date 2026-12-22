@@ -2,7 +2,6 @@
   "name": "MAKKA IPTV",
   "description": "Xtream IPTV player in Arabic and English: live TV, movies and series from your own subscription, added on the TV or from your phone by QR code, plus Quran recitations. No channels included.",
   "category": "iptv",
-  "group": "Makka IPTV",
   "repo": "alibasha1212/moka1212",
   "source": "release",
   "branch": "main",
