@@ -71,7 +71,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Pelagica**<br>[PelagicaApp](https://github.com/PelagicaApp/pelagica) | A modern web, desktop and TV client for Jellyfin | `4.20.0` |
 | **Phlix**<br>[detain](https://github.com/detain/phlix-tizen-client) | Samsung Tizen TV client for the Phlix media server: HLS streaming and spatial navigation. | `latest` |
 | **PlayerAVPlay**<br>[yadPe](https://github.com/yadPe/PlayerAVPlay) | AVPlayer app | `latest` |
-| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `531024c` |
+| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `53d0a54` |
 | **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-21` |
 | **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.5.9` |
 | **RadioActive2Samsung**<br>[zabique](https://github.com/zabique/RadioActive2Samsung) | Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages. | `v1.0.0` |
@@ -102,7 +102,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **Air Player** `Paid`<br>[Air Player](https://github.com/digiplayer001/airplayer.net) | IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. | `v1.3.5` |
-| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.4.5` |
+| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.4.6` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.58` |
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.0-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `02a10bf` |
