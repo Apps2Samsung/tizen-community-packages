@@ -1,0 +1,14 @@
+{
+  "name": "Couchly",
+  "description": "Plex, Jellyfin and Emby client for Samsung Tizen TVs, built with Flutter (native .tpk). Based on Plezy: multi-server, HDR, Dolby Atmos passthrough, photos and USB downloads.",
+  "category": "media",
+  "repo": "Anostraca/couchly",
+  "source": "release",
+  "branch": "tizen/port",
+  "assets": [
+    {
+      "match": "^couchly-.*\\.tpk$",
+      "output_name": "Couchly.tpk"
+    }
+  ]
+}
