@@ -1,0 +1,10 @@
+{
+  "name": "NOVA V2 IPTV",
+  "description": "Arabic Xtream and M3U IPTV player for Samsung Tizen TVs: live TV, movies, series, favourites, resume from the last position, search and in-app settings. No channels included.",
+  "category": "iptv",
+  "repo": "alibasha1212/nova-v2-iptv-tizen",
+  "source": "release",
+  "branch": "main",
+  "flags": ["closed-source"],
+  "output_name": "NovaV2IPTV.wgt"
+}
