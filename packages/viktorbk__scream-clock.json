@@ -1,0 +1,10 @@
+{
+  "name": "Scream Clock",
+  "description": "Clock and weather set in Edvard Munch's The Scream in a gold frame: live time, current weather and a three-day forecast, automatic or chosen location, °C/°F, 12/24-hour.",
+  "category": "home",
+  "repo": "viktorbk/scream-clock",
+  "source": "release",
+  "branch": "main",
+  "output_name": "ScreamClock.wgt",
+  "preview_image": "https://raw.githubusercontent.com/viktorbk/scream-clock/main/docs/preview.jpg"
+}
