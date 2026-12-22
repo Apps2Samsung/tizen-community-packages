@@ -1,9 +1,9 @@
 {
   "name": "Vetro",
-  "description": "TV management dashboard with root integration: app inventory, controls and diagnostics in your browser. After install, set Developer Mode Host PC IP to 127.0.0.1 and restart.",
+  "description": "Vetro is a browser dashboard for Samsung TVs running Tizen 6.0 or later. View installed apps and download diagnostics. Some controls require root access. After install, set Developer Mode Host PC IP to 127.0.0.1 and restart.",
   "category": "tools",
   "group": "Vetro",
-  "variant": "Vetro app (WGT)",
+  "variant": "Main app (WGT)",
   "flags": ["root", "self-updating"],
   "repo": "andrearicci93/vetro",
   "source": "build",
