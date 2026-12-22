@@ -1,0 +1,18 @@
+{
+  "name": "Vetro Root Companion",
+  "description": "Root agent (org.vetro.physmap) for Vetro on 1722/1740 firmware where the SDB root route is closed. Install only when the Vetro dashboard asks for it, open it once, then set Developer Mode Host PC IP to 127.0.0.1 and restart the TV.",
+  "category": "tools",
+  "group": "Vetro",
+  "repo": "andrearicci93/vetro",
+  "source": "release",
+  "branch": "main",
+  "beta": false,
+  "flags": ["root"],
+  "assets": [
+    {
+      "match": "^VetroPhysmapPersist-[0-9.]+[.]tpk$",
+      "variant": "Root Companion (TPK)",
+      "output_name": "VetroPhysmapPersist.tpk"
+    }
+  ]
+}
