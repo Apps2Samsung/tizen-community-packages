@@ -1,0 +1,12 @@
+{
+  "name": "Makka IPTV Pro",
+  "description": "Arabic Xtream IPTV player for Samsung Tizen TVs: live TV, movies, series and Quran recitations from 40 reciters with verse-synced highlighting, search, day and night themes, and subscription editing on the TV. No channels included.",
+  "category": "iptv",
+  "repo": "alibasha1212/makka-iptv-pro-tizen",
+  "source": "release",
+  "branch": "main",
+  "flags": ["closed-source"],
+  "assets": [
+    { "match": "^MakkaIPTVPro_Samsung_Tizen[.]wgt$", "output_name": "MakkaIPTVPro.wgt" }
+  ]
+}
