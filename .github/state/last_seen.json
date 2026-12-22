@@ -56,8 +56,8 @@
   "release:Kepler75/StremioK": "v2.4.27",
   "beta:Kepler75/StremioK": "probe-tizen24-1|StremioK.wgt.beta",
   "release:KirshSaft/TV-Lock": "v1.5.0",
-  "release:Knikt/APL-Launcher": "v1.4.1",
-  "release:Knikt/APL-TV": "v2.4.6",
+  "release:Knikt/APL-Launcher": "v1.4.2",
+  "release:Knikt/APL-TV": "v2.4.7",
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.15",
@@ -112,7 +112,7 @@
   "release:arifstia/youtube-mod-rust": "v2.4.5",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
-  "release:cash94/MonoServer": "v2.0.13",
+  "release:cash94/MonoServer": "v2.0.14",
   "release:cash94/TorrStream-Tizen": "v1.2.0",
   "release:chekuhakim/calm-book": "v1.0.0",
   "release:christopherklint97/streamvault": "v0.1.0",
@@ -446,7 +446,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1212",
-  "stale:release:christopherklint97/streamvault": "community-1212",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1212"
+  "stale:release:MrSimmo/sonance3": "community-1213",
+  "stale:release:christopherklint97/streamvault": "community-1213",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1213"
 }
