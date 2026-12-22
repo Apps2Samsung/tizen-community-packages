@@ -1,0 +1,16 @@
+{
+  "name": "AeroTizen",
+  "description": "Ad-free home screen for Samsung TVs (Tizen 5.0+): your apps, HDMI inputs, Continue Watching, clock and weather in one place.",
+  "category": "home",
+  "repo": "helalaou/AeroTizen",
+  "source": "release",
+  "branch": "main",
+  "release_tag_prefix": "launcher-v",
+  "preview_image": "https://raw.githubusercontent.com/helalaou/AeroTizen/main/docs/screenshots/home.png",
+  "assets": [
+    {
+      "match": "^aerotizen-launcher-.*[.]wgt$",
+      "output_name": "AeroTizen.wgt"
+    }
+  ]
+}
