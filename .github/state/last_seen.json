@@ -108,9 +108,10 @@
   "release:ahmad-crossplatform/bro-tv-installables": "v1.1.0-tizen",
   "release:alibasha1212/makka-iptv-pro-tizen": "v1.0.0",
   "release:alibasha1212/moka1212": "v4.0.0",
+  "release:andrearicci93/vetro": "v0.7.7",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:arifstia/tv-iptv": "v2.3.1",
-  "release:arifstia/youtube-mod-rust": "v2.4.6",
+  "release:arifstia/youtube-mod-rust": "v2.4.7",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
   "release:cash94/MonoServer": "v2.0.16",
@@ -334,6 +335,7 @@
   "config:release:ahmad-crossplatform/bro-tv-installables": "d3373c279e7d5d02",
   "config:release:alibasha1212/makka-iptv-pro-tizen": "177fc45dd9dd400a",
   "config:release:alibasha1212/moka1212": "997d3232b3fa34b6",
+  "config:release:andrearicci93/vetro": "1a5032b1bfe132f5",
   "config:release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "915a854dc2a4a743",
   "config:release:arifstia/tv-iptv": "75f65b309fd6e14c",
   "config:release:arifstia/youtube-mod-rust": "52b3963a777c2422",
@@ -450,7 +452,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1218",
-  "stale:release:christopherklint97/streamvault": "community-1218",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1218"
+  "stale:release:MrSimmo/sonance3": "community-1219",
+  "stale:release:christopherklint97/streamvault": "community-1219",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1219"
 }
