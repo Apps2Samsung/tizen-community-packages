@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "78b9ceb89020c12a1990c57e9ab00bd589fefcf5",
+  "build:pley-media-server/pley@master": "a033575af6781e5ca8187ac20e07195fc7a84ba1",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -136,6 +136,7 @@
   "release:exzos28/tizen-os-ambilight": "v1.6.0",
   "release:fidoboy/moonlight-tizen-ac3": "v1.3.6",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
+  "release:helalaou/AeroTizen": "launcher-v3.7.0",
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
   "release:iqui27/nuvio-native-legacy": "v2.1.0",
@@ -356,6 +357,7 @@
   "config:release:exzos28/tizen-os-ambilight": "2ec9266bc67eee53",
   "config:release:fidoboy/moonlight-tizen-ac3": "e04600730b410f7d",
   "config:release:gabrielmaialva33/streamix-tv": "12a04c8f121d7a2c",
+  "config:release:helalaou/AeroTizen": "d2d0e5980f3950f8",
   "config:release:hvmzx/Athan-TV": "24927c03ee644dfa",
   "config:release:igFr0sty/kick-tv-tizen-tr": "0032000b4eba897b",
   "config:release:iqui27/nuvio-native-legacy": "f9c67db7aef9adc5",
@@ -439,8 +441,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1204",
-  "stale:release:christopherklint97/streamvault": "community-1204",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1204",
-  "stale:release:pley-media-server/pley": "community-1204"
+  "stale:release:MrSimmo/sonance3": "community-1205",
+  "stale:release:christopherklint97/streamvault": "community-1205",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1205",
+  "stale:release:pley-media-server/pley": "community-1205"
 }
