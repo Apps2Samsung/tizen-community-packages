@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-220-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-221-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -97,7 +97,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>📡 IPTV & Live TV</b> (40)</summary>
+<summary><b>📡 IPTV & Live TV</b> (41)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
@@ -111,6 +111,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v2.1.1` |
 | **FLOH IPTV**<br>[kingflooow](https://github.com/kingflooow/floh-iptv) | A fast IPTV player for Samsung TVs. | `v1.7.0` |
 | **HackTV**<br>[kosmodrey](https://github.com/kosmodrey/hackTV) | IPTV client for Samsung Tizen TVs. | `bf27ba9` |
+| **HLS Stream Player**<br>[HLS Stream Player](https://github.com/yavuzKomecoglu/hls-stream-player) | Free, open-source player for your own HLS / M3U playlists and Xtream Codes accounts, with Live TV, Movies and Series | `n/a` |
 | **IPTV Manager**<br>[matifDreamIt](https://github.com/matifDreamIt/IPTV-Tizen-TV) | IPTV manager for Samsung Tizen TV with Xtream Codes support and HLS playback. | `d8eb66b` |
 | **KLC IPTV Player** `Freemium`<br>[KLC IPTV](https://github.com/nicolagues/klc-iptv-player) | IPTV player for your own M3U, Xtream Codes and Stalker sources, with guide, movies and series; no channels included. | `v1.0.2` |
 | **KM TV**<br>[KM TV](https://github.com/Ahmed-Makled/km-tv) | Free IPTV player for your own M3U playlists, Xtream accounts, Stalker portals and Jellyfin: live TV with a guide, movies and series, subtitles and audio menus, Arabic and English, add a playlist from your phone by QR code. | `v1.0.284` |

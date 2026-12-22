@@ -327,8 +327,8 @@
   "config:release:abdok30303-coder/abrar": "50cce0f136c42bd9",
   "config:release:abdok30303-coder/apl-plus-musalla": "7ba581e256d25e66",
   "config:release:ahmad-crossplatform/bro-tv-installables": "d3373c279e7d5d02",
-  "config:release:alibasha1212/makka-iptv-pro-tizen": "c35f3cb5dadeab46",
-  "config:release:alibasha1212/moka1212": "9c0dc9b9c5adfc38",
+  "config:release:alibasha1212/makka-iptv-pro-tizen": "177fc45dd9dd400a",
+  "config:release:alibasha1212/moka1212": "997d3232b3fa34b6",
   "config:release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "915a854dc2a4a743",
   "config:release:arifstia/tv-iptv": "75f65b309fd6e14c",
   "config:release:arifstia/youtube-mod-rust": "52b3963a777c2422",
@@ -443,8 +443,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1206",
-  "stale:release:christopherklint97/streamvault": "community-1206",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1206",
-  "stale:release:pley-media-server/pley": "community-1206"
+  "stale:release:MrSimmo/sonance3": "community-1207",
+  "stale:release:christopherklint97/streamvault": "community-1207",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1207",
+  "stale:release:pley-media-server/pley": "community-1207"
 }
