@@ -109,7 +109,7 @@
   "release:alibasha1212/moka1212": "v4.0.0",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:arifstia/tv-iptv": "v2.3.1",
-  "release:arifstia/youtube-mod-rust": "v2.4.4",
+  "release:arifstia/youtube-mod-rust": "v2.4.5",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
   "release:cash94/MonoServer": "v2.0.13",
@@ -131,6 +131,7 @@
   "release:dos-ise/openttd-tizen": "v15.3",
   "release:dust-7/retroarch-tizen": "v0.3.0",
   "release:dx616b/arn0-tv": "v0.9.21",
+  "beta:dx616b/arn0-tv": "issue141-devices-test-1|Arn0Plus.wgt.beta",
   "release:dzikus/tizen-camera-pip": "v1.3.1",
   "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v3.0.0",
   "release:exzos28/reel": "v0.7.3",
@@ -445,7 +446,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1211",
-  "stale:release:christopherklint97/streamvault": "community-1211",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1211"
+  "stale:release:MrSimmo/sonance3": "community-1212",
+  "stale:release:christopherklint97/streamvault": "community-1212",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1212"
 }
