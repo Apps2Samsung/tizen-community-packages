@@ -72,7 +72,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Phlix**<br>[detain](https://github.com/detain/phlix-tizen-client) | Samsung Tizen TV client for the Phlix media server: HLS streaming and spatial navigation. | `latest` |
 | **PlayerAVPlay**<br>[yadPe](https://github.com/yadPe/PlayerAVPlay) | AVPlayer app | `latest` |
 | **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `98f8fd5` |
-| **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-21` |
+| **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-22` |
 | **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.5.9` |
 | **RadioActive2Samsung**<br>[zabique](https://github.com/zabique/RadioActive2Samsung) | Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages. | `v1.0.0` |
 | **Reiverr**<br>[aleksilassila](https://github.com/aleksilassila/reiverr) | A clean combined interface for Jellyfin, TMDB, Radarr and Sonarr, as well as a replacement to Overseerr. | `5923207` |
@@ -136,7 +136,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Televis** `Paid`<br>[Televis](https://github.com/BQRA/televis-tizen) | IPTV player for Samsung TVs targeting Tizen 5.0+ (2019+), with live TV, movies and series from user-provided Xtream Codes accounts. | `2.3.1` |
 | **Tizen IPTV Player by mhma26395**<br>[mhma26395-ctrl](https://github.com/mhma26395-ctrl/tizen-iptv-player) | Lightweight IPTV player for compatible Samsung Tizen TVs. | `V1.0` |
 | **TV Hub**<br>[developerdmar-cpu](https://github.com/developerdmar-cpu/TV-Hub) | A free IPTV player for Samsung Smart TVs, featuring Xtream Codes login and easy access to Live TV, Movies, and Series through a clean, modern interface. | `v2.1.0` |
-| **TV IPTV**<br>[arifstia](https://github.com/arifstia/tv-iptv) | IPTV player for Samsung Tizen TVs with M3U/M3U8 playlists, Xtream Codes, XMLTV EPG, programme reminders, stream info and six colour themes. | `v2.2.1` |
+| **TV IPTV**<br>[arifstia](https://github.com/arifstia/tv-iptv) | IPTV player for Samsung Tizen TVs with M3U/M3U8 playlists, Xtream Codes, XMLTV EPG, programme reminders, stream info and six colour themes. | `v2.3.1` |
 | **TVapp**<br>[KaashDev](https://github.com/KaashDev/TVapp) | Enable seamless playback of HLS/m3u8 streams as channels. | `latest` |
 | **VexonTV**<br>[VexonTV](https://github.com/DvzZDev/VexonTV) | Live TV player for Samsung Tizen TVs: M3U, Xtream Codes and Stalker portals, provider EPG and a remote-first interface. | `9aa670e` |
 | **VortixTV**<br>[Rusty24h](https://github.com/Rusty24h/VortixTV) | All in one IPTV player supporting Stalker MAG portals, Xtream Codes, M3U/M3U8, and MPEG-DASH (Widevine, PlayReady & ClearKey DRM). | `2.3.0` |
