@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "b6adfb2e578baaafb2251fd3c583401adca815f2",
+  "build:pley-media-server/pley@master": "98f8fd5e66331b6f0b6c6e5a2f75289693664025",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -445,8 +445,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1208",
-  "stale:release:christopherklint97/streamvault": "community-1208",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1208",
-  "stale:release:pley-media-server/pley": "community-1208"
+  "stale:release:MrSimmo/sonance3": "community-1210",
+  "stale:release:christopherklint97/streamvault": "community-1210",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1210",
+  "stale:release:pley-media-server/pley": "community-1210"
 }
