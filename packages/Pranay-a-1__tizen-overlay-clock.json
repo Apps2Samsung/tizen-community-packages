@@ -1,0 +1,9 @@
+{
+  "name": "Overlay Clock",
+  "description": "24-hour clock with seconds that stays on top of other apps and HDMI inputs. Made for a 2025 Smart Monitor M7; needs a Partner certificate.",
+  "category": "home",
+  "repo": "Pranay-a-1/tizen-overlay-clock",
+  "source": "release",
+  "branch": "main",
+  "output_name": "OverlayClock.tpk"
+}
