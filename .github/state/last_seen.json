@@ -54,6 +54,7 @@
   "release:Edsol/go2rtc-tizen": "v0.1.0",
   "release:IIyn/omegatube": "v1.8.0",
   "release:JJrexWang/FnTV-for-Tizen": "v1.6.0",
+  "release:JungeJ/hourly-art-tv": "v1.2.0",
   "release:Kepler75/StremioK": "v2.4.28",
   "release:KirshSaft/TV-Lock": "v1.5.0",
   "release:Knikt/APL-Launcher": "v1.4.3",
@@ -283,6 +284,7 @@
   "config:release:Edsol/go2rtc-tizen": "da80145037335943",
   "config:release:IIyn/omegatube": "3ee3978d353ff8c5",
   "config:release:JJrexWang/FnTV-for-Tizen": "779d9945122df748",
+  "config:release:JungeJ/hourly-art-tv": "11a31b1eda0313a4",
   "config:release:Kepler75/StremioK": "994e1c75ba84c371",
   "config:release:KirshSaft/TV-Lock": "f92663db3f97da0c",
   "config:release:Knikt/APL-Launcher": "b5735c0633a9734f",
@@ -454,8 +456,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1236",
-  "stale:release:andrearicci93/vetro": "community-1236",
-  "stale:release:christopherklint97/streamvault": "community-1236",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1236"
+  "stale:release:MrSimmo/sonance3": "community-1237",
+  "stale:release:andrearicci93/vetro": "community-1237",
+  "stale:release:christopherklint97/streamvault": "community-1237",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1237"
 }
