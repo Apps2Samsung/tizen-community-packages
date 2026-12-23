@@ -340,8 +340,8 @@
   "config:release:arifstia/youtube-mod-rust": "52b3963a777c2422",
   "config:release:brightcraft/moonlight-tizen": "4c5e01d38a504adf",
   "config:release:burkben/Overscan": "4a36fbf8557868f8",
-  "config:release:cash94/MonoServer": "e60ca424ff0e106f",
-  "config:release:cash94/TorrStream-Tizen": "dc140701113020e4",
+  "config:release:cash94/MonoServer": "78cfbaeabb6df474",
+  "config:release:cash94/TorrStream-Tizen": "a31b7d6e81c3da8d",
   "config:release:cbchotaliya-source/STBAir-Samsung-App2Samsung": "d35279cd49c8182e",
   "config:release:chekuhakim/calm-book": "0aefc5165c98fed4",
   "config:release:christopherklint97/streamvault": "5a395a2cfb3bc9c7",
@@ -452,8 +452,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1230",
-  "stale:release:andrearicci93/vetro": "community-1230",
-  "stale:release:christopherklint97/streamvault": "community-1230",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1230"
+  "stale:release:MrSimmo/sonance3": "community-1231",
+  "stale:release:andrearicci93/vetro": "community-1231",
+  "stale:release:christopherklint97/streamvault": "community-1231",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1231"
 }
