@@ -1,0 +1,9 @@
+{
+  "name": "Hourly Art",
+  "description": "A different museum artwork every hour, with a label and clock: paintings, modern art, prints and vintage posters. HD on the TV alone, or 4K with an optional Raspberry Pi helper.",
+  "category": "home",
+  "repo": "JungeJ/hourly-art-tv",
+  "source": "release",
+  "branch": "main",
+  "output_name": "HourlyArt.wgt"
+}
