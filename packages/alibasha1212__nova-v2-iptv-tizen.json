@@ -8,6 +8,6 @@
   "branch": "main",
   "flags": ["closed-source"],
   "assets": [
-    { "match": "^NovaV2IPTV_Samsung_Tizen[.]wgt$", "variant": "2. NOVA", "output_name": "NovaV2IPTV.wgt" }
+    { "match": "^NovaV2IPTV_Samsung_Tizen[.]wgt$", "variant": "NOVA", "output_name": "2-NovaV2IPTV.wgt" }
   ]
 }
