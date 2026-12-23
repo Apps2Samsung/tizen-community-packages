@@ -12,7 +12,7 @@
   "build:Tntdruid/TvFin@main": "d7a4efa855868c8b814d4d71f9c82101a79d5b88",
   "build:aleksilassila/reiverr@master": "5923207efa3a537f1c9b6eec6364ad884ce1d06e",
   "build:anandhuremanan/samsung-tizen-clock-app@main": "1b9ad6fa9000c477039367f6dac6bdac7b7f3f6f",
-  "build:andrearicci93/vetro@main": "4b48992c99ae68e55371971b819a96ead9f69cb8",
+  "build:andrearicci93/vetro@main": "d774a95deadd9953b9159e341e53cbadec3485ff",
   "build:aroundmyroom/Velvet@main": "96e6866e30e0492e5565ea94d5ac34eccd86b4be",
   "build:cocodedk/copenhagen-weather-tv@main": "78f55b794d024ef2158d6a7274d01efce5112368",
   "build:detain/shmup-cup@v1.x": "ef6605c3c04e4454b6df206d8a51d8fc3ed448e7",
@@ -108,7 +108,7 @@
   "release:ahmad-crossplatform/bro-tv-installables": "v1.1.0-tizen",
   "release:alibasha1212/makka-iptv-pro-tizen": "v1.0.0",
   "release:alibasha1212/moka1212": "v4.0.0",
-  "release:andrearicci93/vetro": "v0.7.8",
+  "release:andrearicci93/vetro": "v0.7.9",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:arifstia/tv-iptv": "v2.3.1",
   "release:arifstia/youtube-mod-rust": "v2.4.7",
@@ -451,8 +451,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1224",
-  "stale:release:andrearicci93/vetro": "community-1224",
-  "stale:release:christopherklint97/streamvault": "community-1224",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1224"
+  "stale:release:MrSimmo/sonance3": "community-1226",
+  "stale:release:andrearicci93/vetro": "community-1226",
+  "stale:release:christopherklint97/streamvault": "community-1226",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1226"
 }
