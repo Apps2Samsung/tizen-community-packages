@@ -1,0 +1,26 @@
+{
+  "name": "Herald",
+  "description": "Show smart home alerts and live cameras over your show. Free with optional TV Pro for more controls and shared replies. Samsung Tizen 4.0+ preview.",
+  "category": "home",
+  "repo": "iwinties/herald",
+  "repo_label": "iwinties",
+  "source": "release",
+  "branch": "main",
+  "cert_level": "public",
+  "flags": [
+    "closed-source",
+    "freemium"
+  ],
+  "assets": [
+    {
+      "match": "^HeraldReceiver-v?[0-9]+\\.[0-9]+\\.[0-9]+-unsigned[.]tpk$",
+      "output_name": "Herald.tpk",
+      "variant": "Tizen 9+"
+    },
+    {
+      "match": "^HeraldReceiver-v?[0-9]+\\.[0-9]+\\.[0-9]+-tizen40-unsigned[.]tpk$",
+      "output_name": "Herald-tizen40.tpk",
+      "variant": "Tizen 4-8"
+    }
+  ]
+}
