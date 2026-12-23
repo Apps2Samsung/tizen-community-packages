@@ -1,0 +1,14 @@
+{
+  "name": "STBAir",
+  "description": "IPTV player for Samsung TVs running Tizen 5.5 or later. Add your own Stalker portal, Xtream account or M3U playlist to watch live TV, movies and series. Starts empty. A paid license is required after a 7-day free trial.",
+  "category": "iptv",
+  "repo": "cbchotaliya-source/STBAir-Samsung-App2Samsung",
+  "repo_label": "STBAir",
+  "source": "release",
+  "branch": "main",
+  "output_name": "STBAir.wgt",
+  "flags": [
+    "closed-source",
+    "paid"
+  ]
+}
