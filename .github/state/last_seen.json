@@ -88,7 +88,7 @@
   "release:Ricrdsson1/kodi-tizen-wasm": "Alpha-0.0.13",
   "release:RitwickVerma/TizenAmbilight": "v1.1.0",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
-  "release:Rusty24h/VortixTV": "2.3.0",
+  "release:Rusty24h/VortixTV": "2.3.1",
   "release:Seagey/couch-tv": "v0.13.43",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
@@ -458,8 +458,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1241",
-  "stale:release:andrearicci93/vetro": "community-1241",
-  "stale:release:christopherklint97/streamvault": "community-1241",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1241"
+  "stale:release:MrSimmo/sonance3": "community-1242",
+  "stale:release:andrearicci93/vetro": "community-1242",
+  "stale:release:christopherklint97/streamvault": "community-1242",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1242"
 }
