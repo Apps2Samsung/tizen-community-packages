@@ -2,6 +2,7 @@
   "name": "TizenTube Button",
   "description": "Makes the remote's YouTube button open TizenTube instead of Samsung's YouTube app, and starts Overlay Clock after power-on. No root.",
   "category": "tools",
+  "cert_level": "partner",
   "repo": "Pranay-a-1/tizentube-button",
   "source": "release",
   "branch": "main",
