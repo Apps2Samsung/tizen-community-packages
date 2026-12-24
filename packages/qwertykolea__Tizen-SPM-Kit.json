@@ -1,0 +1,9 @@
+{
+  "name": "Tizen SPM Kit",
+  "description": "On-device diagnostics, factory telemetry, USB storage manager, and local .spm/.tmg package toolkit with a built-in Web UI (:8088) for Samsung Smart TVs.",
+  "category": "tools",
+  "repo": "qwertykolea/Tizen-SPM-Kit",
+  "source": "release",
+  "branch": "main",
+  "output_name": "TizenSpmKit.wgt"
+}
