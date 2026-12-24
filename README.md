@@ -271,13 +271,13 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Arn0+**<br>[dx616b](https://github.com/dx616b/arn0-tv) | Fork of Arn0 Launcher: quiet Samsung Tizen home screen with Immich/Mix live wallpapers, weather and Navidrome music. | `v0.10.0` |
 | **Athan TV**<br>[hvmzx](https://github.com/hvmzx/Athan-TV) | Prayer times on your TV, powered by mawaqit.net: pick your mosque and see its adhan and iqama times, Jumu'ah and announcements. | `v0.1.0` |
 | **Copenhagen Weather**<br>[cocodedk](https://github.com/cocodedk/copenhagen-weather-tv) | Current conditions, hourly and 7-day forecast for Copenhagen on Samsung Tizen 6.0+ TVs. | `78f55b7` |
-| **Couch TV**<br>[Seagey](https://github.com/Seagey/couch-tv) | Home screen app for Samsung TVs: scenes, clock, weather, your apps in your own order and Keep watching. | `v0.13.44` |
+| **Couch TV**<br>[Seagey](https://github.com/Seagey/couch-tv) | Home screen app for Samsung TVs: scenes, clock, weather, your apps in your own order and Keep watching. | `v0.13.45` |
 | **DeAmbient Mode**<br>[dropdream](https://github.com/dropdream/DeAmbient-Mode) | Replacement for Samsung's discontinued Ambient Mode, for The Frame and other Tizen TVs: looping nature videos, public-domain art and NASA galleries, your own photos framed with a mat, clocks, weather and internet radio. | `b1750d3` |
 | **DirigeraTizen**<br>[3n9](https://github.com/3n9/DirigeraTizenJS) | IKEA DIRIGERA dashboard for Samsung Tizen 5.0+: lights, scenes, clock, weather and indoor sensors. | `v0.4.0-beta` |
 | **Frame Dashboard**<br>[joseamijares](https://github.com/joseamijares/frame-dashboard) | Daily dashboard for the Samsung Frame TV: a public-domain painting beside your calendar, focus and tasks. | `8cc81fe` |
 | **Free My TV**<br>[simbasjungles](https://github.com/simbasjungles/free-my-tv) | Fast, ad-free home screen with your app shelf, weather, sunset-based day/night theme and a photo screensaver. | `v2.1.0` |
 | **Haven**<br>[natureglass](https://github.com/natureglass/haven-tizen-ha) | Home Assistant powered home screen: sensors, lights and scenes by room, weather, live cameras, a Jellyfin client and music from Home Assistant's media folder. | `cbe9b24` |
-| **Herald** `Freemium`<br>[iwinties](https://github.com/iwinties/herald) | Show smart home alerts and live cameras over your show. | `v0.11.9` |
+| **Herald** `Freemium`<br>[iwinties](https://github.com/iwinties/herald) | Show smart home alerts and live cameras over your show. | `v0.12.0` |
 | **Highdrift**<br>[maniac75](https://github.com/maniac75/highdrift) | Apple's aerial screensaver videos in 4K, full screen, streamed from Apple. | `v0.2.4` |
 | **Hourly Art**<br>[JungeJ](https://github.com/JungeJ/hourly-art-tv) | A different museum artwork every hour, with a label and clock: paintings, modern art, prints and vintage posters. | `v1.2.0` |
 | **Lumen**<br>[itsjustdeepred](https://github.com/itsjustdeepred/lumen) | Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. | `v0.7.0` |

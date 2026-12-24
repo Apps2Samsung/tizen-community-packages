@@ -89,7 +89,7 @@
   "release:RitwickVerma/TizenAmbilight": "v1.1.0",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
   "release:Rusty24h/VortixTV": "2.3.1",
-  "release:Seagey/couch-tv": "v0.13.44",
+  "release:Seagey/couch-tv": "v0.13.45",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
   "release:Stashified/StashZen": "v0.45.0",
@@ -147,7 +147,7 @@
   "release:iqui27/nuvio-native-legacy": "v2.1.0",
   "release:itsjustdeepred/frigate-viewer": "v0.1.0",
   "release:itsjustdeepred/lumen": "v0.7.0",
-  "release:iwinties/herald": "v0.11.9",
+  "release:iwinties/herald": "v0.12.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
   "release:josepvarela/OsmTwichPlayer": "v4.3.0",
   "release:kingflooow/floh-iptv": "v1.7.0",
@@ -458,8 +458,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1247",
-  "stale:release:andrearicci93/vetro": "community-1247",
-  "stale:release:christopherklint97/streamvault": "community-1247",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1247"
+  "stale:release:MrSimmo/sonance3": "community-1248",
+  "stale:release:andrearicci93/vetro": "community-1248",
+  "stale:release:christopherklint97/streamvault": "community-1248",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1248"
 }
