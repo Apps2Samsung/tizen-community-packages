@@ -1,0 +1,15 @@
+{
+  "name": "iQiya Tizen MOD",
+  "description": "Community interface mod for iQIYI on Samsung Tizen TVs: remote controls, auto quality, digital clock and stream diagnostics.",
+  "category": "streaming",
+  "repo": "arifstia/iqiyi-tizen-mod",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/arifstia/iqiyi-tizen-mod/main/docs/screenshots/mod-menu-en.svg",
+  "assets": [
+    {
+      "match": "^aqiyi-unsigned[.]wgt$",
+      "output_name": "iQiya-Tizen-Mod.wgt"
+    }
+  ]
+}
