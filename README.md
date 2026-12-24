@@ -88,7 +88,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **TubeArchivist TV**<br>[raykholo](https://github.com/raykholo/tubearchivist-tv) | 10-foot client for your self-hosted TubeArchivist: pair from your phone, never type on the remote. | `3cb035f` |
 | **TvFin**<br>[Tntdruid](https://github.com/Tntdruid/TvFin) | Minimal Jellyfin player without jellyfin-web: Quick Connect sign-in, AVPlay direct play with HLS transcode fallback, chapters, skip intro, several users, and Play all / Shuffle for folders and YouTube channel libraries. | `d7a4efa` |
 | **TVideoPlayer**<br>[TizenTVWebApp](https://github.com/TizenTVWebApp/TVideoPlayer) | Tizen TV HTML video player based on videojs. | `latest` |
-| **UGREEN TV**<br>[mjl371](https://github.com/mjl371/ugreen-tv-tizen) | Unofficial Chinese-language video and music client for UGREEN NAS (UGOS Pro), with QR sign-in, episode selection, subtitles, audio tracks and lyrics. | `v1.12.1` |
+| **UGREEN TV**<br>[mjl371](https://github.com/mjl371/ugreen-tv-tizen) | Unofficial Chinese-language video and music client for UGREEN NAS (UGOS Pro), with QR sign-in, episode selection, subtitles, audio tracks and lyrics. | `v1.12.2` |
 | **VeloVistrix**<br>[zephy-lee](https://github.com/zephy-lee/velovistrix-tizen) | Read-only PhotoPrism viewer for Samsung Tizen 5.0+ TVs, driven by the remote: albums, places, calendar, labels and folders from your own server, with slideshow. | `d136678` |
 | **Velox**<br>[SuperDOS](https://github.com/SuperDOS/velox) | Fast Plex client: opens in about a second, scrolls smoothly and plays most files directly on the TV, up to 4K. | `v1.7.2` |
 | **Velvet TV**<br>[aroundmyroom](https://github.com/aroundmyroom/Velvet) | Big-screen TV client for the Velvet self-hosted music server. | `b320b31` |
@@ -241,7 +241,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
-| **AirTizen**<br>[MrHumanRebel](https://github.com/MrHumanRebel/airtizen) | AirPlay receiver for Samsung Tizen TV: stream audio/video to older Samsung TVs. | `v2.5.4` |
+| **AirTizen**<br>[MrHumanRebel](https://github.com/MrHumanRebel/airtizen) | AirPlay receiver for Samsung Tizen TV: stream audio/video to older Samsung TVs. | `v2.5.9` |
 | **Blink Live**<br>[REFFIXX](https://github.com/REFFIXX/blink-tizen-security-dashboard) | Live view for Blink cameras on your TV: pick a camera with the remote and watch it full screen, with sound. | `v1.1.1` |
 | **Camera PiP**<br>[dzikus](https://github.com/dzikus/tizen-camera-pip) | Doorbell and driveway cameras on a Samsung Tizen TV: pops up on a trigger (Home Assistant or any webhook), plays through the hardware decoder so the app behind it keeps running, and fires actions like opening the gate from the remote. | `v1.3.1` |
 | **DuoBeam**<br>[Dysprohol](https://github.com/Dysprohol/duobeam) | Receiver for DuoBeam: shows both screens of a dual-screen Android handheld (AYN Thor) on the TV over Wi-Fi. | `v0.8.9` |
@@ -302,7 +302,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **HyperTizen**<br>[reisxd](https://github.com/reisxd/HyperTizen) | Hyperion / HyperHDR ambient-light capturer for Samsung Tizen TV (native .tpk; requires TizenBrew for the UI). | `v1.0.0` |
 | **inet-speed-old-tizen**<br>[numbereleven-a](https://github.com/numbereleven-a/inet-speed-old-tizen) | Internet diagnostics for Samsung Tizen 2.4+ TVs: response times of popular sites and download speed from Cloudflare, Fastly and HOSTKEY test CDNs, plus TV model, firmware and network info. | `v1.1.3` |
 | **iperf3 TV**<br>[DmitryMaksakov](https://github.com/DmitryMaksakov/samsung-tv-iperf3) | Measures your Samsung TV's network throughput to an iperf3 server, upload or download. | `d20ac9f` |
-| **MonoServer**<br>[cash94](https://github.com/cash94/MonoServer) | TorrServer-compatible torrent streaming server written in Rust (rqbit) that runs as a background service on the TV itself. | `v2.0.17` |
+| **MonoServer**<br>[cash94](https://github.com/cash94/MonoServer) | TorrServer-compatible torrent streaming server written in Rust (rqbit) that runs as a background service on the TV itself. | `v2.0.18` |
 | **Overscan for Hue**<br>[burkben](https://github.com/burkben/Overscan) | Syncs Philips Hue lights with the TV picture. | `v1.2.10` |
 | **Rainbow Music Led**<br>[zippo-2024](https://github.com/zippo-2024/rml-tizen-release) | Ambient light for Samsung TVs (2020+) with Skydimond-WiFi controllers: reads the TV picture (video plane, PPI under DRM) and drives the strip; effects, several controllers, remote-friendly launcher. | `0.1.2` |
 | **Samsung Tizen Local Agent**<br>[molhamalnasr](https://github.com/molhamalnasr/samsung-tizen-local) | 100% local companion background service for Home Assistant providing instant foreground app telemetry, app launch/kill RPC, and 60s on-TV Pair Mode. | `v0.6.1` |
