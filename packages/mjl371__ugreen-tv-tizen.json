@@ -1,0 +1,14 @@
+{
+  "name": "UGREEN TV",
+  "description": "Unofficial Chinese-language video and music client for UGREEN NAS (UGOS Pro), with QR sign-in, episode selection, subtitles, audio tracks and lyrics.",
+  "category": "media",
+  "repo": "mjl371/ugreen-tv-tizen",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^ugreen-tv-tizen-[0-9]+[.][0-9]+[.][0-9]+-unsigned[.]wgt$",
+      "output_name": "UGREEN-TV.wgt"
+    }
+  ]
+}

@@ -8,6 +8,6 @@
   "branch": "main",
   "flags": ["closed-source"],
   "assets": [
-    { "match": "^MakkaIPTV_Samsung_Tizen[.]wgt$", "variant": "Classic", "output_name": "MakkaIPTV.wgt" }
+    { "match": "^MakkaIPTV_Samsung_Tizen[.]wgt$", "variant": "Classic", "output_name": "3-MakkaIPTV.wgt" }
   ]
 }
