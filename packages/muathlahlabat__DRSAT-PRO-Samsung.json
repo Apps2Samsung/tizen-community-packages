@@ -1,0 +1,20 @@
+{
+  "name": "DRSAT PRO",
+  "description": "7-day free trial from the first playlist, then a paid activation per TV (by WhatsApp). Media player for Samsung Tizen TVs: live TV with guide, movies and series from your own M3U or Xtream playlist, managed from your phone at pro.drnablus.com. English and Arabic. No channels or subscription included.",
+  "category": "iptv",
+  "repo": "muathlahlabat/DRSAT-PRO-Samsung",
+  "repo_label": "DRSAT PRO",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^DRSAT-PRO[.]wgt$",
+      "output_name": "DRSAT-PRO.wgt"
+    }
+  ],
+  "flags": [
+    "closed-source",
+    "paid"
+  ],
+  "preview_image": "https://raw.githubusercontent.com/muathlahlabat/DRSAT-PRO-Samsung/main/screenshots/start.jpg"
+}
