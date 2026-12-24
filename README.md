@@ -48,7 +48,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **AmorecoFlix**<br>[Pablitorox](https://github.com/Pablitorox/AmorecoFlix) | Personal Netflix-style player for a USB drive plugged into the TV: posters, synopses, continue watching, next episode, skip intro, audio and subtitle choice. | `e6212b3` |
-| **Auger**<br>[Artic0din](https://github.com/Artic0din/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+). | `v1.0.1` |
+| **Auger**<br>[Artic0din](https://github.com/Artic0din/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+). | `v1.0.2` |
 | **Beam-TV**<br>[TAGISWILD](https://github.com/TAGISWILD/beam-tv) | Open-source USB and DLNA media player for Samsung Tizen TVs: subtitles, resume playback, remote navigation, and a local companion server. | `v1.0.1` |
 | **Chorus2-Tizen**<br>[Chorus2-Tizen](https://github.com/PatrickSt1991/chorus2-tizen) | Chorus2-Tizen (Kodi) Samsung Tizen. | `tizen-v21.x-1.0.1-2026-05-21-1443` |
 | **Couchly**<br>[Anostraca](https://github.com/Anostraca/couchly) | Plex, Jellyfin and Emby client for Samsung Tizen TVs, built with Flutter (native .tpk). | `couchly-v1.0.0` |
@@ -109,9 +109,9 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.3-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `02a10bf` |
 | **DefinitiveTV**<br>[Lucjedi](https://github.com/lucjedi/DefinitiveTV) | IPTV player for Xtream Codes and M3U lists: live TV with EPG, movies and series, multi-audio, styled subtitles, parental control and 15 languages. | `v1.1.8` |
-| **DRSAT PRO** `Paid`<br>[DRSAT PRO](https://github.com/muathlahlabat/DRSAT-PRO-Samsung) | 7-day free trial from the first playlist, then a paid activation per TV (by WhatsApp). | `v1.0.11` |
+| **DRSAT PRO** `Paid`<br>[DRSAT PRO](https://github.com/muathlahlabat/DRSAT-PRO-Samsung) | 7-day free trial from the first playlist, then a paid activation per TV (by WhatsApp). | `v1.0.12` |
 | **EN TV Player**<br>[Nur-allhi](https://github.com/Nur-allhi/en-tvplayer) | IPTV player for Samsung Tizen TVs with DRM support, M3U/M3U8 playlists, groups and live TV. | `v3.2.0` |
-| **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v3.0.10` |
+| **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v3.0.11` |
 | **FLOH IPTV**<br>[kingflooow](https://github.com/kingflooow/floh-iptv) | A fast IPTV player for Samsung TVs. | `v1.7.0` |
 | **Free Player** `Paid`<br>[Amedeo2027](https://github.com/Amedeo2027/free-player) | 7-day free trial, then one-time €4.99 lifetime activation. | `v1.17.4` |
 | **HackTV**<br>[kosmodrey](https://github.com/kosmodrey/hackTV) | IPTV client for Samsung Tizen TVs. | `bf27ba9` |
@@ -186,7 +186,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Streamix TV**<br>[gabrielmaialva33](https://github.com/gabrielmaialva33/streamix-tv) | Cinematic 10-foot TV client for the self-hosted Streamix platform. | `v1.0.027` |
 | **Stremio (Tizen 4)**<br>[Apps2Samsung](https://github.com/Apps2Samsung/tizen-community-packages) | Stremio media center packaged for Tizen 4.0 devices. | `latest` |
 | **Stremio Origin**<br>[stremio-origin](https://github.com/stremio-origin/tizen) | Native app for Stremio addons: your own Stremio account and addons, profiles, styled subtitles, seek previews and Live TV. | `v1.2.0` |
-| **StremioK**<br>[Kepler75](https://github.com/Kepler75/StremioK) | Stremio-addon streaming client for Samsung Tizen 3.0+ TVs: catalogs, sources and subtitles from your addons, Jellyfin/Emby/Plex, IPTV (M3U, Xtream, Stalker, TV guide), YouTube, USB and network folders (WebDAV, SMB, DLNA), Trakt and Stremio sync, Nuvio plugins, 17 languages. | `v2.4.30` |
+| **StremioK**<br>[Kepler75](https://github.com/Kepler75/StremioK) | Stremio-addon streaming client for Samsung Tizen 3.0+ TVs: catalogs, sources and subtitles from your addons, Jellyfin/Emby/Plex, IPTV (M3U, Xtream, Stalker, TV guide), YouTube, USB and network folders (WebDAV, SMB, DLNA), Trakt and Stremio sync, Nuvio plugins, 17 languages. | `v2.4.31` |
 | **Telegram Videos**<br>[titlog](https://github.com/titlog/telegram-tizen) | Plays the videos in your Telegram groups and channels on Samsung Tizen 6.0+ TVs: QR sign-in, several accounts, MP4 and MKV streamed while downloading, audio tracks and subtitles, search across chats. | `v1.3.5` |
 | **Tizen5YouTube**<br>[wwns](https://github.com/wwns/Tizen5YouTube) | Tizen 5.0 fork of YouTube for Tizen with Polish and English UI localization, exit confirmation lifecycle fixes, and pre-filtered 1280x720 icons. | `v1.0.0` |
 | **TizenTube 2.4 Native**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-2.4-Native) | YouTube client with SponsorBlock for Samsung TVs running Tizen 2.4, with a custom remote-friendly interface and native hardware playback. | `v1.0.21` |
