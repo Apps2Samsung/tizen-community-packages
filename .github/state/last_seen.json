@@ -145,8 +145,8 @@
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
   "release:iqui27/nuvio-native-legacy": "v2.1.0",
-  "release:itsjustdeepred/frigate-viewer": "v0.1.0",
-  "release:itsjustdeepred/lumen": "v0.7.0",
+  "release:itsjustdeepred/frigate-viewer": "v0.1.2",
+  "release:itsjustdeepred/lumen": "v0.8.1",
   "release:iwinties/herald": "v0.12.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
   "release:josepvarela/OsmTwichPlayer": "v4.3.0",
@@ -156,7 +156,7 @@
   "release:lucjedi/DefinitiveTV": "v1.1.8",
   "release:mahmutisik/light-kick-tv": "v1.3.2",
   "release:mamidag/spectre-player-downloads": "tizen-v0.1.16",
-  "release:maniac75/highdrift": "v0.2.4",
+  "release:maniac75/highdrift": "v1.0.0",
   "release:maury91/miauwatch": "v0.5.0",
   "beta:maury91/miauwatch": "beta|miauwatch.wgt.beta",
   "release:mdluex/mdluex-iptv": "v1.7.2",
@@ -458,8 +458,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1248",
-  "stale:release:andrearicci93/vetro": "community-1248",
-  "stale:release:christopherklint97/streamvault": "community-1248",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1248"
+  "stale:release:MrSimmo/sonance3": "community-1249",
+  "stale:release:andrearicci93/vetro": "community-1249",
+  "stale:release:christopherklint97/streamvault": "community-1249",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1249"
 }
