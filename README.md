@@ -104,7 +104,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **Air Player** `Paid`<br>[Air Player](https://github.com/digiplayer001/airplayer.net) | IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. | `v1.3.5` |
-| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.5.7` |
+| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.5.8` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.59` |
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.1-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `02a10bf` |
@@ -117,8 +117,8 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **HLS Stream Player**<br>[HLS Stream Player](https://github.com/yavuzKomecoglu/hls-stream-player) | Free, open-source player for your own HLS / M3U playlists and Xtream Codes accounts, with Live TV, Movies and Series | `v1.2.1` |
 | **IPTV Manager**<br>[matifDreamIt](https://github.com/matifDreamIt/IPTV-Tizen-TV) | IPTV manager for Samsung Tizen TV with Xtream Codes support and HLS playback. | `d8eb66b` |
 | **KLC IPTV Player** `Freemium`<br>[KLC IPTV](https://github.com/nicolagues/klc-iptv-player) | IPTV player for your own M3U, Xtream Codes and Stalker sources, with guide, movies and series; no channels included. | `v1.0.2` |
-| **KM TV**<br>[KM TV](https://github.com/Ahmed-Makled/km-tv) | Free IPTV player for your own M3U playlists, Xtream accounts, Stalker portals and Jellyfin: live TV with a guide, movies and series, subtitles and audio menus, Arabic and English, add a playlist from your phone by QR code. | `v1.0.288` |
-| **LumierTV Player**<br>[LumierTV](https://github.com/lumiertv/lumiertv-tizen) | IPTV player for your own M3U and Xtream playlists, with TV guide, catch-up, movies, series and subtitles | `v1.0.5` |
+| **KM TV**<br>[KM TV](https://github.com/Ahmed-Makled/km-tv) | Free IPTV player for your own M3U playlists, Xtream accounts, Stalker portals and Jellyfin: live TV with a guide, movies and series, subtitles and audio menus, Arabic and English, add a playlist from your phone by QR code. | `v1.0.291` |
+| **LumierTV Player**<br>[LumierTV](https://github.com/lumiertv/lumiertv-tizen) | IPTV player for your own M3U and Xtream playlists, with TV guide, catch-up, movies, series and subtitles | `v1.0.6` |
 | **Lumio IPTV**<br>[smjmusavi](https://github.com/smjmusavi/Lumio-IPTV) | IPTV player for Samsung TVs from 2016 on (Tizen 2.4 and newer): live TV in list, grid and card views, programme guides, movies and series from your own playlists | `v3.1.0` |
 | **Lumora**<br>[mejri02](https://github.com/mejri02/Lumora-TV_iptv_tizen) | Modern IPTV player for Samsung Tizen TVs with Xtream Codes, Stalker portal and M3U support. | `v5.2.8` |
 | **MaccaTv**<br>[mosabrymo88-oss](https://github.com/mosabrymo88-oss/macca-tv) | Arabic-first player for Samsung Tizen TVs: sign in with your own server details for live channels, movies and series, with resume playback and a Quran section. | `v1.0.0` |
@@ -243,7 +243,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
-| **AirTizen**<br>[MrHumanRebel](https://github.com/MrHumanRebel/airtizen) | AirPlay receiver for Samsung Tizen TV: stream audio/video to older Samsung TVs. | `v2.6.0` |
+| **AirTizen**<br>[MrHumanRebel](https://github.com/MrHumanRebel/airtizen) | AirPlay receiver for Samsung Tizen TV: stream audio/video to older Samsung TVs. | `v2.5.10` |
 | **Blink Live**<br>[REFFIXX](https://github.com/REFFIXX/blink-tizen-security-dashboard) | Live view for Blink cameras on your TV: pick a camera with the remote and watch it full screen, with sound. | `v1.1.1` |
 | **Camera PiP**<br>[dzikus](https://github.com/dzikus/tizen-camera-pip) | Doorbell and driveway cameras on a Samsung Tizen TV: pops up on a trigger (Home Assistant or any webhook), plays through the hardware decoder so the app behind it keeps running, and fires actions like opening the gate from the remote. | `v1.3.1` |
 | **DuoBeam**<br>[Dysprohol](https://github.com/Dysprohol/duobeam) | Receiver for DuoBeam: shows both screens of a dual-screen Android handheld (AYN Thor) on the TV over Wi-Fi. | `v0.8.9` |
@@ -312,7 +312,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Tizen Debug App**<br>[no-cover](https://github.com/no-cover/tizendebugapp) | Developer toolkit for troubleshooting apps and monitoring system state on real Samsung Tizen TV hardware. | `1.0.0` |
 | **Tizen OS Ambilight**<br>[exzos28](https://github.com/exzos28/tizen-os-ambilight) | DIY ambilight: reads the screen-edge colors from the TV's video processor and streams them to an ESP32 LED controller or HyperHDR; the launcher shows whether your TV supports capture. | `v1.6.0` |
 | **TizenAmbilight**<br>[RitwickVerma](https://github.com/RitwickVerma/TizenAmbilight) | Real-frame ambilight: reads the TV's own video plane in memory and drives a WLED strip over UDP. | `v1.1.0` |
-| **TizenAmbilightZen**<br>[ninjaduck90](https://github.com/ninjaduck90/TizenAmbilightZen) | Calm ambilight for Samsung Tizen TVs with a WLED LED strip, tuned for streaming apps: glitch filter, still-picture calm, per-zone glide and presets. | `v1.2.4` |
+| **TizenAmbilightZen**<br>[ninjaduck90](https://github.com/ninjaduck90/TizenAmbilightZen) | Calm ambilight for Samsung Tizen TVs with a WLED LED strip, tuned for streaming apps: glitch filter, still-picture calm, per-zone glide and presets. | `v1.3.0` |
 | **TizenBrew**<br>[reisxd](https://github.com/reisxd/TizenBrew) | A way to experience modded websites and you can install newer apps without fighting with Tizen Studio. | `v2.0.5` |
 | **TizenUtility**<br>[no-cover](https://github.com/no-cover/tizenutility) | System utility for Samsung Tizen TVs: detailed device, firmware and network info, plus a launcher for hidden built-in Samsung apps that are not reachable from the normal UI. | `1.1.1` |
 | **Torr Streaming**<br>[no-cover](https://github.com/no-cover/torr-streaming) | Runs TorrServer as a background service on the TV itself, so local web apps can stream torrents directly without a separate box. | `1.0.0` |
