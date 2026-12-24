@@ -104,7 +104,7 @@
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/abrar": "v1.0.88",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.9.277",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.9.278",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.1.1-tizen",
   "release:alibasha1212/makka-iptv-pro-tizen": "v1.0.0",
   "release:alibasha1212/moka1212": "v4.0.0",
@@ -460,8 +460,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1253",
-  "stale:release:andrearicci93/vetro": "community-1253",
-  "stale:release:christopherklint97/streamvault": "community-1253",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1253"
+  "stale:release:MrSimmo/sonance3": "community-1254",
+  "stale:release:andrearicci93/vetro": "community-1254",
+  "stale:release:christopherklint97/streamvault": "community-1254",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1254"
 }
