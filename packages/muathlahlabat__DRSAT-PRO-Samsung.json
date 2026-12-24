@@ -8,7 +8,7 @@
   "branch": "main",
   "assets": [
     {
-      "match": "DRSAT-PRO.wgt",
+      "match": "^DRSAT-PRO[.]wgt$",
       "output_name": "DRSAT-PRO.wgt"
     }
   ],
