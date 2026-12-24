@@ -331,11 +331,11 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **TizenForge Android runtime**<br>[TizenForge](https://github.com/TizenForge/android-translation-layer) | Experimental. | `v0.2.3` |
-| **TizenForge Firewall**<br>[TizenForge](https://github.com/TizenForge/firewall) | Experimental. | `n/a` |
+| **TizenForge Firewall**<br>[TizenForge](https://github.com/TizenForge/firewall) | Experimental. | `v0.2.0` |
 | **TizenForge Launcher**<br>[TizenForge](https://github.com/TizenForge/launcher) | Experimental. | `v0.2.0` |
-| **TizenForge Root**<br>[TizenForge](https://github.com/TizenForge/root) | Experimental. | `n/a` |
-| **TizenForge SSH**<br>[TizenForge](https://github.com/TizenForge/sshd) | Experimental. | `n/a` |
-| **TizenForge System**<br>[TizenForge](https://github.com/TizenForge/system) | Experimental. | `n/a` |
+| **TizenForge Root**<br>[TizenForge](https://github.com/TizenForge/root) | Experimental. | `v0.2.0` |
+| **TizenForge SSH**<br>[TizenForge](https://github.com/TizenForge/sshd) | Experimental. | `v0.2.0` |
+| **TizenForge System**<br>[TizenForge](https://github.com/TizenForge/system) | Experimental. | `v0.2.3` |
 
 </details>
 
