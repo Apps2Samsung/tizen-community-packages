@@ -1,0 +1,16 @@
+{
+  "name": "TizenForge Firewall",
+  "description": "Experimental. Choose with the remote which TV apps can connect to the internet: block an app, allow it for an hour or allow it permanently. Filtering starts off. The default rules block Samsung packages, which can affect the store, sign-in and TV updates. Needs TizenForge Root: install that first, and if it cannot get access set Developer Mode Host PC IP to 127.0.0.1 and restart. Turn filtering off before uninstalling. Tested by TizenForge on one TV only (Samsung S90C, Tizen 7.0).",
+  "category": "tizenforge",
+  "flags": ["root"],
+  "repo": "TizenForge/firewall",
+  "repo_label": "TizenForge",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^io\\.github\\.tizenforge\\.firewall\\.tpk$",
+      "output_name": "TizenForge-Firewall.tpk"
+    }
+  ]
+}

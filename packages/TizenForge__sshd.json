@@ -1,0 +1,32 @@
+{
+  "name": "TizenForge SSH",
+  "description": "Experimental. An SSH server with SFTP for the TV; pair a device in the app. SSH (User) on port 2222 runs as a TV app and needs no root. SSH (Root) on port 22 gives full control of the TV and needs TizenForge Root: install that first, and if it cannot get access set Developer Mode Host PC IP to 127.0.0.1 and restart. Python 3 and strace are optional tools for the shell. Only turn it on in a network you trust. Tested by TizenForge on one TV only (Samsung S90C, Tizen 7.0).",
+  "category": "tizenforge",
+  "flags": ["root"],
+  "repo": "TizenForge/sshd",
+  "repo_label": "TizenForge",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^io\\.github\\.tizenforge\\.sshd\\.user\\.tpk$",
+      "variant": "SSH (User), no root",
+      "output_name": "TizenForge-SSH-User.tpk"
+    },
+    {
+      "match": "^io\\.github\\.tizenforge\\.sshd\\.root\\.tpk$",
+      "variant": "SSH (Root)",
+      "output_name": "TizenForge-SSH-Root.tpk"
+    },
+    {
+      "match": "^io\\.github\\.tizenforge\\.sshd\\.tools\\.python3\\.tpk$",
+      "variant": "Python 3 for the shell",
+      "output_name": "TizenForge-SSH-Python3.tpk"
+    },
+    {
+      "match": "^io\\.github\\.tizenforge\\.sshd\\.tools\\.strace\\.tpk$",
+      "variant": "strace for the shell",
+      "output_name": "TizenForge-SSH-strace.tpk"
+    }
+  ]
+}
