@@ -100,6 +100,8 @@
   "release:SushyDev/tizen-youtube": "v1.6.0",
   "release:Sype0/retroarch-tizen": "v0.3.4",
   "release:TAGISWILD/beam-tv": "v1.0.1",
+  "release:TizenForge/android-translation-layer": "v0.2.3",
+  "release:TizenForge/launcher": "v0.2.0",
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:VMrenato/famcue-downloads": "v2.1.1",
@@ -335,6 +337,8 @@
   "config:release:SushyDev/tizen-youtube": "91cca388c9ee22ff",
   "config:release:Sype0/retroarch-tizen": "9c07022d0fc1511e",
   "config:release:TAGISWILD/beam-tv": "e05c28fef6582bb3",
+  "config:release:TizenForge/android-translation-layer": "84752b56faa242b9",
+  "config:release:TizenForge/launcher": "e8e7dc3d87d35654",
   "config:release:Trent407/chiaki-tizen": "6197b8269f2528f6",
   "config:release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "b0f73902b5c7cb97",
   "config:release:VMrenato/famcue-downloads": "680e6c387a16f30a",
@@ -468,8 +472,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1261",
-  "stale:release:andrearicci93/vetro": "community-1261",
-  "stale:release:christopherklint97/streamvault": "community-1261",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1261"
+  "stale:release:MrSimmo/sonance3": "community-1262",
+  "stale:release:andrearicci93/vetro": "community-1262",
+  "stale:release:christopherklint97/streamvault": "community-1262",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1262"
 }

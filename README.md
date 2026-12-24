@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-233-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-239-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -322,6 +322,20 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **TV-Store**<br>[Apps2Samsung](https://github.com/Apps2Samsung/TV-Store) | The Apps2Samsung catalog on the TV itself: browse with the remote and install apps natively through the set's own developer connection, with no PC or phone in the loop after a one-time arming from the Apps2Samsung 3.0 (or newer) toolbox. | `v0.3.55` |
 | **Vetro**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Vetro is a browser dashboard for Samsung TVs running Tizen 6.0 or later. | `d774a95` |
 | **Vetro Root Companion**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Root agent (org.vetro.physmap) for Vetro on 1722/1740 firmware where the SDB root route is closed. | `v0.7.9` |
+
+</details>
+
+<details>
+<summary><b>🤖 TizenForge</b> (6)</summary>
+
+| 🧩 Application | 📝 Description | ⚙️ Version |
+|----------------|----------------|------------|
+| **TizenForge Android runtime**<br>[TizenForge](https://github.com/TizenForge/android-translation-layer) | Experimental. | `v0.2.3` |
+| **TizenForge Firewall**<br>[TizenForge](https://github.com/TizenForge/firewall) | Experimental. | `n/a` |
+| **TizenForge Launcher**<br>[TizenForge](https://github.com/TizenForge/launcher) | Experimental. | `v0.2.0` |
+| **TizenForge Root**<br>[TizenForge](https://github.com/TizenForge/root) | Experimental. | `n/a` |
+| **TizenForge SSH**<br>[TizenForge](https://github.com/TizenForge/sshd) | Experimental. | `n/a` |
+| **TizenForge System**<br>[TizenForge](https://github.com/TizenForge/system) | Experimental. | `n/a` |
 
 </details>
 
