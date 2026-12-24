@@ -141,7 +141,7 @@
   "release:exzos28/tizen-os-ambilight": "v1.6.0",
   "release:fidoboy/moonlight-tizen-ac3": "v1.4.0",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
-  "release:helalaou/AeroTizen": "launcher-v3.8.0",
+  "release:helalaou/AeroTizen": "launcher-v3.9.0",
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
   "release:iqui27/nuvio-native-legacy": "v2.1.0",
@@ -163,6 +163,7 @@
   "release:mejri02/Lumora-TV_iptv_tizen": "v5.2.8",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
+  "release:mjl371/ugreen-tv-tizen": "v1.12.1",
   "release:mjyoke1111/EasyPlay-Tizen": "v3.9.10",
   "release:molhamalnasr/samsung-tizen-local": "v0.6.1",
   "release:mosabrymo88-oss/macca-tv": "v1.0.0",
@@ -392,6 +393,7 @@
   "config:release:mejri02/Lumora-TV_iptv_tizen": "4bb6343afa715a0d",
   "config:release:meocong/prj-tv-samsung": "010de5e0ddf5fd50",
   "config:release:mhma26395-ctrl/tizen-iptv-player": "a223ca63b5a85746",
+  "config:release:mjl371/ugreen-tv-tizen": "9af3386633ea0e0e",
   "config:release:mjyoke1111/EasyPlay-Tizen": "4444d658b6ca57f2",
   "config:release:molhamalnasr/samsung-tizen-local": "e77dd01867f63630",
   "config:release:mosabrymo88-oss/macca-tv": "dc545fa9d5f45b57",
@@ -458,8 +460,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1249",
-  "stale:release:andrearicci93/vetro": "community-1249",
-  "stale:release:christopherklint97/streamvault": "community-1249",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1249"
+  "stale:release:MrSimmo/sonance3": "community-1250",
+  "stale:release:andrearicci93/vetro": "community-1250",
+  "stale:release:christopherklint97/streamvault": "community-1250",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1250"
 }

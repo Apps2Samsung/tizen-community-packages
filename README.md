@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-228-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-229-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -43,7 +43,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 <!-- packages:start -->
 
 <details>
-<summary><b>📼 Media servers & players</b> (47)</summary>
+<summary><b>📼 Media servers & players</b> (48)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
@@ -88,6 +88,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **TubeArchivist TV**<br>[raykholo](https://github.com/raykholo/tubearchivist-tv) | 10-foot client for your self-hosted TubeArchivist: pair from your phone, never type on the remote. | `3cb035f` |
 | **TvFin**<br>[Tntdruid](https://github.com/Tntdruid/TvFin) | Minimal Jellyfin player without jellyfin-web: Quick Connect sign-in, AVPlay direct play with HLS transcode fallback, chapters, skip intro, several users, and Play all / Shuffle for folders and YouTube channel libraries. | `d7a4efa` |
 | **TVideoPlayer**<br>[TizenTVWebApp](https://github.com/TizenTVWebApp/TVideoPlayer) | Tizen TV HTML video player based on videojs. | `latest` |
+| **UGREEN TV**<br>[mjl371](https://github.com/mjl371/ugreen-tv-tizen) | Unofficial Chinese-language video and music client for UGREEN NAS (UGOS Pro), with QR sign-in, episode selection, subtitles, audio tracks and lyrics. | `v1.12.1` |
 | **VeloVistrix**<br>[zephy-lee](https://github.com/zephy-lee/velovistrix-tizen) | Read-only PhotoPrism viewer for Samsung Tizen 5.0+ TVs, driven by the remote: albums, places, calendar, labels and folders from your own server, with slideshow. | `d136678` |
 | **Velox**<br>[SuperDOS](https://github.com/SuperDOS/velox) | Fast Plex client: opens in about a second, scrolls smoothly and plays most files directly on the TV, up to 4K. | `v1.7.2` |
 | **Velvet TV**<br>[aroundmyroom](https://github.com/aroundmyroom/Velvet) | Big-screen TV client for the Velvet self-hosted music server. | `b320b31` |
@@ -264,7 +265,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **/dev/null on TV**<br>[HelgeSverre](https://github.com/HelgeSverre/devnull-tv) | Big-screen client for dev-null.sh, the social network for developers: the commit log of the people you add, drawn as a git graph, with ambient modes. | `8bc5f09` |
 | **Abrar**<br>[abdok30303-coder](https://github.com/abdok30303-coder/abrar) | Free Islamic prayer app for Samsung Tizen TVs (Tizen 6.0 and newer): prayer times and adhan alerts, qibla, Hijri date, tasbih, adhkar, Quran and hadith pages, radio, and Islamic calculators. | `v1.0.88` |
 | **Aerial Screensaver**<br>[jeancarlos](https://github.com/jeancarlos/aerial-tizen) | Apple TV Aerial screensavers: 115 videos streamed from Apple's CDN and decoded in hardware as HEVC 4K via AVPlay. | `835b7cf` |
-| **AeroTizen**<br>[helalaou](https://github.com/helalaou/AeroTizen) | Ad-free home screen for Samsung TVs (Tizen 5.0+): your apps, HDMI inputs, Continue Watching, clock and weather in one place. | `launcher-v3.8.0` |
+| **AeroTizen**<br>[helalaou](https://github.com/helalaou/AeroTizen) | Ad-free home screen for Samsung TVs (Tizen 5.0+): your apps, HDMI inputs, Continue Watching, clock and weather in one place. | `launcher-v3.9.0` |
 | **Ambient TV**<br>[Bryan-Cee](https://github.com/Bryan-Cee/Ambient) | Ambient dashboard for Samsung Tizen 5.5+ TVs: clock, weather, calendar, Google Photos slideshow and daily quotes. | `73bc869` |
 | **APL Launcher**<br>[Knikt](https://github.com/Knikt/APL-Launcher) | Apple-TV-style home screen: Top Shelf, glass dock, Control Center over any app, Settings and Sources. | `v1.4.3` |
 | **Arn0 Launcher**<br>[NelsonEU](https://github.com/NelsonEU/arn0-tv) | Minimal remote-friendly home screen for Samsung TVs: a clock, your apps, your consoles and rotating wallpapers. | `b35c292` |
