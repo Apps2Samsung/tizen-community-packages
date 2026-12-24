@@ -1,0 +1,16 @@
+{
+  "name": "TizenForge Root",
+  "description": "Experimental. Persistent root access for the TizenForge packages that need it (SSH (Root), Firewall, the System root helpers). It replaces a boot script on the TV and runs a root service from boot. After install, open TizenForge Root on the TV and restart the TV when it asks. If it cannot get access, set Developer Mode Host PC IP to 127.0.0.1 and restart. Remove access in the app before uninstalling. Tested by TizenForge on one TV only (Samsung S90C, Tizen 7.0).",
+  "category": "tizenforge",
+  "flags": ["root"],
+  "repo": "TizenForge/root",
+  "repo_label": "TizenForge",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^io\\.github\\.tizenforge\\.root\\.tpk$",
+      "output_name": "TizenForge-Root.tpk"
+    }
+  ]
+}

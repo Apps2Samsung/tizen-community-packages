@@ -1,0 +1,22 @@
+{
+  "name": "TizenForge System",
+  "description": "Experimental. Choose your Home app and the services that start with the TV, and let TizenForge apps install Android apps on the TV itself. System works without root, with limits. The root helpers add protected video for Android apps, the clock, closing apps and USB gamepads; they need TizenForge Root: install that first, and if it cannot get access set Developer Mode Host PC IP to 127.0.0.1 and restart. Install both files with the same version. Tested by TizenForge on one TV only (Samsung S90C, Tizen 7.0).",
+  "category": "tizenforge",
+  "flags": ["root"],
+  "repo": "TizenForge/system",
+  "repo_label": "TizenForge",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^io\\.github\\.tizenforge\\.system\\.tpk$",
+      "variant": "System, no root",
+      "output_name": "TizenForge-System.tpk"
+    },
+    {
+      "match": "^io\\.github\\.tizenforge\\.system\\.root\\.tpk$",
+      "variant": "System (Root helpers)",
+      "output_name": "TizenForge-System-Root.tpk"
+    }
+  ]
+}
