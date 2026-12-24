@@ -63,7 +63,7 @@
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.17",
   "release:Megatro-nn/megatron-tizen-tv": "v1.0.4",
-  "release:MrHumanRebel/airtizen": "v2.5.10",
+  "release:MrHumanRebel/airtizen": "v2.6.0",
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
   "release:MrSimmo/sonance3": "v3.15",
   "release:Nur-allhi/en-tvplayer": "v3.2.0",
@@ -154,6 +154,7 @@
   "release:kromatv/kroma": "v0.1.40",
   "release:labanmne/padthru": "v0.5.0",
   "release:lucjedi/DefinitiveTV": "v1.1.8",
+  "release:lumiertv/lumiertv-tizen": "v1.0.5",
   "release:mahmutisik/light-kick-tv": "v1.3.2",
   "release:mamidag/spectre-player-downloads": "tizen-v0.1.16",
   "release:maniac75/highdrift": "v1.0.0",
@@ -385,6 +386,7 @@
   "config:release:kromatv/kroma": "9672f98cc895ccf5",
   "config:release:labanmne/padthru": "5f8dc655a00fd832",
   "config:release:lucjedi/DefinitiveTV": "447b28b40684772e",
+  "config:release:lumiertv/lumiertv-tizen": "bb2e0fb796e17f13",
   "config:release:mahmutisik/light-kick-tv": "cf442caa69d3d2de",
   "config:release:mamidag/spectre-player-downloads": "0e4561c9c00c4bdd",
   "config:release:maniac75/highdrift": "0cd9cb716bf6ba58",
@@ -460,8 +462,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1255",
-  "stale:release:andrearicci93/vetro": "community-1255",
-  "stale:release:christopherklint97/streamvault": "community-1255",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1255"
+  "stale:release:MrSimmo/sonance3": "community-1256",
+  "stale:release:andrearicci93/vetro": "community-1256",
+  "stale:release:christopherklint97/streamvault": "community-1256",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1256"
 }
