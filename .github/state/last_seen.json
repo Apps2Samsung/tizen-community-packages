@@ -195,7 +195,7 @@
   "release:numbereleven-a/smarttv-twitch-old-tizen": "4.1.9",
   "release:oguzhangunel/route-samsung": "v1.0.7",
   "release:opencream-ai/opencream-tv": "v0.1.5",
-  "release:pebeto/tizen-steam-link": "v0.4.2",
+  "release:pebeto/tizen-steam-link": "v0.5.0",
   "release:pedr/spelunkrtv-tizen-app": "v1.1.0",
   "release:peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0": "v2.0.1-shadow.1",
   "release:piermark/omarchytv": "v2.24.0",
@@ -482,8 +482,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1266",
-  "stale:release:andrearicci93/vetro": "community-1266",
-  "stale:release:christopherklint97/streamvault": "community-1266",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1266"
+  "stale:release:MrSimmo/sonance3": "community-1267",
+  "stale:release:andrearicci93/vetro": "community-1267",
+  "stale:release:christopherklint97/streamvault": "community-1267",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1267"
 }
