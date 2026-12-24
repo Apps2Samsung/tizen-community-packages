@@ -213,6 +213,7 @@ The validate check rejects any other value. The table below is generated from th
 | `casting` | Casting & cameras | AirPlay / FCast receivers, IP camera and NVR viewers |
 | `home` | Home screens & ambient | Home screens and launchers, dashboards, clocks, weather, screensavers and photo frames |
 | `tools` | Tools & system | Browsers, loaders, network and system utilities |
+| `tizenforge` | TizenForge | Experimental: the TizenForge Android runtime and its companion apps |
 | `other` | Other | Anything that fits none of the above |
 
 <!-- categories:end -->

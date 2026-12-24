@@ -1,0 +1,15 @@
+{
+  "name": "TizenForge Android runtime",
+  "description": "Experimental. The Android Translation Layer (ATL): the shared runtime that Android apps wrapped by TizenForge need to run. It does nothing on its own. About 88 MB. Tested by TizenForge on one TV only (Samsung S90C, Tizen 7.0). Apps that need Google Play Services do not work.",
+  "category": "tizenforge",
+  "repo": "TizenForge/android-translation-layer",
+  "repo_label": "TizenForge",
+  "source": "release",
+  "branch": "tizen",
+  "assets": [
+    {
+      "match": "^io\\.github\\.tizenforge\\.atl\\.tpk$",
+      "output_name": "TizenForge-Android-Runtime.tpk"
+    }
+  ]
+}
