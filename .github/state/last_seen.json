@@ -176,7 +176,7 @@
   "release:mjl371/ugreen-tv-tizen": "v1.12.3",
   "release:mjyoke1111/EasyPlay-Tizen": "v3.9.10",
   "release:molhamalnasr/samsung-tizen-local": "v0.6.1",
-  "release:mosabrymo88-oss/macca-tv": "v1.4.0",
+  "release:mosabrymo88-oss/macca-tv": "v1.4.1",
   "release:muathlahlabat/DRSAT-PRO-Samsung": "v1.0.12",
   "release:nicbra/f1tv-tizen": "v1.2.5",
   "release:nicolagues/klc-iptv-player": "v1.0.2",
@@ -482,8 +482,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1268",
-  "stale:release:andrearicci93/vetro": "community-1268",
-  "stale:release:christopherklint97/streamvault": "community-1268",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1268"
+  "stale:release:MrSimmo/sonance3": "community-1269",
+  "stale:release:andrearicci93/vetro": "community-1269",
+  "stale:release:christopherklint97/streamvault": "community-1269",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1269"
 }
