@@ -1,0 +1,15 @@
+{
+  "name": "TizenForge Launcher",
+  "description": "Experimental. A home screen with a dock of favorite apps, an app library, live TV and HDMI inputs. Open it from the TV's app list. Opening it with the Home button needs root and the TizenForge tools on a Linux PC. Tested by TizenForge on one TV only (Samsung S90C, Tizen 7.0).",
+  "category": "tizenforge",
+  "repo": "TizenForge/launcher",
+  "repo_label": "TizenForge",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^io\\.github\\.tizenforge\\.launcher\\.tpk$",
+      "output_name": "TizenForge-Launcher.tpk"
+    }
+  ]
+}
