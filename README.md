@@ -112,7 +112,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **EN TV Player**<br>[Nur-allhi](https://github.com/Nur-allhi/en-tvplayer) | IPTV player for Samsung Tizen TVs with DRM support, M3U/M3U8 playlists, groups and live TV. | `v3.2.0` |
 | **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v2.1.1` |
 | **FLOH IPTV**<br>[kingflooow](https://github.com/kingflooow/floh-iptv) | A fast IPTV player for Samsung TVs. | `v1.7.0` |
-| **Free Player** `Paid`<br>[Amedeo2027](https://github.com/Amedeo2027/free-player) | 7-day free trial, then one-time €4.99 lifetime activation. | `n/a` |
+| **Free Player** `Paid`<br>[Amedeo2027](https://github.com/Amedeo2027/free-player) | 7-day free trial, then one-time €4.99 lifetime activation. | `v1.17.4` |
 | **HackTV**<br>[kosmodrey](https://github.com/kosmodrey/hackTV) | IPTV client for Samsung Tizen TVs. | `bf27ba9` |
 | **HLS Stream Player**<br>[HLS Stream Player](https://github.com/yavuzKomecoglu/hls-stream-player) | Free, open-source player for your own HLS / M3U playlists and Xtream Codes accounts, with Live TV, Movies and Series | `v1.2.1` |
 | **IPTV Manager**<br>[matifDreamIt](https://github.com/matifDreamIt/IPTV-Tizen-TV) | IPTV manager for Samsung Tizen TV with Xtream Codes support and HLS playback. | `d8eb66b` |

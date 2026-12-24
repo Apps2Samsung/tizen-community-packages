@@ -42,6 +42,7 @@
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.38",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
   "release:Ahmed-Makled/km-tv": "v1.0.288",
+  "release:Amedeo2027/free-player": "v1.17.4",
   "release:Anostraca/couchly": "couchly-v1.0.0",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.55",
@@ -275,6 +276,7 @@
   "config:release:AdvaithAvinash/AniUltimatium": "a605f338e42cad56",
   "config:release:AdvaithAvinash/UltimatiumTube": "48c95312ee93d517",
   "config:release:Ahmed-Makled/km-tv": "2b736ea9bcf4d932",
+  "config:release:Amedeo2027/free-player": "c94c0a54d289b709",
   "config:release:Anostraca/couchly": "6eed30c429a25961",
   "config:release:Apps2Samsung/ReolinkViewer": "672a43145290e432",
   "config:release:Apps2Samsung/TV-Store": "492388c6fa3b3bc3",
@@ -462,8 +464,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1256",
-  "stale:release:andrearicci93/vetro": "community-1256",
-  "stale:release:christopherklint97/streamvault": "community-1256",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1256"
+  "stale:release:MrSimmo/sonance3": "community-1257",
+  "stale:release:andrearicci93/vetro": "community-1257",
+  "stale:release:christopherklint97/streamvault": "community-1257",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1257"
 }
