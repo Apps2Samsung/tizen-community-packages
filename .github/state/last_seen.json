@@ -41,7 +41,7 @@
   "release:3n9/DirigeraTizenJS": "v0.4.0-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.38",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
-  "release:Ahmed-Makled/km-tv": "v1.0.291",
+  "release:Ahmed-Makled/km-tv": "v1.0.294",
   "release:Amedeo2027/free-player": "v1.17.4",
   "release:Anostraca/couchly": "couchly-v1.0.0",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
@@ -468,8 +468,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1259",
-  "stale:release:andrearicci93/vetro": "community-1259",
-  "stale:release:christopherklint97/streamvault": "community-1259",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1259"
+  "stale:release:MrSimmo/sonance3": "community-1260",
+  "stale:release:andrearicci93/vetro": "community-1260",
+  "stale:release:christopherklint97/streamvault": "community-1260",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1260"
 }
