@@ -62,14 +62,14 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **J-FLIX**<br>[ChickenTenderer](https://github.com/ChickenTenderer/j-flix) | Plex client for Samsung TVs: opens fast, direct-plays your media, with music, insights, live settings previews and a customisable UI. | `v1.1.7` |
 | **Jellyfin + Bonfire**<br>[jellyfin](https://github.com/jellyfin/jellyfin-tizen) | Official Jellyfin Tizen client patched with the Bonfire loader for multi-user profile switching. | `ca9421d` |
 | **JellyLean**<br>[MaCHeaMaRoBi](https://github.com/MaCHeaMaRoBi/JellyLean) | Fast, lightweight Jellyfin client without jellyfin-web: AVPlay playback with transcode fallback, Quick Connect, subtitles, SyncPlay and skip intro. | `v1.0.17` |
-| **Kinora**<br>[gekomod](https://github.com/gekomod/kinora) | Kinora is an alternative to the Jellyfin and Moonfin apps: your movies and series on your TV, with profiles and easy remote control. | `v0.1.30` |
+| **Kinora**<br>[gekomod](https://github.com/gekomod/kinora) | Kinora is an alternative to the Jellyfin and Moonfin apps: your movies and series on your TV, with profiles and easy remote control. | `v0.1.42` |
 | **Kodi**<br>[Ricrdsson1](https://github.com/Ricrdsson1/kodi-tizen-wasm) | Unofficial WebAssembly port of Kodi for Samsung Tizen TVs (alpha). | `Alpha-0.0.13` |
 | **Kodi-TeX**<br>[PatrickSt1991](https://github.com/PatrickSt1991/tex-tizen) | Kodi TeX web interface ported to Samsung Tizen. | `tex-tizen-v1.3.0-2026-06-09-0952` |
 | **KROMA**<br>[kromatv](https://github.com/kromatv/kroma) | Client for KROMA, a self-hosted direct-play media server for your NAS. | `v0.1.40` |
 | **Lobby**<br>[Lobby](https://github.com/CtznSniiips/Lobby) | Home screen for Samsung TVs with your Emby (or Jellyfin) server's Continue Watching, Live TV and teams, and Seerr's trending titles. | `bff9ae5` |
 | **Lumen TV**<br>[cloke-tech](https://github.com/cloke-tech/Lumen-TV) | Receiver app for Lumen, plays Blu-ray, DVD and files from a computer or USB. | `v1.17.1` |
 | **Megatron**<br>[Megatro-nn](https://github.com/Megatro-nn/megatron-tizen-tv) | Media player for Samsung TVs: USB drives, SMB, WebDAV and DLNA with sort/view modes, subtitles, fanart, themes and a clock (fork of Tessel). | `v1.0.4` |
-| **Miauwatch**<br>[maury91](https://github.com/maury91/miauwatch) | Watch movies and TV shows from your own Miauwatch server. | `v0.5.0` |
+| **Miauwatch**<br>[maury91](https://github.com/maury91/miauwatch) | Watch movies and TV shows from your own Miauwatch server. | `v0.6.0` |
 | **Moonfin (Lica fork)**<br>[Licaa21](https://github.com/Licaa21/Smart-TV) | Fork of the Moonfin Jellyfin/Emby client with extra features: Emby Connect sign-in, an EPUB reader with bookmarks and themes, Forgot PIN, remembered audio/subtitle picks per title and more. | `fork-v2.2.4` |
 | **Pelagica**<br>[PelagicaApp](https://github.com/PelagicaApp/pelagica) | A modern web, desktop and TV client for Jellyfin | `4.20.0` |
 | **Phlix**<br>[detain](https://github.com/detain/phlix-tizen-client) | Samsung Tizen TV client for the Phlix media server: HLS streaming and spatial navigation. | `latest` |
@@ -247,7 +247,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
-| **AirTizen**<br>[MrHumanRebel](https://github.com/MrHumanRebel/airtizen) | AirPlay receiver for Samsung Tizen TV: stream audio/video to older Samsung TVs. | `v3.0.2` |
+| **AirTizen**<br>[MrHumanRebel](https://github.com/MrHumanRebel/airtizen) | AirPlay receiver for Samsung Tizen TV: stream audio/video to older Samsung TVs. | `v3.0.3` |
 | **Blink Live**<br>[REFFIXX](https://github.com/REFFIXX/blink-tizen-security-dashboard) | Live view for Blink cameras on your TV: pick a camera with the remote and watch it full screen, with sound. | `v1.1.1` |
 | **Camera PiP**<br>[dzikus](https://github.com/dzikus/tizen-camera-pip) | Doorbell and driveway cameras on a Samsung Tizen TV: pops up on a trigger (Home Assistant or any webhook), plays through the hardware decoder so the app behind it keeps running, and fires actions like opening the gate from the remote. | `v1.3.1` |
 | **DuoBeam**<br>[Dysprohol](https://github.com/Dysprohol/duobeam) | Receiver for DuoBeam: shows both screens of a dual-screen Android handheld (AYN Thor) on the TV over Wi-Fi. | `v0.8.9` |
@@ -309,7 +309,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **HyperTizen**<br>[reisxd](https://github.com/reisxd/HyperTizen) | Hyperion / HyperHDR ambient-light capturer for Samsung Tizen TV (native .tpk; requires TizenBrew for the UI). | `v1.0.0` |
 | **inet-speed-old-tizen**<br>[numbereleven-a](https://github.com/numbereleven-a/inet-speed-old-tizen) | Internet diagnostics for Samsung Tizen 2.4+ TVs: response times of popular sites and download speed from Cloudflare, Fastly and HOSTKEY test CDNs, plus TV model, firmware and network info. | `v1.2.0` |
 | **iperf3 TV**<br>[DmitryMaksakov](https://github.com/DmitryMaksakov/samsung-tv-iperf3) | Measures your Samsung TV's network throughput to an iperf3 server, upload or download. | `d20ac9f` |
-| **MonoServer**<br>[cash94](https://github.com/cash94/MonoServer) | TorrServer-compatible torrent streaming server written in Rust (rqbit) that runs as a background service on the TV itself. | `v2.0.18` |
+| **MonoServer**<br>[cash94](https://github.com/cash94/MonoServer) | TorrServer-compatible torrent streaming server written in Rust (rqbit) that runs as a background service on the TV itself. | `v2.0.19` |
 | **Overscan for Hue**<br>[burkben](https://github.com/burkben/Overscan) | Syncs Philips Hue lights with the TV picture. | `v1.2.10` |
 | **Rainbow Music Led**<br>[zippo-2024](https://github.com/zippo-2024/rml-tizen-release) | Ambient light for Samsung TVs (2020+) with Skydimond-WiFi controllers: reads the TV picture (video plane, PPI under DRM) and drives the strip; effects, several controllers, remote-friendly launcher. | `0.1.2` |
 | **Samsung Tizen Local Agent**<br>[molhamalnasr](https://github.com/molhamalnasr/samsung-tizen-local) | 100% local companion background service for Home Assistant providing instant foreground app telemetry, app launch/kill RPC, and 60s on-TV Pair Mode. | `v0.6.1` |
