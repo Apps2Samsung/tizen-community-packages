@@ -1,0 +1,12 @@
+{
+  "name": "Geo",
+  "description": "Geography quiz for the family: flags, outlines, capitals and the world map. English/Russian UI; play with the remote or answer on phones via a QR code.",
+  "category": "games",
+  "repo": "duntik/tizen_game_geo",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "\\.tpk$", "output_name": "Geo.tpk" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_geo/main/geo/docs/preview.png"
+}
