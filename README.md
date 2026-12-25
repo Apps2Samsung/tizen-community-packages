@@ -226,7 +226,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **GameBoy-Emulator**<br>[dos-ise](https://github.com/dos-ise/GB-EMU_Tizen) | A Game Boy (DMG) emulator. | `v1.2.1` |
 | **Geo**<br>[duntik](https://github.com/duntik/tizen_game_geo) | Geography quiz for the family: flags, outlines, capitals and the world map. | `v1.0.0` |
 | **Hat Game**<br>[duntik](https://github.com/duntik/tizen_game_hat) | Team word game: Hat Game, Charades and Alias. | `v1.0.0` |
-| **Higher or Lower**<br>[duntik](https://github.com/duntik/tizen_game_higherlower) | Family quiz: is the hidden number higher or lower? | `n/a` |
+| **Higher or Lower**<br>[duntik](https://github.com/duntik/tizen_game_higherlower) | Family quiz: is the hidden number higher or lower? | `v1.0.0` |
 | **Mafia**<br>[duntik](https://github.com/duntik/tizen_game_mafia) | Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. | `v1.0.0` |
 | **Moonlight**<br>[OneLiberty](https://github.com/OneLiberty/moonlight-chrome-tizen) | Open-source client for NVIDIA GameStream and Sunshine. | `v1.2.1` |
 | **Moonlight (No Gamemode)**<br>[MrPhaze62](https://github.com/MrPhaze62/moonlight-chrome-tizen-no-gamemode) | Open-source client for NVIDIA GameStream and Sunshine with gamemode disabled. | `samsung_wasm-21031261929` |
