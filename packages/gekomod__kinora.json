@@ -1,0 +1,9 @@
+{
+  "name": "Kimora",
+  "description": "Kinora is an alternative to the Jellyfin and Moonfin apps: your movies and series on your TV, with profiles and easy remote control. Connects to your own Jellyfin server.",
+  "category": "media",
+  "repo": "gekomod/kinora",
+  "source": "release",
+  "branch": "main",
+  "output_name": "Kinora-Samsung-Tizen4.wgt"
+}
