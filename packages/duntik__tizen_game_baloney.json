@@ -1,0 +1,12 @@
+{
+  "name": "Baloney",
+  "description": "Bluffing quiz for 3 to 8 players: type a believable fake answer on your phone via a QR code, then find the true one; plus a daily paper for the remote alone. English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_baloney",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "\\.tpk$", "output_name": "Baloney.tpk" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_baloney/main/brekhnya/docs/preview.png"
+}
