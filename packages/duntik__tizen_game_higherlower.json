@@ -1,0 +1,12 @@
+{
+  "name": "Higher or Lower",
+  "description": "Family quiz: is the hidden number higher or lower? Mountains, rivers, cities, films and more. English/Russian UI; play with the remote or on phones via a QR code.",
+  "category": "games",
+  "repo": "duntik/tizen_game_higherlower",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "\\.tpk$", "output_name": "HigherOrLower.tpk" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_higherlower/main/higher-lower/docs/preview.png"
+}
