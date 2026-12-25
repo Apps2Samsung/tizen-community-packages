@@ -1,0 +1,12 @@
+{
+  "name": "Mafia",
+  "description": "Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_mafia",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "\\.tpk$", "output_name": "Mafia.tpk" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_mafia/main/mafia/docs/preview.png"
+}
