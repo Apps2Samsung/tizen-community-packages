@@ -121,7 +121,7 @@
   "release:andrearicci93/vetro": "v0.7.9",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:arifstia/tv-iptv": "v2.3.1",
-  "release:arifstia/youtube-mod-rust": "v2.4.9",
+  "release:arifstia/youtube-mod-rust": "v2.5.0",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
   "release:cash94/MonoServer": "v2.0.18",
@@ -150,6 +150,7 @@
   "release:exzos28/tizen-os-ambilight": "v1.6.0",
   "release:fidoboy/moonlight-tizen-ac3": "v2.1.0",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
+  "release:gekomod/kinora": "v0.1.25",
   "release:helalaou/AeroTizen": "launcher-v3.9.0",
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
@@ -394,6 +395,7 @@
   "config:release:exzos28/tizen-os-ambilight": "2ec9266bc67eee53",
   "config:release:fidoboy/moonlight-tizen-ac3": "e04600730b410f7d",
   "config:release:gabrielmaialva33/streamix-tv": "12a04c8f121d7a2c",
+  "config:release:gekomod/kinora": "45554eee82f5e795",
   "config:release:helalaou/AeroTizen": "d2d0e5980f3950f8",
   "config:release:hvmzx/Athan-TV": "24927c03ee644dfa",
   "config:release:igFr0sty/kick-tv-tizen-tr": "0032000b4eba897b",
@@ -486,8 +488,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1278",
-  "stale:release:andrearicci93/vetro": "community-1278",
-  "stale:release:christopherklint97/streamvault": "community-1278",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1278"
+  "stale:release:MrSimmo/sonance3": "community-1279",
+  "stale:release:andrearicci93/vetro": "community-1279",
+  "stale:release:christopherklint97/streamvault": "community-1279",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1279"
 }
