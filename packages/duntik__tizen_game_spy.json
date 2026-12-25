@@ -1,0 +1,15 @@
+{
+  "name": "Spy",
+  "description": "Party game for 3–12 players: everyone knows the secret place except the spy. Phones are the cards (scan a QR, no app). English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_spy",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "\\.tpk$",
+      "output_name": "Spy.tpk"
+    }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_spy/main/spy/docs/preview.png"
+}
