@@ -109,7 +109,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.3-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `02a10bf` |
 | **DefinitiveTV**<br>[Lucjedi](https://github.com/lucjedi/DefinitiveTV) | IPTV player for Xtream Codes and M3U lists: live TV with EPG, movies and series, multi-audio, styled subtitles, parental control and 15 languages. | `v1.1.8` |
-| **DRSAT PRO** `Paid`<br>[DRSAT PRO](https://github.com/muathlahlabat/DRSAT-PRO-Samsung) | 7-day free trial from the first playlist, then a paid activation per TV (by WhatsApp). | `v1.0.12` |
+| **DRSAT PRO** `Paid`<br>[DRSAT PRO](https://github.com/muathlahlabat/DRSAT-PRO-Samsung) | Player for your own M3U or Xtream playlists, managed at pro.drnablus.com. | `v1.0.12` |
 | **EN TV Player**<br>[Nur-allhi](https://github.com/Nur-allhi/en-tvplayer) | IPTV player for Samsung Tizen TVs with DRM support, M3U/M3U8 playlists, groups and live TV. | `v3.2.0` |
 | **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v3.0.11` |
 | **FLOH IPTV**<br>[kingflooow](https://github.com/kingflooow/floh-iptv) | A fast IPTV player for Samsung TVs. | `v1.7.0` |

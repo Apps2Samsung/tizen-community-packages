@@ -482,8 +482,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1270",
-  "stale:release:andrearicci93/vetro": "community-1270",
-  "stale:release:christopherklint97/streamvault": "community-1270",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1270"
+  "stale:release:MrSimmo/sonance3": "community-1271",
+  "stale:release:andrearicci93/vetro": "community-1271",
+  "stale:release:christopherklint97/streamvault": "community-1271",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1271"
 }
