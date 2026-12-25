@@ -321,7 +321,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Torr Streaming**<br>[no-cover](https://github.com/no-cover/torr-streaming) | Runs TorrServer as a background service on the TV itself, so local web apps can stream torrents directly without a separate box. | `1.0.0` |
 | **TV-Lock**<br>[KirshSaft](https://github.com/KirshSaft/TV-Lock) | Offline 4-digit PIN parental lock for Samsung Tizen TVs: lock individual apps, Live TV, HDMI inputs, or all apps using Samsung's native 123 number bar. | `v1.5.0` |
 | **TV-Store**<br>[Apps2Samsung](https://github.com/Apps2Samsung/TV-Store) | The Apps2Samsung catalog on the TV itself: browse with the remote and install apps natively through the set's own developer connection, with no PC or phone in the loop after a one-time arming from the Apps2Samsung 3.0 (or newer) toolbox. | `v0.3.56` |
-| **Vetro**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Vetro is a browser dashboard for Samsung TVs running Tizen 6.0 or later. | `d774a95` |
+| **Vetro**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Vetro is a browser dashboard for Samsung TVs running Tizen 6.0 or later. | `930a54b` |
 | **Vetro Root Companion**<br>[andrearicci93](https://github.com/andrearicci93/vetro) | Root agent (org.vetro.physmap) for Vetro on 1722/1740 firmware where the SDB root route is closed. | `v0.7.9` |
 
 </details>
