@@ -1,0 +1,15 @@
+{
+  "name": "Who Am I?",
+  "description": "Forehead guessing game for 2–12 players: your phone shows a name everyone sees but you. Phones join by QR, no app. English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_whoami",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "\\.tpk$",
+      "output_name": "WhoAmI.tpk"
+    }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_whoami/main/whoami/docs/preview.png"
+}
