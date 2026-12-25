@@ -1,0 +1,15 @@
+{
+  "name": "Five Letters",
+  "description": "Guess the five-letter word in six tries with the TV remote: a daily word, free play and hints. English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_5letters",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^FiveLetters.*[.]tpk$",
+      "output_name": "FiveLetters.tpk"
+    }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_5letters/main/five-letters/docs/preview.png"
+}
