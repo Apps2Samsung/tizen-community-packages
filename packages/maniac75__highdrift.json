@@ -1,6 +1,6 @@
 {
   "name": "Highdrift",
-  "description": "Apple's aerial screensaver videos in 4K, full screen, streamed from Apple. Works on older TVs too: tested on Tizen 5.0 (2019) and Tizen 10. Optional internet radio, clock and sleep timer. Only 0.34 MB.",
+  "description": "Apple's aerial screensaver videos in 4K, full screen, streamed from Apple. Works on older TVs too: tested on Tizen 5.0 (2019) and Tizen 10. Internet radio by genre, country or language, off by default. 39 languages, clock and sleep timer. Under 0.5 MB.",
   "category": "home",
   "repo": "maniac75/highdrift",
   "source": "release",
