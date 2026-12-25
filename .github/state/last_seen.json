@@ -143,6 +143,7 @@
   "release:dos-ise/freeserf-tizen": "v1.0",
   "release:dos-ise/openttd-tizen": "v15.3",
   "release:duntik/tizen_game_5letters": "v1.0.0",
+  "release:duntik/tizen_game_baloney": "v1.0.0",
   "release:duntik/tizen_game_codewords": "v1.0.0",
   "release:duntik/tizen_game_doodle": "v1.0.0",
   "release:duntik/tizen_game_geo": "v1.0.0",
@@ -399,6 +400,7 @@
   "config:release:dos-ise/freeserf-tizen": "7de907fb78f0a0c9",
   "config:release:dos-ise/openttd-tizen": "a2b82f37245c3e73",
   "config:release:duntik/tizen_game_5letters": "a58628119b4a255c",
+  "config:release:duntik/tizen_game_baloney": "5df5e52961f6c018",
   "config:release:duntik/tizen_game_codewords": "228455d5c5941297",
   "config:release:duntik/tizen_game_doodle": "797af8600f77e9b5",
   "config:release:duntik/tizen_game_geo": "c74d4bc379a437ba",
@@ -511,8 +513,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1287",
-  "stale:release:andrearicci93/vetro": "community-1287",
-  "stale:release:christopherklint97/streamvault": "community-1287",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1287"
+  "stale:release:MrSimmo/sonance3": "community-1298",
+  "stale:release:andrearicci93/vetro": "community-1298",
+  "stale:release:christopherklint97/streamvault": "community-1298",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1298"
 }
