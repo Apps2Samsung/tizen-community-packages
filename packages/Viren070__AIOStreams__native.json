@@ -1,0 +1,11 @@
+{
+  "name": "AIOStreams (Native)",
+  "description": "Official native AIOStreams client for Samsung TVs running Tizen 4.0 or later (2018+). Nightly build.",
+  "category": "streaming",
+  "group": "AIOStreams",
+  "repo": "Viren070/AIOStreams",
+  "source": "direct",
+  "url": "https://github.com/Viren070/AIOStreams/releases/download/tizen-nightly/aiostreams-tizen-nightly.tpk",
+  "variant": "Official Native · Tizen 4+ (Nightly)",
+  "output_name": "AIOStreams-Native-Nightly.tpk"
+}
