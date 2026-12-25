@@ -1,0 +1,15 @@
+{
+  "name": "Hat Game",
+  "description": "Team word game: Hat Game, Charades and Alias. Play with the remote, or use phones as controllers (QR code, no app). English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_hat",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^HatGame.*[.]tpk$",
+      "output_name": "HatGame.tpk"
+    }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_hat/main/hat/docs/preview.png"
+}
