@@ -1,0 +1,9 @@
+{
+  "name": "Xenon",
+  "description": "Clean, easy-to-use streaming UI for movies, TV shows, and anime on Samsung TVs.",
+  "category": "streaming",
+  "repo": "ebnkdesigns/project-xenon",
+  "source": "release",
+  "branch": "main",
+  "output_name": "Xenon.tpk"
+}
