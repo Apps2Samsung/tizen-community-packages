@@ -1,0 +1,12 @@
+{
+  "name": "Timeline",
+  "description": "Family party game: put history, inventions, space, film and music events in order on one timeline. English/Russian UI; play with the remote or on phones via a QR code.",
+  "category": "games",
+  "repo": "duntik/tizen_game_timeline",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "\\.tpk$", "output_name": "Timeline.tpk" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_timeline/main/timeline/docs/preview.png"
+}
