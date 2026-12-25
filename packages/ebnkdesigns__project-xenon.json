@@ -4,5 +4,6 @@
   "category": "streaming",
   "repo": "ebnkdesigns/project-xenon",
   "source": "release",
+  "branch": "main",
   "output_name": "Xenon.tpk"
 }
