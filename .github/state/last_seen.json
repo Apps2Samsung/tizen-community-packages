@@ -150,7 +150,7 @@
   "release:exzos28/tizen-os-ambilight": "v1.6.0",
   "release:fidoboy/moonlight-tizen-ac3": "v2.1.0",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
-  "release:gekomod/kinora": "v0.1.25",
+  "release:gekomod/kinora": "v0.1.28",
   "release:helalaou/AeroTizen": "launcher-v3.9.0",
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
@@ -488,8 +488,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1279",
-  "stale:release:andrearicci93/vetro": "community-1279",
-  "stale:release:christopherklint97/streamvault": "community-1279",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1279"
+  "stale:release:MrSimmo/sonance3": "community-1280",
+  "stale:release:andrearicci93/vetro": "community-1280",
+  "stale:release:christopherklint97/streamvault": "community-1280",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1280"
 }
