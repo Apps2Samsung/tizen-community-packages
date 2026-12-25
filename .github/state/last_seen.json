@@ -237,6 +237,7 @@
   "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
   "direct:TizenTVWebApp/TVideoPlayer": "etag:\"5ffe8d0002722208c57393676c1d5d0e8f0e0592c1a511f275505455c2d63349\"|mod:|len:61404893",
   "direct:TizenTVWebApp/TizenTVAudioRecorder": "etag:\"ee5fea95757fb79a31daae30de7054e27323fe8b30e8fca6f38cb195e7f03c02\"|mod:|len:29724428",
+  "direct:Viren070/AIOStreams": "etag:\"0x8DF6213410AB216\"|mod:Thu, 24 Dec 2026 23:11:34 GMT|len:25525379",
   "direct:futo-org/fcast": "etag:\"ffdc59301ed48f6a265c93ec27b7b263\"|mod:Wed, 08 Oct 2025 17:07:02 GMT|len:6669120",
   "direct:ihovsky/Reelo": "etag:\"6b2d30dc-d5756a\"|mod:Thu, 24 Dec 2026 14:49:00 GMT|len:13989226",
   "direct:jhassan8/crunchyroll-tizen": "etag:\"76ace9fae2464614dcd53b068541e9d5bc6d67bea6c673b85b7e550ea564eb36\"|mod:|len:1200086",
@@ -477,13 +478,14 @@
   "config:direct:KaashDev/TVapp": "8b70a432757fe0ce",
   "config:direct:TizenTVWebApp/TVideoPlayer": "914ed4daec193066",
   "config:direct:TizenTVWebApp/TizenTVAudioRecorder": "69f7f46cf4d6c671",
+  "config:direct:Viren070/AIOStreams": "2f25533ad20f57ce",
   "config:direct:futo-org/fcast": "cb8af710042eb7be",
   "config:direct:ihovsky/Reelo": "2d73f6138537b11f",
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1271",
-  "stale:release:andrearicci93/vetro": "community-1271",
-  "stale:release:christopherklint97/streamvault": "community-1271",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1271"
+  "stale:release:MrSimmo/sonance3": "community-1273",
+  "stale:release:andrearicci93/vetro": "community-1273",
+  "stale:release:christopherklint97/streamvault": "community-1273",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1273"
 }
