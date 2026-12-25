@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-255-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-256-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -209,22 +209,23 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🎮 Games & emulators</b> (38)</summary>
+<summary><b>🎮 Games & emulators</b> (39)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
+| **Baloney**<br>[duntik](https://github.com/duntik/tizen_game_baloney) | Bluffing quiz for 3 to 8 players: type a believable fake answer on your phone via a QR code, then find the true one; plus a daily paper for the remote alone. | `n/a` |
 | **Chiaki for Samsung TV**<br>[wrongsounds](https://github.com/wrongsounds/chiaki-for-samsung-tv) | PlayStation Remote Play for Samsung TVs from 2016 on, with a new TV interface and your phone as a controller. | `v0.6.0` |
 | **Chiaki-Tizen**<br>[Chiaki-Tizen](https://github.com/Trent407/chiaki-tizen) | An open source PlayStation remote play project serving as the next-generation of Chiaki. | `v0.2.0` |
-| **Codewords**<br>[duntik](https://github.com/duntik/tizen_game_codewords) | Word-association game for two teams, 4–24 players: captains give clues from their phones (QR, no app). | `n/a` |
-| **Doodle Party**<br>[duntik](https://github.com/duntik/tizen_game_doodle) | Drawing party game: draw on your phone, everyone guesses on the TV. | `n/a` |
+| **Codewords**<br>[duntik](https://github.com/duntik/tizen_game_codewords) | Word-association game for two teams, 4–24 players: captains give clues from their phones (QR, no app). | `v1.0.0` |
+| **Doodle Party**<br>[duntik](https://github.com/duntik/tizen_game_doodle) | Drawing party game: draw on your phone, everyone guesses on the TV. | `v1.0.0` |
 | **Doom**<br>[dos-ise](https://github.com/dos-ise/doom-tizen) | Doom for Samsung Tizen TVs, based on Chocolate Doom and WebAssembly. | `v1.21` |
 | **EDuke32**<br>[dos-ise](https://github.com/dos-ise/eduke32-tizen) | Duke Nukem 3D for Samsung Tizen TVs, including the shareware episode. | `v0.11` |
 | **Five Letters**<br>[duntik](https://github.com/duntik/tizen_game_5letters) | Guess the five-letter word in six tries with the TV remote: a daily word, free play and hints. | `v1.0.0` |
 | **FreeSerf**<br>[dos-ise](https://github.com/dos-ise/freeserf-tizen) | An open-source recreation of The Settlers 1 (Serf City) compiled to WebAssembly for Samsung Tizen TVs. | `v1.0` |
 | **GameBoy-Emulator**<br>[dos-ise](https://github.com/dos-ise/GB-EMU_Tizen) | A Game Boy (DMG) emulator. | `v1.2.1` |
-| **Geo**<br>[duntik](https://github.com/duntik/tizen_game_geo) | Geography quiz for the family: flags, outlines, capitals and the world map. | `n/a` |
-| **Hat Game**<br>[duntik](https://github.com/duntik/tizen_game_hat) | Team word game: Hat Game, Charades and Alias. | `n/a` |
-| **Mafia**<br>[duntik](https://github.com/duntik/tizen_game_mafia) | Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. | `n/a` |
+| **Geo**<br>[duntik](https://github.com/duntik/tizen_game_geo) | Geography quiz for the family: flags, outlines, capitals and the world map. | `v1.0.0` |
+| **Hat Game**<br>[duntik](https://github.com/duntik/tizen_game_hat) | Team word game: Hat Game, Charades and Alias. | `v1.0.0` |
+| **Mafia**<br>[duntik](https://github.com/duntik/tizen_game_mafia) | Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. | `v1.0.0` |
 | **Moonlight**<br>[OneLiberty](https://github.com/OneLiberty/moonlight-chrome-tizen) | Open-source client for NVIDIA GameStream and Sunshine. | `v1.2.1` |
 | **Moonlight (No Gamemode)**<br>[MrPhaze62](https://github.com/MrPhaze62/moonlight-chrome-tizen-no-gamemode) | Open-source client for NVIDIA GameStream and Sunshine with gamemode disabled. | `samsung_wasm-21031261929` |
 | **Moonlight (Tizen 5.0)**<br>[WMP](https://github.com/WMP/moonlight-tizen50) | Native Moonlight client for NVIDIA GameStream, Sunshine and Wolf on Tizen 5.0 TVs, where the other Moonlight builds do not run: hardware H.264 and HEVC up to 4K, no root. | `v1.0` |
@@ -234,23 +235,23 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Moonlight-Tizen**<br>[BrightCraft](https://github.com/brightcraft/moonlight-tizen) | Open-source client for NVIDIA GameStream and Sunshine Tizen OS 5.5 or higher. | `v2.0.0` |
 | **Padthru**<br>[labanmne](https://github.com/labanmne/padthru) | Play PC games over a long HDMI cable with the controller paired to your TV: shows the PC's HDMI input full screen and forwards the controller to the PC over your network. | `v0.5.0` |
 | **Panorama TV**<br>[Romman-Apps](https://github.com/Romman-Apps/panorama-tv-samsung) | Arabic translation of game subtitles on your Samsung TV. | `v1.0.4` |
-| **Quiz**<br>[duntik](https://github.com/duntik/tizen_game_quiz) | Party quiz for the TV: phones are the answer buttons, ten kinds of rounds, a one-remote mode and a daily ten. | `n/a` |
-| **Quiz Board**<br>[duntik](https://github.com/duntik/tizen_game_quizboard) | Buzzer quiz with a board of themes and prices: phones are the buzzers, a host judges the answers, auction and final. | `n/a` |
+| **Quiz**<br>[duntik](https://github.com/duntik/tizen_game_quiz) | Party quiz for the TV: phones are the answer buttons, ten kinds of rounds, a one-remote mode and a daily ten. | `v1.0.0` |
+| **Quiz Board**<br>[duntik](https://github.com/duntik/tizen_game_quizboard) | Buzzer quiz with a board of themes and prices: phones are the buzzers, a host judges the answers, auction and final. | `v1.0.0` |
 | **ReCaption**<br>[ReCaptionAS](https://github.com/ReCaptionAS/recaption-tv) | Shows translated game subtitles in a bar over the game on the TV; needs the ReCaption app on an Android phone, iPhone or PC on the same network, which reads and translates the subtitles. | `e946614` |
 | **RetroArch**<br>[Sype0](https://github.com/Sype0/retroarch-tizen) | RetroArch (libretro WebAssembly) for Samsung Tizen 6.5+ TVs: remote-driven launcher, gamepad support, ROMs from a USB drive or a network folder. | `v0.3.4` |
 | **RetroArch (dust-7)**<br>[dust-7](https://github.com/dust-7/retroarch-tizen) | Tizen port of RetroArch, for Samsung TVs running Tizen OS 5.5 and above. | `v0.4.0` |
 | **RetroTV**<br>[guhcostan](https://github.com/guhcostan/retro-tv) | Retro game console for Samsung Tizen 5.0+ TVs: WebAssembly emulator cores (jsnes and kazuki-4ys builds, hash-pinned) downloaded on first use, games copied over the LAN from the project's companion server on a PC, or streamed from that PC. | `5d0cadd` |
-| **Same Wavelength**<br>[duntik](https://github.com/duntik/tizen_game_wavelength) | Team guessing game on a spectrum: one player gives a clue, the team turns the needle on the TV. | `n/a` |
+| **Same Wavelength**<br>[duntik](https://github.com/duntik/tizen_game_wavelength) | Team guessing game on a spectrum: one player gives a clue, the team turns the needle on the TV. | `v1.0.0` |
 | **SARD**<br>[d7ooye](https://github.com/d7ooye/sard-samsung) | Arabic subtitles for console games on your TV, with the SARD phone app. | `v0.3.0` |
 | **ScummVM (unofficial)**<br>[thalesv6](https://github.com/thalesv6/scummvm-tizen) | Unofficial ScummVM port for classic point-and-click adventures, played with the TV remote. | `v0.3.1` |
 | **Shmup Cup**<br>[detain](https://github.com/detain/shmup-cup) | A side-scrolling shoot-'em-up written for the TV remote: nine zones, two ships, sixteen routes and a boss at the end of each. | `ef6605c` |
 | **Snake**<br>[pvk689](https://github.com/pvk689/snake-game-tizen) | Snake game for Samsung Tizen TVs, played with the remote. | `62ccffc` |
-| **Spy**<br>[duntik](https://github.com/duntik/tizen_game_spy) | Party game for 3–12 players: everyone knows the secret place except the spy. | `n/a` |
-| **Timeline**<br>[duntik](https://github.com/duntik/tizen_game_timeline) | Family party game: put history, inventions, space, film and music events in order on one timeline. | `n/a` |
+| **Spy**<br>[duntik](https://github.com/duntik/tizen_game_spy) | Party game for 3–12 players: everyone knows the secret place except the spy. | `v1.0.0` |
+| **Timeline**<br>[duntik](https://github.com/duntik/tizen_game_timeline) | Family party game: put history, inventions, space, film and music events in order on one timeline. | `v1.0.0` |
 | **Tizen Steam Link**<br>[pebeto](https://github.com/pebeto/tizen-steam-link) | Unofficial Steam Link client for Samsung Tizen 5.5+ TVs: streams games from Steam on a PC or Steam Deck, with the TV's hardware decoder and controllers, keyboard and mouse passed through. | `v0.5.0` |
 | **TransportTycoonDeluxe**<br>[dos-ise](https://github.com/dos-ise/openttd-tizen) | OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe. | `v15.3` |
 | **Vibelight**<br>[OpenstreamCo](https://github.com/OpenstreamCo/Vibelight-for-Tizen) | Native Moonlight client for Samsung TVs with Tizen 7 or newer, written from scratch in C# for low latency: H.264, HEVC and AV1 up to 4K60, HDR10, gamepads, keyboard and mouse. | `v1.3.0` |
-| **Who Am I?**<br>[duntik](https://github.com/duntik/tizen_game_whoami) | Forehead guessing game for 2–12 players: your phone shows a name everyone sees but you. | `n/a` |
+| **Who Am I?**<br>[duntik](https://github.com/duntik/tizen_game_whoami) | Forehead guessing game for 2–12 players: your phone shows a name everyone sees but you. | `v1.0.0` |
 
 </details>
 
