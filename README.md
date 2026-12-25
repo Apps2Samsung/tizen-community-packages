@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-243-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-255-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -108,12 +108,12 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Air Player** `Paid`<br>[Air Player](https://github.com/digiplayer001/airplayer.net) | IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. | `v1.3.5` |
 | **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v2.5.9` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.59` |
-| **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.3-tizen` |
+| **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.4-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `02a10bf` |
 | **DefinitiveTV**<br>[Lucjedi](https://github.com/lucjedi/DefinitiveTV) | IPTV player for Xtream Codes and M3U lists: live TV with EPG, movies and series, multi-audio, styled subtitles, parental control and 15 languages. | `v1.1.8` |
 | **DRSAT PRO** `Paid`<br>[DRSAT PRO](https://github.com/muathlahlabat/DRSAT-PRO-Samsung) | Player for your own M3U or Xtream playlists, managed at pro.drnablus.com. | `v1.0.12` |
 | **EN TV Player**<br>[Nur-allhi](https://github.com/Nur-allhi/en-tvplayer) | IPTV player for Samsung Tizen TVs with DRM support, M3U/M3U8 playlists, groups and live TV. | `v3.2.0` |
-| **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v3.0.12` |
+| **Famcue**<br>[Famcue](https://github.com/VMrenato/famcue-downloads) | Free IPTV player for your own M3U and Xtream lists and Stremio addons: live TV with a guide, catch-up, movies and series, profiles, set up from your phone at famcue.app. | `v3.0.15` |
 | **FLOH IPTV**<br>[kingflooow](https://github.com/kingflooow/floh-iptv) | A fast IPTV player for Samsung TVs. | `v1.8.1` |
 | **Free Player** `Paid`<br>[Amedeo2027](https://github.com/Amedeo2027/free-player) | 7-day free trial, then one-time €4.99 lifetime activation. | `v1.17.6` |
 | **HackTV**<br>[kosmodrey](https://github.com/kosmodrey/hackTV) | IPTV client for Samsung Tizen TVs. | `bf27ba9` |
@@ -209,16 +209,22 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🎮 Games & emulators</b> (26)</summary>
+<summary><b>🎮 Games & emulators</b> (38)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **Chiaki for Samsung TV**<br>[wrongsounds](https://github.com/wrongsounds/chiaki-for-samsung-tv) | PlayStation Remote Play for Samsung TVs from 2016 on, with a new TV interface and your phone as a controller. | `v0.6.0` |
 | **Chiaki-Tizen**<br>[Chiaki-Tizen](https://github.com/Trent407/chiaki-tizen) | An open source PlayStation remote play project serving as the next-generation of Chiaki. | `v0.2.0` |
+| **Codewords**<br>[duntik](https://github.com/duntik/tizen_game_codewords) | Word-association game for two teams, 4–24 players: captains give clues from their phones (QR, no app). | `n/a` |
+| **Doodle Party**<br>[duntik](https://github.com/duntik/tizen_game_doodle) | Drawing party game: draw on your phone, everyone guesses on the TV. | `n/a` |
 | **Doom**<br>[dos-ise](https://github.com/dos-ise/doom-tizen) | Doom for Samsung Tizen TVs, based on Chocolate Doom and WebAssembly. | `v1.21` |
 | **EDuke32**<br>[dos-ise](https://github.com/dos-ise/eduke32-tizen) | Duke Nukem 3D for Samsung Tizen TVs, including the shareware episode. | `v0.11` |
+| **Five Letters**<br>[duntik](https://github.com/duntik/tizen_game_5letters) | Guess the five-letter word in six tries with the TV remote: a daily word, free play and hints. | `v1.0.0` |
 | **FreeSerf**<br>[dos-ise](https://github.com/dos-ise/freeserf-tizen) | An open-source recreation of The Settlers 1 (Serf City) compiled to WebAssembly for Samsung Tizen TVs. | `v1.0` |
 | **GameBoy-Emulator**<br>[dos-ise](https://github.com/dos-ise/GB-EMU_Tizen) | A Game Boy (DMG) emulator. | `v1.2.1` |
+| **Geo**<br>[duntik](https://github.com/duntik/tizen_game_geo) | Geography quiz for the family: flags, outlines, capitals and the world map. | `n/a` |
+| **Hat Game**<br>[duntik](https://github.com/duntik/tizen_game_hat) | Team word game: Hat Game, Charades and Alias. | `n/a` |
+| **Mafia**<br>[duntik](https://github.com/duntik/tizen_game_mafia) | Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. | `n/a` |
 | **Moonlight**<br>[OneLiberty](https://github.com/OneLiberty/moonlight-chrome-tizen) | Open-source client for NVIDIA GameStream and Sunshine. | `v1.2.1` |
 | **Moonlight (No Gamemode)**<br>[MrPhaze62](https://github.com/MrPhaze62/moonlight-chrome-tizen-no-gamemode) | Open-source client for NVIDIA GameStream and Sunshine with gamemode disabled. | `samsung_wasm-21031261929` |
 | **Moonlight (Tizen 5.0)**<br>[WMP](https://github.com/WMP/moonlight-tizen50) | Native Moonlight client for NVIDIA GameStream, Sunshine and Wolf on Tizen 5.0 TVs, where the other Moonlight builds do not run: hardware H.264 and HEVC up to 4K, no root. | `v1.0` |
@@ -228,17 +234,23 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Moonlight-Tizen**<br>[BrightCraft](https://github.com/brightcraft/moonlight-tizen) | Open-source client for NVIDIA GameStream and Sunshine Tizen OS 5.5 or higher. | `v2.0.0` |
 | **Padthru**<br>[labanmne](https://github.com/labanmne/padthru) | Play PC games over a long HDMI cable with the controller paired to your TV: shows the PC's HDMI input full screen and forwards the controller to the PC over your network. | `v0.5.0` |
 | **Panorama TV**<br>[Romman-Apps](https://github.com/Romman-Apps/panorama-tv-samsung) | Arabic translation of game subtitles on your Samsung TV. | `v1.0.4` |
+| **Quiz**<br>[duntik](https://github.com/duntik/tizen_game_quiz) | Party quiz for the TV: phones are the answer buttons, ten kinds of rounds, a one-remote mode and a daily ten. | `n/a` |
+| **Quiz Board**<br>[duntik](https://github.com/duntik/tizen_game_quizboard) | Buzzer quiz with a board of themes and prices: phones are the buzzers, a host judges the answers, auction and final. | `n/a` |
 | **ReCaption**<br>[ReCaptionAS](https://github.com/ReCaptionAS/recaption-tv) | Shows translated game subtitles in a bar over the game on the TV; needs the ReCaption app on an Android phone, iPhone or PC on the same network, which reads and translates the subtitles. | `e946614` |
 | **RetroArch**<br>[Sype0](https://github.com/Sype0/retroarch-tizen) | RetroArch (libretro WebAssembly) for Samsung Tizen 6.5+ TVs: remote-driven launcher, gamepad support, ROMs from a USB drive or a network folder. | `v0.3.4` |
 | **RetroArch (dust-7)**<br>[dust-7](https://github.com/dust-7/retroarch-tizen) | Tizen port of RetroArch, for Samsung TVs running Tizen OS 5.5 and above. | `v0.4.0` |
 | **RetroTV**<br>[guhcostan](https://github.com/guhcostan/retro-tv) | Retro game console for Samsung Tizen 5.0+ TVs: WebAssembly emulator cores (jsnes and kazuki-4ys builds, hash-pinned) downloaded on first use, games copied over the LAN from the project's companion server on a PC, or streamed from that PC. | `5d0cadd` |
+| **Same Wavelength**<br>[duntik](https://github.com/duntik/tizen_game_wavelength) | Team guessing game on a spectrum: one player gives a clue, the team turns the needle on the TV. | `n/a` |
 | **SARD**<br>[d7ooye](https://github.com/d7ooye/sard-samsung) | Arabic subtitles for console games on your TV, with the SARD phone app. | `v0.3.0` |
 | **ScummVM (unofficial)**<br>[thalesv6](https://github.com/thalesv6/scummvm-tizen) | Unofficial ScummVM port for classic point-and-click adventures, played with the TV remote. | `v0.3.1` |
 | **Shmup Cup**<br>[detain](https://github.com/detain/shmup-cup) | A side-scrolling shoot-'em-up written for the TV remote: nine zones, two ships, sixteen routes and a boss at the end of each. | `ef6605c` |
 | **Snake**<br>[pvk689](https://github.com/pvk689/snake-game-tizen) | Snake game for Samsung Tizen TVs, played with the remote. | `62ccffc` |
+| **Spy**<br>[duntik](https://github.com/duntik/tizen_game_spy) | Party game for 3–12 players: everyone knows the secret place except the spy. | `n/a` |
+| **Timeline**<br>[duntik](https://github.com/duntik/tizen_game_timeline) | Family party game: put history, inventions, space, film and music events in order on one timeline. | `n/a` |
 | **Tizen Steam Link**<br>[pebeto](https://github.com/pebeto/tizen-steam-link) | Unofficial Steam Link client for Samsung Tizen 5.5+ TVs: streams games from Steam on a PC or Steam Deck, with the TV's hardware decoder and controllers, keyboard and mouse passed through. | `v0.5.0` |
 | **TransportTycoonDeluxe**<br>[dos-ise](https://github.com/dos-ise/openttd-tizen) | OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe. | `v15.3` |
 | **Vibelight**<br>[OpenstreamCo](https://github.com/OpenstreamCo/Vibelight-for-Tizen) | Native Moonlight client for Samsung TVs with Tizen 7 or newer, written from scratch in C# for low latency: H.264, HEVC and AV1 up to 4K60, HDR10, gamepads, keyboard and mouse. | `v1.3.0` |
+| **Who Am I?**<br>[duntik](https://github.com/duntik/tizen_game_whoami) | Forehead guessing game for 2–12 players: your phone shows a name everyone sees but you. | `n/a` |
 
 </details>
 
