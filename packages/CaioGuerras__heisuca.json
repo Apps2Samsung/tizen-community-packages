@@ -1,0 +1,10 @@
+{
+  "name": "Heisuca",
+  "description": "Jellyfin and Plex client for Samsung TVs from 2022 on (Tizen 6.5 or newer), with a Brazilian Portuguese interface. Plays from your own server; no content included.",
+  "category": "media",
+  "repo": "CaioGuerras/heisuca",
+  "repo_label": "Heisuca",
+  "source": "direct",
+  "url": "https://heisuca.docaio.com.br/pacotes/tv/estavel/heisuca-tv.wgt",
+  "output_name": "Heisuca.wgt"
+}
