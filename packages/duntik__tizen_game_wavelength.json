@@ -1,0 +1,12 @@
+{
+  "name": "Same Wavelength",
+  "description": "Team guessing game on a spectrum: one player gives a clue, the team turns the needle on the TV. Two teams or co-op, remote or phones via a QR code. English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_wavelength",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "\\.tpk$", "output_name": "SameWavelength.tpk" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_wavelength/main/wavelength/docs/preview.png"
+}
