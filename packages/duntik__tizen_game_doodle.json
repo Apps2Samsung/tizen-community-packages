@@ -1,0 +1,15 @@
+{
+  "name": "Doodle Party",
+  "description": "Drawing party game: draw on your phone, everyone guesses on the TV. Guess the Drawing and Telephone; phones join by QR code. English/Russian UI.",
+  "category": "games",
+  "repo": "duntik/tizen_game_doodle",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^DoodleParty.*[.]tpk$",
+      "output_name": "DoodleParty.tpk"
+    }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/duntik/tizen_game_doodle/main/risovalka/docs/preview.png"
+}
