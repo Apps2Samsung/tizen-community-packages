@@ -1,0 +1,14 @@
+{
+  "name": "Frame KTV",
+  "description": "Karaoke from your own Frame KTV server (Docker, based on AllKaraoke): lyrics and scoring on the TV, phones scan a QR code to become microphones and song pickers. Chinese interface. Needs a self-hosted server with HTTPS and Tizen 9.0+. Ships with no server and no songs, apart from one self-made example.",
+  "category": "media",
+  "repo": "LeiYi1196/frame-ktv-tizen",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^FrameKTV-.*-unsigned[.]wgt$",
+      "output_name": "FrameKTV.wgt"
+    }
+  ]
+}
