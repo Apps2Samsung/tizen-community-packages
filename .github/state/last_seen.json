@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "2a0e0c77c371e0df82a8f8d58f98661e12c3c86b",
+  "build:pley-media-server/pley@master": "729ae25e9318950910d0ca87ad3e5b15fad24f66",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -47,7 +47,7 @@
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.56",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.59",
-  "release:Artic0din/Auger-Tizen": "v1.0.5",
+  "release:Artic0din/Auger-Tizen": "v1.1.1",
   "release:BQRA/televis-tizen": "2.3.1",
   "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.61.0",
   "release:ChickenTenderer/j-flix": "v1.1.7",
@@ -517,8 +517,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1306",
-  "stale:release:andrearicci93/vetro": "community-1306",
-  "stale:release:christopherklint97/streamvault": "community-1306",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1306"
+  "stale:release:MrSimmo/sonance3": "community-1309",
+  "stale:release:andrearicci93/vetro": "community-1309",
+  "stale:release:christopherklint97/streamvault": "community-1309",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1309"
 }
