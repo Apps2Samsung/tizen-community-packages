@@ -250,9 +250,9 @@
   "release:zabique/RadioActive2Samsung": "v1.0.0",
   "release:zabique/Reolink2Samsung": "v1.1.0",
   "release:zippo-2024/rml-tizen-release": "0.1.2",
-  "direct:Apps2Samsung/tizen-community-packages": "etag:\"76c7abc2fc40f84b17ac2acf306749e29bf1461541ceb65d5600f2f5e6555842\"|mod:|len:3130441",
+  "direct:Apps2Samsung/tizen-community-packages": "etag:|mod:|len:470",
   "direct:CaioGuerras/heisuca": "etag:\"6b2ef5fa-224ac1\"|mod:Fri, 25 Dec 2026 23:02:18 GMT|len:2247361",
-  "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
+  "direct:KaashDev/TVapp": "etag:|mod:|len:469",
   "direct:TizenTVWebApp/TVideoPlayer": "etag:\"5ffe8d0002722208c57393676c1d5d0e8f0e0592c1a511f275505455c2d63349\"|mod:|len:61404893",
   "direct:TizenTVWebApp/TizenTVAudioRecorder": "etag:\"ee5fea95757fb79a31daae30de7054e27323fe8b30e8fca6f38cb195e7f03c02\"|mod:|len:29724428",
   "direct:Viren070/AIOStreams": "etag:\"0x8DF62D1321186C6\"|mod:Fri, 25 Dec 2026 21:51:13 GMT|len:25539778",
@@ -521,8 +521,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1326",
-  "stale:release:andrearicci93/vetro": "community-1326",
-  "stale:release:christopherklint97/streamvault": "community-1326",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1326"
+  "stale:release:MrSimmo/sonance3": "community-1327",
+  "stale:release:andrearicci93/vetro": "community-1327",
+  "stale:release:christopherklint97/streamvault": "community-1327",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1327"
 }
