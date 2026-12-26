@@ -59,7 +59,7 @@
   "release:Kepler75/StremioK": "v2.5.0",
   "release:KirshSaft/TV-Lock": "v1.5.0",
   "release:Knikt/APL-Launcher": "v1.4.3",
-  "release:Knikt/APL-TV": "v3.0.0",
+  "release:Knikt/APL-TV": "v3.0.1",
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.17",
@@ -517,8 +517,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1304",
-  "stale:release:andrearicci93/vetro": "community-1304",
-  "stale:release:christopherklint97/streamvault": "community-1304",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1304"
+  "stale:release:MrSimmo/sonance3": "community-1306",
+  "stale:release:andrearicci93/vetro": "community-1306",
+  "stale:release:christopherklint97/streamvault": "community-1306",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1306"
 }
