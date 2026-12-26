@@ -8,7 +8,18 @@
   "assets": [
     {
       "match": "^couchly-.*\\.tpk$",
+      "variant": "Tizen 10",
       "output_name": "Couchly.tpk"
+    },
+    {
+      "match": "^couchly_tizen6[.]5_9-.*\\.tpk$",
+      "variant": "Tizen 6.5 to 9",
+      "output_name": "Couchly-tizen6.5_9.tpk"
+    },
+    {
+      "match": "^couchly_tizen6-.*\\.tpk$",
+      "variant": "Tizen 6: 2021 TVs",
+      "output_name": "Couchly-tizen6.tpk"
     }
   ]
 }
