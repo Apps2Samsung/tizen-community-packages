@@ -47,7 +47,7 @@
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.56",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.59",
-  "release:Artic0din/Auger-Tizen": "v1.3.0",
+  "release:Artic0din/Auger-Tizen": "v1.4.0",
   "release:BQRA/televis-tizen": "2.3.1",
   "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.61.0",
   "release:ChickenTenderer/j-flix": "v1.1.7",
@@ -517,8 +517,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1310",
-  "stale:release:andrearicci93/vetro": "community-1310",
-  "stale:release:christopherklint97/streamvault": "community-1310",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1310"
+  "stale:release:MrSimmo/sonance3": "community-1311",
+  "stale:release:andrearicci93/vetro": "community-1311",
+  "stale:release:christopherklint97/streamvault": "community-1311",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1311"
 }
