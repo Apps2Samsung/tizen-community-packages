@@ -1,0 +1,14 @@
+{
+  "name": "Vinyl 唱片机",
+  "description": "Record player for your own Navidrome server, driven by the remote: turntable with synced lyrics, album wall, artists as a record crate grouped by genre, automatic playlists, FLAC playback. Chinese interface. Needs Tizen 9.0+; tested on one TV (The Frame). Ships with no music or server.",
+  "category": "media",
+  "repo": "LeiYi1196/vinyl-tizen",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^Vinyl-.*-unsigned[.]wgt$",
+      "output_name": "Vinyl.wgt"
+    }
+  ]
+}
