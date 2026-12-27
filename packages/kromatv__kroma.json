@@ -6,6 +6,7 @@
   "source": "release",
   "branch": "main",
   "assets": [
-    { "match": "^KROMA-tizen-[0-9.]+[.]wgt$", "output_name": "KROMA.wgt" }
+    { "match": "^KROMA-tizen-[0-9.]+[.]wgt$", "variant": "Web app (Tizen 3.0+)", "output_name": "KROMA.wgt" },
+    { "match": "^KROMA-tizen-[0-9.]+[.]tpk$", "variant": "Native (Tizen 6.0+)", "output_name": "KROMA-native.tpk" }
   ]
 }
