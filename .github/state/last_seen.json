@@ -444,7 +444,7 @@
   "config:release:janrydzewski/kick-tv-2.0": "cb85c20f71e895c0",
   "config:release:josepvarela/OsmTwichPlayer": "6aac09e421ed216c",
   "config:release:kingflooow/floh-iptv": "bb1c6e5df427e704",
-  "config:release:kromatv/kroma": "9672f98cc895ccf5",
+  "config:release:kromatv/kroma": "c72d1995164ed418",
   "config:release:labanmne/padthru": "5f8dc655a00fd832",
   "config:release:lucjedi/DefinitiveTV": "447b28b40684772e",
   "config:release:lumiertv/lumiertv-tizen": "bb2e0fb796e17f13",
@@ -529,8 +529,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1343",
-  "stale:release:andrearicci93/vetro": "community-1343",
-  "stale:release:christopherklint97/streamvault": "community-1343",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1343"
+  "stale:release:MrSimmo/sonance3": "community-1344",
+  "stale:release:andrearicci93/vetro": "community-1344",
+  "stale:release:christopherklint97/streamvault": "community-1344",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1344"
 }
