@@ -1,0 +1,14 @@
+{
+  "name": "ArtMode",
+  "description": "Open Samsung's built-in Art app from the TV's app list, even when its shortcut is missing. Requires a TV with the Art app installed and permission to launch it. Tested on the 2022 QN800B.",
+  "category": "home",
+  "repo": "Carlgpgames/ArtMode",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^ArtMode-[0-9]+[.][0-9]+[.][0-9]+[.]wgt$",
+      "output_name": "ArtMode.wgt"
+    }
+  ]
+}
