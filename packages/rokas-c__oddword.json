@@ -1,0 +1,15 @@
+{
+  "name": "Oddword",
+  "description": "Local party game for 3 to 16 players: scan a QR code to join from your phone, get secret words, give clues, bluff and vote out the impostors. The TV hosts the game on your own Wi-Fi, no account or server. Tizen 8.0 or newer.",
+  "category": "games",
+  "repo": "rokas-c/oddword",
+  "source": "release",
+  "branch": "main",
+  "cert_level": "partner",
+  "assets": [
+    {
+      "match": "^Oddword-Samsung-TV-[0-9.]+[.]wgt$",
+      "output_name": "Oddword-Samsung-TV.wgt"
+    }
+  ]
+}
