@@ -222,6 +222,7 @@
   "release:reisxd/HyperTizen": "v1.0.0",
   "release:reisxd/TizenBrew": "v2.0.5",
   "release:rfsmason/immich-tv-for-samsung": "v0.1.2-beta.3",
+  "release:rokas-c/oddword": "v1.4.4",
   "release:sanwhere/sky-iptv-tizen": "v1.1.1",
   "release:sfsdffesfsfg-cloud/tacplayer": "v0.1.0",
   "release:shayanline/OpenIPTV": "2.3.4",
@@ -484,6 +485,7 @@
   "config:release:reisxd/HyperTizen": "285843a688c535b6",
   "config:release:reisxd/TizenBrew": "554575312a670b24",
   "config:release:rfsmason/immich-tv-for-samsung": "75cdf5fd7e62f155",
+  "config:release:rokas-c/oddword": "f9a9b78a432d1104",
   "config:release:sanwhere/sky-iptv-tizen": "5c4031ad6d3d405c",
   "config:release:sfsdffesfsfg-cloud/tacplayer": "6d1c4ae8460ef0cc",
   "config:release:shayanline/OpenIPTV": "aabf27084137141e",
@@ -523,8 +525,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1330",
-  "stale:release:andrearicci93/vetro": "community-1330",
-  "stale:release:christopherklint97/streamvault": "community-1330",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1330"
+  "stale:release:MrSimmo/sonance3": "community-1331",
+  "stale:release:andrearicci93/vetro": "community-1331",
+  "stale:release:christopherklint97/streamvault": "community-1331",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1331"
 }
