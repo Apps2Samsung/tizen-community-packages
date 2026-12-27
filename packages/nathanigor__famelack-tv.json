@@ -1,0 +1,11 @@
+{
+  "name": "Famelack TV (Unofficial)",
+  "description": "Unofficial Tizen client for the public Famelack TV and radio catalog (English, Portuguese, and Spanish). Not affiliated with Famelack; streams and availability belong to Famelack and their sources.",
+  "category": "iptv",
+  "repo": "nathanigor/famelack-tv",
+  "repo_label": "nathanigor",
+  "source": "release",
+  "branch": "main",
+  "output_name": "FamelackTV.wgt",
+  "preview_image": "https://raw.githubusercontent.com/nathanigor/famelack-tv/main/docs/screenshots/en-home.png"
+}
