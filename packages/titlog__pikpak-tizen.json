@@ -1,0 +1,16 @@
+{
+  "name": "PikPak",
+  "description": "Unofficial PikPak client for Samsung Tizen 5.0+ TVs: sign in by QR code and play the videos in your own drive with the remote. MP4 and MKV streamed while downloading, up to 4K HEVC, with subtitles, audio tracks and watch history shared with your phone. English and Chinese UI. Updates itself.",
+  "category": "streaming",
+  "repo": "titlog/pikpak-tizen",
+  "source": "release",
+  "flags": ["self-updating"],
+  "branch": "master",
+  "assets": [
+    {
+      "match": "pikpak-tizen-.*[.]wgt$",
+      "output_name": "PikPak.wgt"
+    }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/titlog/pikpak-tizen/master/docs/screenshots/en-01-files.jpg"
+}
