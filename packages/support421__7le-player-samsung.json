@@ -1,0 +1,19 @@
+{
+  "name": "7LE Player",
+  "description": "Free IPTV player for Samsung TVs from 2021 on (Tizen 6.0 or newer): live TV, movies and series from your own Xtream Codes login. Search, favorites and continue watching, in Arabic and English. No channels included.",
+  "category": "iptv",
+  "repo": "support421/7le-player-samsung",
+  "repo_label": "7LE Player",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^7LE-Player-Samsung[.]wgt$",
+      "output_name": "7LE-Player.wgt"
+    }
+  ],
+  "flags": [
+    "closed-source"
+  ],
+  "preview_image": "https://raw.githubusercontent.com/support421/7le-player-samsung/main/home.png"
+}
