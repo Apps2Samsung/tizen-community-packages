@@ -120,6 +120,7 @@
   "release:abdok30303-coder/abrar": "v1.0.89",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.372",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.1.4-tizen",
+  "release:alfrededison/ElegantFrame": "v1.2.0",
   "release:alibasha1212/makka-iptv-pro-tizen": "v1.0.0",
   "release:alibasha1212/moka1212": "v4.0.0",
   "release:alibasha1212/nova-v2-iptv-tizen": "v1.0.0",
@@ -260,7 +261,7 @@
   "direct:KaashDev/TVapp": "etag:\"fb2c8f15fdce92231027555f26245016e87050b2173c8af340805c37fd8cd3af\"|mod:|len:979034",
   "direct:TizenTVWebApp/TVideoPlayer": "etag:\"5ffe8d0002722208c57393676c1d5d0e8f0e0592c1a511f275505455c2d63349\"|mod:|len:61404893",
   "direct:TizenTVWebApp/TizenTVAudioRecorder": "etag:\"ee5fea95757fb79a31daae30de7054e27323fe8b30e8fca6f38cb195e7f03c02\"|mod:|len:29724428",
-  "direct:Viren070/AIOStreams": "etag:\"0x8DF62D1321186C6\"|mod:Fri, 25 Dec 2026 21:51:13 GMT|len:25539778",
+  "direct:Viren070/AIOStreams": "etag:\"0x8DF64E29D2279A9\"|mod:Mon, 28 Dec 2026 13:00:57 GMT|len:25539922",
   "direct:futo-org/fcast": "etag:\"ffdc59301ed48f6a265c93ec27b7b263\"|mod:Wed, 08 Oct 2025 17:07:02 GMT|len:6669120",
   "direct:ihovsky/Reelo": "etag:\"6b322343-d688d1\"|mod:Mon, 28 Dec 2026 08:52:19 GMT|len:14059729",
   "direct:jhassan8/crunchyroll-tizen": "etag:\"76ace9fae2464614dcd53b068541e9d5bc6d67bea6c673b85b7e550ea564eb36\"|mod:|len:1200086",
@@ -386,6 +387,7 @@
   "config:release:abdok30303-coder/abrar": "50cce0f136c42bd9",
   "config:release:abdok30303-coder/apl-plus-musalla": "7ba581e256d25e66",
   "config:release:ahmad-crossplatform/bro-tv-installables": "d3373c279e7d5d02",
+  "config:release:alfrededison/ElegantFrame": "12148045707b8f41",
   "config:release:alibasha1212/makka-iptv-pro-tizen": "6e79e79191aacfd0",
   "config:release:alibasha1212/moka1212": "9b434906c87ea229",
   "config:release:alibasha1212/nova-v2-iptv-tizen": "94f2a506626df4b0",
@@ -531,8 +533,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1357",
-  "stale:release:andrearicci93/vetro": "community-1357",
-  "stale:release:christopherklint97/streamvault": "community-1357",
-  "stale:release:iqui27/nuvio-native-legacy": "community-1357"
+  "stale:release:MrSimmo/sonance3": "community-1358",
+  "stale:release:andrearicci93/vetro": "community-1358",
+  "stale:release:christopherklint97/streamvault": "community-1358",
+  "stale:release:iqui27/nuvio-native-legacy": "community-1358"
 }
