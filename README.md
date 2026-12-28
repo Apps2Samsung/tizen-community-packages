@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-267-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-268-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -75,7 +75,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Pelagica**<br>[PelagicaApp](https://github.com/PelagicaApp/pelagica) | A modern web, desktop and TV client for Jellyfin | `4.20.0` |
 | **Phlix**<br>[detain](https://github.com/detain/phlix-tizen-client) | Samsung Tizen TV client for the Phlix media server: HLS streaming and spatial navigation. | `latest` |
 | **PlayerAVPlay**<br>[yadPe](https://github.com/yadPe/PlayerAVPlay) | AVPlayer app | `latest` |
-| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `8a62748` |
+| **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `361bd70` |
 | **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-23` |
 | **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.5.9` |
 | **RadioActive2Samsung**<br>[zabique](https://github.com/zabique/RadioActive2Samsung) | Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages. | `v1.0.0` |
@@ -108,7 +108,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **Air Player** `Paid`<br>[Air Player](https://github.com/digiplayer001/airplayer.net) | IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. | `v1.3.5` |
-| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v3.8.4` |
+| **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v3.8.5` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.60` |
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.4-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `248b912` |
@@ -150,7 +150,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **TV Hub**<br>[developerdmar-cpu](https://github.com/developerdmar-cpu/TV-Hub) | A free IPTV player for Samsung Smart TVs, featuring Xtream Codes login and easy access to Live TV, Movies, and Series through a clean, modern interface. | `v2.1.0` |
 | **TV IPTV**<br>[arifstia](https://github.com/arifstia/tv-iptv) | IPTV player for Samsung Tizen TVs with M3U/M3U8 playlists, Xtream Codes, XMLTV EPG, programme reminders, stream info and six colour themes. | `v2.3.1` |
 | **TVapp**<br>[KaashDev](https://github.com/KaashDev/TVapp) | Enable seamless playback of HLS/m3u8 streams as channels. | `latest` |
-| **TZ Play**<br>[michaellrz](https://github.com/michaellrz/TzPlay-app) | IPTV player for Samsung TVs with Tizen 6.0+: Xtream Codes and M3U, live TV, guide, movies and series. | `v1.3.3` |
+| **TZ Play**<br>[michaellrz](https://github.com/michaellrz/TzPlay-app) | IPTV player for Samsung TVs with Tizen 6.0+: Xtream Codes and M3U, live TV, guide, movies and series. | `v1.3.4` |
 | **VexonTV**<br>[VexonTV](https://github.com/DvzZDev/VexonTV) | Live TV player for Samsung Tizen TVs: M3U, Xtream Codes and Stalker portals, provider EPG and a remote-first interface. | `9aa670e` |
 | **VortixTV**<br>[Rusty24h](https://github.com/Rusty24h/VortixTV) | All in one IPTV player supporting Stalker MAG portals, Xtream Codes, M3U/M3U8, and MPEG-DASH (Widevine, PlayReady & ClearKey DRM). | `2.3.3` |
 | **WEMIN TV Player**<br>[Shicknovz](https://github.com/Shicknovz/WEMIN_TV_Player) | Player for Samsung Tizen 5.5+ based on Saimo TV (MIT). | `v0.4.0` |
@@ -197,7 +197,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **StremioK**<br>[Kepler75](https://github.com/Kepler75/StremioK) | Stremio-addon streaming client for Samsung Tizen 2.4+ TVs: catalogs, sources and subtitles from your addons, Jellyfin/Emby/Plex, IPTV (M3U, Xtream, Stalker, TV guide), YouTube, USB and network folders (WebDAV, SMB, DLNA), Trakt and Stremio sync, Nuvio plugins, profiles, Home Assistant MQTT, 18 languages. | `v2.5.1` |
 | **Telegram Videos**<br>[titlog](https://github.com/titlog/telegram-tizen) | Plays the videos in your Telegram groups and channels on Samsung Tizen 6.0+ TVs: QR sign-in, several accounts, MP4 and MKV streamed while downloading, audio tracks and subtitles, search across chats. | `v1.4.4` |
 | **Tizen5YouTube**<br>[wwns](https://github.com/wwns/Tizen5YouTube) | Tizen 5.0 fork of YouTube for Tizen with Polish and English UI localization, exit confirmation lifecycle fixes, and pre-filtered 1280x720 icons. | `v1.0.0` |
-| **TizenTube 2.4 Native**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-2.4-Native) | YouTube client with SponsorBlock for Samsung TVs running Tizen 2.4, with a custom remote-friendly interface and native hardware playback. | `v1.1.1` |
+| **TizenTube 2.4 Native**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-2.4-Native) | YouTube client with SponsorBlock for Samsung TVs running Tizen 2.4, with a custom remote-friendly interface and native hardware playback. | `v1.1.2` |
 | **TizenTube Old Tizen**<br>[numbereleven-a](https://github.com/numbereleven-a/TizenTube-old-tizen) | Standalone YouTube with SponsorBlock for older Samsung TVs (Tizen 2.4 and 3.0). | `v2.6.0` |
 | **TizenTube Shadow**<br>[peteramir](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0) | Fork of TizenTube standalone (v2.0.1) tuned for Tizen 4.0 TVs: working play/pause keys, word-by-word subtitles, an Arabic keyboard and other fixes. | `v2.0.1-shadow.1` |
 | **TizenTubeX**<br>[REFFIXX](https://github.com/REFFIXX/TizenTubeX) | YouTube without ads or sponsor segments for Samsung TVs, with hardware 4K HDR playback. | `v2.0.2` |
@@ -324,7 +324,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🛠️ Tools & system</b> (21)</summary>
+<summary><b>🛠️ Tools & system</b> (22)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
@@ -336,6 +336,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Overscan for Hue**<br>[burkben](https://github.com/burkben/Overscan) | Syncs Philips Hue lights with the TV picture. | `v1.2.11` |
 | **Rainbow Music Led**<br>[zippo-2024](https://github.com/zippo-2024/rml-tizen-release) | Ambient light for Samsung TVs (2020+) with Skydimond-WiFi controllers: reads the TV picture (video plane, PPI under DRM) and drives the strip; effects, several controllers, remote-friendly launcher. | `0.1.2` |
 | **Samsung Tizen Local Agent**<br>[molhamalnasr](https://github.com/molhamalnasr/samsung-tizen-local) | 100% local companion background service for Home Assistant providing instant foreground app telemetry, app launch/kill RPC, and 60s on-TV Pair Mode. | `v0.6.1` |
+| **Seedpipe**<br>[lieranderl](https://github.com/lieranderl/seedpipe) | BitTorrent streaming server that runs on the TV itself: turns a magnet link, .torrent file or info hash into an HTTP stream for players such as Lampa. | `v1.8.0` |
 | **Tailscale**<br>[PatrickSt1991](https://github.com/PatrickSt1991/tailscale-tizen) | Tailscale exit-node app for Samsung Tizen TV (experimental; advertises the TV as a tailnet exit node). | `tpk-f3a7b39` |
 | **Tizen Debug App**<br>[no-cover](https://github.com/no-cover/tizendebugapp) | Developer toolkit for troubleshooting apps and monitoring system state on real Samsung Tizen TV hardware. | `1.0.0` |
 | **Tizen OS Ambilight**<br>[exzos28](https://github.com/exzos28/tizen-os-ambilight) | DIY ambilight: reads the screen-edge colors from the TV's video processor and streams them to an ESP32 LED controller or HyperHDR; the launcher shows whether your TV supports capture. | `v1.6.0` |
