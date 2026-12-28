@@ -1,6 +1,6 @@
 {
   "name": "YesMusic",
-  "description": "YouTube Music client for Samsung Tizen 6+ TVs with a 60 FPS GPU visualizer, personalized mixes, synchronized queue, lyrics, video mode and SponsorBlock. Based on OmegaTube.",
+  "description": "Ad-free YouTube Music client for Samsung TVs with personalized mixes, mood & chart discovery, synced watch history & queue, lyrics, video toggle and audio visualizer (based on OmegaTube).",
   "category": "streaming",
   "repo": "sarthakpan/YesMusic",
   "source": "release",
