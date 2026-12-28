@@ -1,0 +1,14 @@
+{
+  "name": "YesMusic",
+  "description": "Native YouTube Music client for Samsung Tizen 6.0+ TVs with a 60 FPS GPU audio visualizer, personalized mixes, synchronized queue, lyrics, video mode and SponsorBlock.",
+  "category": "streaming",
+  "repo": "sarthakpan/YesMusic",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^org\\.yesmusic\\.app-.*\\.tpk$",
+      "output_name": "YesMusic.tpk"
+    }
+  ]
+}
