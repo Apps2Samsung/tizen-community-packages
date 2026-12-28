@@ -1,6 +1,6 @@
 {
   "name": "VidiList - IPTV Player",
-  "description": "Plays user-provided M3U and Xtream playlists with XMLTV programme guide, favourites and local phone transfer. No channels, subscriptions or streams included. Uses MIT-licensed components from shayanline/OpenIPTV.",
+  "description": "Plays user-provided M3U and Xtream playlists with XMLTV programme guide, favourites and local phone transfer. No channels, subscriptions or streams included.",
   "category": "iptv",
   "flags": [
     "closed-source"
