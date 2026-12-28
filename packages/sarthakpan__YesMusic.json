@@ -1,0 +1,14 @@
+{
+  "name": "YesMusic",
+  "description": "YouTube Music client for Samsung Tizen 6+ TVs with a 60 FPS GPU visualizer, personalized mixes, synchronized queue, lyrics, video mode and SponsorBlock. Based on OmegaTube.",
+  "category": "streaming",
+  "repo": "sarthakpan/YesMusic",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^org\\.yesmusic\\.app-.*\\.tpk$",
+      "output_name": "YesMusic.tpk"
+    }
+  ]
+}
