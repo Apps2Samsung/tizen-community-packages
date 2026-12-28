@@ -1,0 +1,12 @@
+{
+  "name": "ElegantFrame",
+  "description": "Home screen for Samsung The Frame and other Samsung TVs (Tizen 5.5+): clock, your apps and HDMI inputs, with a Vietnamese lunar calendar and weather as side pages, over Bing's daily photo or your family photos, in a choice of themes. A background service brings it back when you leave an app and stays out of the way of Art Mode. Set up from your phone. Vietnamese and English UI. Includes code from Nhà Mình and AeroTizen.",
+  "category": "home",
+  "repo": "alfrededison/ElegantFrame",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^ElegantFrame-[0-9.]+[.]wgt$", "output_name": "ElegantFrame.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/alfrededison/ElegantFrame/main/docs/screens/home-en.jpg"
+}
