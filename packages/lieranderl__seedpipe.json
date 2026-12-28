@@ -1,0 +1,9 @@
+{
+  "name": "Seedpipe",
+  "description": "turns a magnet link, .torrent file or info hash into an HTTP stream",
+  "category": "streaming",
+  "repo": "lieranderl/seedpipe",
+  "source": "release",
+  "branch": "main",
+  "output_name": "seedpipe-1.8.0-samsung-tizen.tpk"
+}
