@@ -1,9 +1,12 @@
 {
   "name": "TZ Play",
-  "description": "Player para Samsung Tizen 6.0+: Xtream Codes e M3U, ao vivo, guia, filmes e séries. Não inclui lista.",
+  "description": "IPTV player for Samsung TVs with Tizen 6.0+: Xtream Codes and M3U, live TV, guide, movies and series. No playlist included. Portuguese and English UI.",
   "category": "iptv",
+  "flags": ["closed-source"],
   "repo": "michaellrz/TzPlay-app",
   "source": "release",
   "branch": "main",
-  "output_name": "TzPlay.wgt"
+  "assets": [
+    { "match": "^TzPlay-[0-9.]+[.]wgt$", "output_name": "TzPlay.wgt" }
+  ]
 }
