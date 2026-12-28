@@ -5,6 +5,7 @@
   "repo": "rokas-c/oddword",
   "source": "release",
   "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/rokas-c/oddword/main/docs/screenshots/samsung-tv.png",
   "cert_level": "partner",
   "assets": [
     {
