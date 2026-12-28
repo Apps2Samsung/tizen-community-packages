@@ -1,7 +1,7 @@
 {
   "name": "Seedpipe",
   "description": "BitTorrent streaming server that runs on the TV itself: turns a magnet link, .torrent file or info hash into an HTTP stream for players such as Lampa. Torrents are added from a phone in its web console. Ships no search or content sources. Needs a 2021 or newer TV (Tizen 6.0+).",
-  "category": "tools",
+  "category": "streaming",
   "repo": "lieranderl/seedpipe",
   "source": "release",
   "branch": "main",
