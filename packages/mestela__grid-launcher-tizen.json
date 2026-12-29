@@ -1,0 +1,15 @@
+{
+  "name": "Grid Launcher",
+  "description": "Minimal icon-grid home screen: your apps in a grid, HDMI inputs in the bottom row, optional photo screensaver from a NAS. Pairs with Vetro to take over the Home button.",
+  "category": "home",
+  "repo": "mestela/grid-launcher-tizen",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/mestela/grid-launcher-tizen/main/docs/screenshot.png",
+  "assets": [
+    {
+      "match": "^GridLauncher[.]wgt$",
+      "output_name": "GridLauncher.wgt"
+    }
+  ]
+}
