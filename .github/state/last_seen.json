@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "053a31e13e9a0e87be1c674a258cb6f3eafbf2b2",
-  "build:pley-media-server/pley@master": "03cdd7344743f1f5dfe6f4bb9851ba7f80959659",
+  "build:pley-media-server/pley@master": "c8f66cc486ec1fdad85bb7072bd73173984cde51",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -184,7 +184,7 @@
   "release:kingflooow/floh-iptv": "v1.9.0",
   "release:kromatv/kroma": "v0.1.40",
   "release:labanmne/padthru": "v0.5.0",
-  "release:lieranderl/seedpipe": "v1.8.0",
+  "release:lieranderl/seedpipe": "v1.9.0",
   "release:lucjedi/DefinitiveTV": "v1.1.8",
   "release:lumiertv-dev/lumiertv-tizen": "v1.0.7",
   "release:mahmutisik/light-kick-tv": "v1.3.2",
@@ -543,7 +543,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1386",
-  "stale:release:andrearicci93/vetro": "community-1386",
-  "stale:release:christopherklint97/streamvault": "community-1386"
+  "stale:release:MrSimmo/sonance3": "community-1387",
+  "stale:release:andrearicci93/vetro": "community-1387",
+  "stale:release:christopherklint97/streamvault": "community-1387"
 }
