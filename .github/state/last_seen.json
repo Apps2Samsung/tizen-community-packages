@@ -99,6 +99,7 @@
   "release:RitwickVerma/TizenAmbilight": "v1.1.0",
   "release:Romman-Apps/panorama-tv-samsung": "v1.0.4",
   "release:Rusty24h/VortixTV": "2.3.3",
+  "release:SaimoTV/saimo-downloads": "v3.17.2",
   "release:Seagey/couch-tv": "v0.13.45",
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
@@ -374,6 +375,7 @@
   "config:release:RitwickVerma/TizenAmbilight": "76785aa38cf8e857",
   "config:release:Romman-Apps/panorama-tv-samsung": "f3dc4ccc0c0ac334",
   "config:release:Rusty24h/VortixTV": "b82b9f7f5c15dbc2",
+  "config:release:SaimoTV/saimo-downloads": "604d218948ef5d79",
   "config:release:Seagey/couch-tv": "cfac3187f4970fba",
   "config:release:SherrySingh03/settle": "80ad37d438550613",
   "config:release:Shicknovz/WEMIN_TV_Player": "999e2695ba0eb190",
@@ -549,7 +551,7 @@
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1391",
-  "stale:release:andrearicci93/vetro": "community-1391",
-  "stale:release:christopherklint97/streamvault": "community-1391"
+  "stale:release:MrSimmo/sonance3": "community-1392",
+  "stale:release:andrearicci93/vetro": "community-1392",
+  "stale:release:christopherklint97/streamvault": "community-1392"
 }
