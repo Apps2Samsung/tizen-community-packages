@@ -5,6 +5,5 @@
   "repo": "maniac75/highdrift",
   "source": "release",
   "branch": "main",
-  "output_name": "highdrift.wgt",
-  "cert_level": "partner"
+  "output_name": "highdrift.wgt"
 }
