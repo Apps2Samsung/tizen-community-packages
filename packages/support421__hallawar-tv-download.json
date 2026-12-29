@@ -1,0 +1,11 @@
+{
+  "name": "Hallawar Via",
+  "description": "Based on Chiaki for Samsung TV by wrongsounds. Adds an HDMI viewer, local phone pairing, and Arabic dialogue captions and translated menus for PS5 and Xbox, on Tizen 6 or newer. Free to install; translation needs Via or Premium access, with a 24-hour trial code available.",
+  "category": "games",
+  "repo": "support421/hallawar-tv-download",
+  "repo_label": "Hallawar",
+  "source": "direct",
+  "url": "https://7lewar.com/tizen/Hallawar-Via-Samsung.wgt",
+  "output_name": "Hallawar-Via-Samsung.wgt",
+  "flags": ["paid"]
+}
