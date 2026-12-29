@@ -3,11 +3,11 @@
   "description": "IPTV player for your own M3U and Xtream playlists, with TV guide, catch-up, movies, series and subtitles",
   "category": "iptv",
   "flags": ["closed-source"],
-  "repo": "lumiertv/lumiertv-tizen",
+  "repo": "lumiertv-dev/lumiertv-tizen",
   "repo_label": "LumierTV",
   "source": "release",
   "branch": "main",
-  "preview_image": "https://raw.githubusercontent.com/lumiertv/lumiertv-tizen/main/images/live-tv.png",
+  "preview_image": "https://raw.githubusercontent.com/lumiertv-dev/lumiertv-tizen/main/images/live-tv.png",
   "assets": [
     {
       "match": "^LumierTVPlayer-[0-9.]+\\.wgt$",
