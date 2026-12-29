@@ -1,0 +1,12 @@
+{
+  "name": "Luciole",
+  "description": "IPTV player for your own Xtream or M3U subscriptions: live TV with grid guide and mosaic, catch-up, movies and series, library, EN/FR. Works alone or with the Luciole home server (recordings, downloads, web page).",
+  "category": "iptv",
+  "repo": "EmmaDuch/luciole-tv",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^Luciole[.]wgt$", "output_name": "Luciole.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/EmmaDuch/luciole-tv/main/images/presentation-en.png"
+}
