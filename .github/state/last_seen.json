@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "053a31e13e9a0e87be1c674a258cb6f3eafbf2b2",
-  "build:pley-media-server/pley@master": "f2a48e928d24be47ef01b977ac4a64b95a6a9e07",
+  "build:pley-media-server/pley@master": "f2d7ed06143c8c1c3e71e918ebab4560ea6775e7",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -168,7 +168,7 @@
   "release:enesk4yh4n-lab/TizenTV-Film-Merkezi": "v3.0.0",
   "release:exzos28/reel": "v0.7.3",
   "release:exzos28/tizen-os-ambilight": "v1.6.0",
-  "release:fidoboy/moonlight-tizen-ac3": "v2.1.0",
+  "release:fidoboy/moonlight-tizen-ac3": "v2.1.1",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
   "release:gekomod/kinora": "v0.1.121",
   "release:helalaou/AeroTizen": "launcher-v3.9.0",
@@ -541,7 +541,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1375",
-  "stale:release:andrearicci93/vetro": "community-1375",
-  "stale:release:christopherklint97/streamvault": "community-1375"
+  "stale:release:MrSimmo/sonance3": "community-1377",
+  "stale:release:andrearicci93/vetro": "community-1377",
+  "stale:release:christopherklint97/streamvault": "community-1377"
 }
