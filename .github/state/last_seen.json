@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "053a31e13e9a0e87be1c674a258cb6f3eafbf2b2",
-  "build:pley-media-server/pley@master": "c8f66cc486ec1fdad85bb7072bd73173984cde51",
+  "build:pley-media-server/pley@master": "dcbac285d00be0160a8f64041081bb9a848b61e3",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -46,7 +46,7 @@
   "release:Amedeo2027/noor-ramadan": "v0.1.9",
   "release:Anostraca/couchly": "couchly-v1.1.1",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
-  "release:Apps2Samsung/TV-Store": "v0.3.64",
+  "release:Apps2Samsung/TV-Store": "v0.3.65",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.60",
   "release:Artic0din/Auger-Tizen": "v1.17.1",
   "release:BQRA/televis-tizen": "2.3.1",
@@ -62,7 +62,7 @@
   "release:JungeJ/hourly-art-tv": "v1.3.0",
   "release:Kepler75/StremioK": "v2.5.3",
   "release:KirshSaft/TV-Lock": "v1.5.0",
-  "release:Knikt/APL-Launcher": "v2.0.0",
+  "release:Knikt/APL-Launcher": "v2.1.0",
   "release:Knikt/APL-TV": "v3.8.10",
   "release:LeiYi1196/bili-tv-tizen": "v0.5.3",
   "release:LeiYi1196/frame-ktv-tizen": "v0.2.0",
@@ -549,7 +549,7 @@
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1390",
-  "stale:release:andrearicci93/vetro": "community-1390",
-  "stale:release:christopherklint97/streamvault": "community-1390"
+  "stale:release:MrSimmo/sonance3": "community-1391",
+  "stale:release:andrearicci93/vetro": "community-1391",
+  "stale:release:christopherklint97/streamvault": "community-1391"
 }
