@@ -128,7 +128,7 @@
   "release:andrearicci93/vetro": "v0.7.9",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:arifstia/tv-iptv": "v2.3.1",
-  "release:arifstia/youtube-mod-rust": "v2.5.4",
+  "release:arifstia/youtube-mod-rust": "v2.5.5",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.11",
   "release:cash94/MonoServer": "v2.0.20",
@@ -230,7 +230,7 @@
   "release:rfsmason/immich-tv-for-samsung": "v0.1.2-beta.3",
   "release:rokas-c/oddword": "v1.4.7",
   "release:sanwhere/sky-iptv-tizen": "v1.1.1",
-  "release:sarthakpan/YesMusic": "v1.0.4",
+  "release:sarthakpan/YesMusic": "v1.0.6",
   "release:sfsdffesfsfg-cloud/tacplayer": "v0.1.0",
   "release:shayanline/OpenIPTV": "2.3.4",
   "release:simbasjungles/free-my-tv": "v2.1.0",
@@ -543,8 +543,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1380",
-  "stale:release:andrearicci93/vetro": "community-1380",
-  "stale:release:cash94/MonoServer": "community-1380",
-  "stale:release:christopherklint97/streamvault": "community-1380"
+  "stale:release:MrSimmo/sonance3": "community-1381",
+  "stale:release:andrearicci93/vetro": "community-1381",
+  "stale:release:cash94/MonoServer": "community-1381",
+  "stale:release:christopherklint97/streamvault": "community-1381"
 }

@@ -209,11 +209,11 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Twitch Old Tizen**<br>[numbereleven-a](https://github.com/numbereleven-a/smarttv-twitch-old-tizen) | Twitch client for older Samsung Tizen TVs (2.4/3.0) with 720p/1080p playback fixes for channels that enable 1440p, plus device-code sign-in. | `4.1.9` |
 | **UltimatiumTube**<br>[AdvaithAvinash](https://github.com/AdvaithAvinash/UltimatiumTube) | Ad-free YouTube for Samsung Tizen 5.0 and 5.5 TVs. | `stable-v1.19.4` |
 | **Xenon**<br>[QuarkLabsHQ](https://github.com/QuarkLabsHQ/project-xenon) | Clean, easy-to-use streaming UI for movies, TV shows, and anime on Samsung TVs. | `v1.1.3` |
-| **YesMusic**<br>[sarthakpan](https://github.com/sarthakpan/YesMusic) | Ad-free YouTube Music client for Samsung TVs with personalized mixes, mood & chart discovery, synced watch history & queue, lyrics, video toggle and audio visualizer (based on OmegaTube). | `v1.0.4` |
+| **YesMusic**<br>[sarthakpan](https://github.com/sarthakpan/YesMusic) | Ad-free YouTube Music client for Samsung TVs with personalized mixes, mood & chart discovery, synced watch history & queue, lyrics, video toggle and audio visualizer (based on OmegaTube). | `v1.0.6` |
 | **YouTube Dummy**<br>[no-cover](https://github.com/no-cover/youtube-dummy) | Lightweight wrapper around youtube.com/tv that injects the TizenTube userscript (ad-free, SponsorBlock), handles remote-control navigation and exits cleanly back to Smart Hub. | `1.0.0` |
 | **YouTube for Tizen**<br>[SushyDev](https://github.com/SushyDev/tizen-youtube) | Ad-free YouTube for Samsung TVs, running in Samsung's own Cobalt engine with SponsorBlock, DeArrow and preferred-quality settings. | `v1.6.0` |
 | **YouTube for Tizen (Andre Maiqui)**<br>[andremaiqui](https://github.com/andremaiqui/Tizen-YouTube-Andre-Maiqui) | Fork of SushyDev's YouTube for Tizen with login, proxy and stability fixes. | `v1.6.4` |
-| **YouTube Mod Rust**<br>[arifstia](https://github.com/arifstia/youtube-mod-rust) | Ad-free YouTube TV for Samsung Tizen 6.5+ TVs with SponsorBlock, ad blocking, an on-TV settings menu (quality, subtitles, speed, sleep timer) and a clean watch overlay, built as a Rust/WASM loader (Chromium 80+). | `v2.5.4` |
+| **YouTube Mod Rust**<br>[arifstia](https://github.com/arifstia/youtube-mod-rust) | Ad-free YouTube TV for Samsung Tizen 6.5+ TVs with SponsorBlock, ad blocking, an on-TV settings menu (quality, subtitles, speed, sleep timer) and a clean watch overlay, built as a Rust/WASM loader (Chromium 80+). | `v2.5.5` |
 
 </details>
 
