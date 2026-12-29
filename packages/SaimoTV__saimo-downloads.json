@@ -1,0 +1,14 @@
+{
+  "name": "Saimo TV",
+  "description": "IPTV player in Portuguese for your own M3U and Xtream playlists: live TV, movies, series and radio, with profiles, favorites and resume. No built-in channels.",
+  "category": "iptv",
+  "flags": ["closed-source"],
+  "repo": "SaimoTV/saimo-downloads",
+  "repo_label": "SaimoTV",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://saimo-tv.com.br/comunidade/ao-vivo.jpg",
+  "assets": [
+    { "match": "^SaimoTV-Samsung-Comunidade[.]wgt$", "output_name": "SaimoTV.wgt" }
+  ]
+}
