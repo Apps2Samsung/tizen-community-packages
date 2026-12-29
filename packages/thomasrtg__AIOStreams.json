@@ -1,5 +1,6 @@
 {
   "name": "AIOStreams (thomasrtg)",
+  "enabled": false,
   "description": "Tizen 6 build of AIOStreams, the all-in-one Stremio super-addon for debrid and Usenet sources.",
   "category": "streaming",
   "group": "AIOStreams",
