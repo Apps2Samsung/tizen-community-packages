@@ -119,7 +119,7 @@
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
   "release:abdok30303-coder/abrar": "v1.0.89",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.9.374",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.9.375",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.1.4-tizen",
   "release:alfrededison/ElegantFrame": "v1.2.0",
   "release:alibasha1212/makka-iptv-pro-tizen": "v1.0.0",
@@ -131,7 +131,7 @@
   "release:arifstia/youtube-mod-rust": "v2.5.4",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.11",
-  "release:cash94/MonoServer": "v2.0.19",
+  "release:cash94/MonoServer": "v2.0.20",
   "release:cash94/TorrStream-Tizen": "v1.2.0",
   "release:cbchotaliya-source/STBAir-Samsung-App2Samsung": "v3.5.9",
   "release:chekuhakim/calm-book": "v1.0.0",
@@ -543,7 +543,8 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1379",
-  "stale:release:andrearicci93/vetro": "community-1379",
-  "stale:release:christopherklint97/streamvault": "community-1379"
+  "stale:release:MrSimmo/sonance3": "community-1380",
+  "stale:release:andrearicci93/vetro": "community-1380",
+  "stale:release:cash94/MonoServer": "community-1380",
+  "stale:release:christopherklint97/streamvault": "community-1380"
 }
