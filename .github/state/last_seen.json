@@ -272,6 +272,7 @@
   "direct:ihovsky/Reelo": "etag:\"6b33c7fd-f9979f\"|mod:Tue, 29 Dec 2026 14:47:25 GMT|len:16357279",
   "direct:jhassan8/crunchyroll-tizen": "etag:\"76ace9fae2464614dcd53b068541e9d5bc6d67bea6c673b85b7e550ea564eb36\"|mod:|len:1200086",
   "direct:prog4food/ottplay-foss-thin-clients": "etag:\"0x8DAFBC24D128479\"|mod:Sat, 21 Jan 2023 15:15:16 GMT|len:10090",
+  "direct:support421/hallawar-tv-download": "etag:\"tqpy44x3hb\"|mod:Sun, 27 Dec 2026 19:28:52 GMT|len:1544159",
   "direct:yadPe/PlayerAVPlay": "etag:\"86d18fae091a6bb45afea7897ba07656ac8c1c6123440d25cddd8ca944129b26\"|mod:|len:32385",
   "config:build:Amedeo2027/nour-tv": "da332cea211d603f",
   "config:build:Bryan-Cee/Ambient": "039fb62c4d9056cb",
@@ -544,8 +545,9 @@
   "config:direct:ihovsky/Reelo": "2d73f6138537b11f",
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
+  "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1388",
-  "stale:release:andrearicci93/vetro": "community-1388",
-  "stale:release:christopherklint97/streamvault": "community-1388"
+  "stale:release:MrSimmo/sonance3": "community-1389",
+  "stale:release:andrearicci93/vetro": "community-1389",
+  "stale:release:christopherklint97/streamvault": "community-1389"
 }

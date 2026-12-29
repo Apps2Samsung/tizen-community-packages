@@ -233,7 +233,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **FreeSerf**<br>[dos-ise](https://github.com/dos-ise/freeserf-tizen) | An open-source recreation of The Settlers 1 (Serf City) compiled to WebAssembly for Samsung Tizen TVs. | `v1.0` |
 | **GameBoy-Emulator**<br>[dos-ise](https://github.com/dos-ise/GB-EMU_Tizen) | A Game Boy (DMG) emulator. | `v1.2.1` |
 | **Geo**<br>[duntik](https://github.com/duntik/tizen_game_geo) | Geography quiz for the family: flags, outlines, capitals and the world map. | `v1.1.0` |
-| **Hallawar Via** `Paid`<br>[Hallawar](https://github.com/support421/hallawar-tv-download) | Based on Chiaki for Samsung TV by wrongsounds. | `n/a` |
+| **Hallawar Via** `Paid`<br>[Hallawar](https://github.com/support421/hallawar-tv-download) | Based on Chiaki for Samsung TV by wrongsounds. | `Sun, 27 Dec 2026 19:28:52 GMT` |
 | **Hat Game**<br>[duntik](https://github.com/duntik/tizen_game_hat) | Team word game: Hat Game, Charades and Alias. | `v1.1.0` |
 | **Higher or Lower**<br>[duntik](https://github.com/duntik/tizen_game_higherlower) | Family quiz: is the hidden number higher or lower? | `v1.1.0` |
 | **Mafia**<br>[duntik](https://github.com/duntik/tizen_game_mafia) | Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. | `v1.1.0` |
