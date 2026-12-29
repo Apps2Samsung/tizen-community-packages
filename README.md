@@ -103,11 +103,11 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>📡 IPTV & Live TV</b> (49)</summary>
+<summary><b>📡 IPTV & Live TV</b> (50)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
-| **7LE Player**<br>[7LE Player](https://github.com/support421/7le-player-samsung) | Free IPTV player for Samsung TVs from 2021 on (Tizen 6.0 or newer): live TV, movies and series from your own Xtream Codes login. | `n/a` |
+| **7LE Player**<br>[7LE Player](https://github.com/support421/7le-player-samsung) | Free IPTV player for Samsung TVs from 2021 on (Tizen 6.0 or newer): live TV, movies and series from your own Xtream Codes login. | `v5.0.2` |
 | **Air Player** `Paid`<br>[Air Player](https://github.com/digiplayer001/airplayer.net) | IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. | `v1.3.5` |
 | **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v3.8.8` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.60` |
@@ -153,6 +153,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **TVapp**<br>[KaashDev](https://github.com/KaashDev/TVapp) | Enable seamless playback of HLS/m3u8 streams as channels. | `latest` |
 | **TZ Play**<br>[michaellrz](https://github.com/michaellrz/TzPlay-app) | IPTV player for Samsung TVs with Tizen 6.0+: Xtream Codes and M3U, live TV, guide, movies and series. | `v1.3.4` |
 | **VexonTV**<br>[VexonTV](https://github.com/DvzZDev/VexonTV) | Live TV player for Samsung Tizen TVs: M3U, Xtream Codes and Stalker portals, provider EPG and a remote-first interface. | `9aa670e` |
+| **VidiList - IPTV Player**<br>[vibec0ding01](https://github.com/vibec0ding01/VidiList-Samsung) | Plays user-provided M3U and Xtream playlists with XMLTV programme guide, favourites and local phone transfer. | `n/a` |
 | **VortixTV**<br>[Rusty24h](https://github.com/Rusty24h/VortixTV) | All in one IPTV player supporting Stalker MAG portals, Xtream Codes, M3U/M3U8, and MPEG-DASH (Widevine, PlayReady & ClearKey DRM). | `2.3.3` |
 | **WEMIN TV Player**<br>[Shicknovz](https://github.com/Shicknovz/WEMIN_TV_Player) | Player for Samsung Tizen 5.5+ based on Saimo TV (MIT). | `v0.4.0` |
 | **Xtivio IPTV**<br>[Xtivio](https://github.com/xtivio/xtivio-iptv) | Free IPTV player for M3U, Xtream Codes and Stalker portals, with a guide, catch-up, movies and series with resume, and pairing from your phone. | `v1.0.15` |
@@ -160,12 +161,11 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🎬 Streaming</b> (49)</summary>
+<summary><b>🎬 Streaming</b> (48)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
-| **AIOStreams**<br>[Viren070](https://github.com/Viren070/AIOStreams) | Official native Tizen 4.0+ (2018+) client for AIOStreams, the all-in-one Stremio super-addon for debrid and Usenet sources. | `smart-tv-v0.17.2` |
-| **AIOStreams (thomasrtg)**<br>[thomasrtg](https://github.com/thomasrtg/AIOStreams) | Tizen 6 build of AIOStreams, the all-in-one Stremio super-addon for debrid and Usenet sources. | `tizen6-v0.7.0-beta.1` |
+| **AIOStreams**<br>[Viren070](https://github.com/Viren070/AIOStreams) | Official native Tizen 4.0+ (2018+) client for AIOStreams, the all-in-one Stremio super-addon for debrid and Usenet sources. | `tizen-v0.18.0` |
 | **AIOStreams Nightly**<br>[Viren070](https://github.com/Viren070/AIOStreams) | Official native AIOStreams client for Samsung TVs running Tizen 4.0 or later (2018+). | `Mon, 28 Dec 2026 19:24:50 GMT` |
 | **AniUltimatium Lite**<br>[AdvaithAvinash](https://github.com/AdvaithAvinash/AniUltimatium) | Player for your own Stremio add-ons, debrid account, IPTV playlist and direct streams; nothing built in. | `stable-v1.38` |
 | **Apex TV**<br>[Pajuodelis](https://github.com/Pajuodelis/apex-tv) | Independent F1 TV client for Samsung Tizen 6.0+. | `v0.5.14` |
