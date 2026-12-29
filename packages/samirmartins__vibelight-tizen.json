@@ -1,0 +1,15 @@
+{
+  "name": "VibeLight Tizen by samirmartins",
+  "description": "Moonlight-based client for streaming PC games from Vibeshine/Sunshine to Samsung Tizen TVs.",
+  "category": "games",
+  "repo": "samirmartins/vibelight-tizen",
+  "source": "release",
+  "branch": "master",
+  "beta": false,
+  "assets": [
+    {
+      "match": "^VibeLight-v[0-9]+[.][0-9]+[.][0-9]+-samirmartins[.]wgt$",
+      "output_name": "VibeLight-Tizen-samirmartins.wgt"
+    }
+  ]
+}
