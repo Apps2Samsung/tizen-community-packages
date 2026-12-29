@@ -1,0 +1,15 @@
+{
+  "name": "Grid Launcher",
+  "description": "Ultra-minimal X by Y icon grid home screen for Samsung Tizen TVs: no clocks, no recommendations, no single-row scrolling. Dedicated bottom row for HDMI inputs (with optional Vetro live device names), plus an optional NAS/LAN EXIF-aware multi-photo OLED screensaver.",
+  "category": "home",
+  "repo": "mestela/grid-launcher-tizen",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/mestela/grid-launcher-tizen/main/docs/screenshot.png",
+  "assets": [
+    {
+      "match": "^GridLauncher[.]wgt$",
+      "output_name": "GridLauncher.wgt"
+    }
+  ]
+}
