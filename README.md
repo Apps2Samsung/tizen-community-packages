@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-271-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-273-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -218,7 +218,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🎮 Games & emulators</b> (41)</summary>
+<summary><b>🎮 Games & emulators</b> (43)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
@@ -233,6 +233,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **FreeSerf**<br>[dos-ise](https://github.com/dos-ise/freeserf-tizen) | An open-source recreation of The Settlers 1 (Serf City) compiled to WebAssembly for Samsung Tizen TVs. | `v1.0` |
 | **GameBoy-Emulator**<br>[dos-ise](https://github.com/dos-ise/GB-EMU_Tizen) | A Game Boy (DMG) emulator. | `v1.2.1` |
 | **Geo**<br>[duntik](https://github.com/duntik/tizen_game_geo) | Geography quiz for the family: flags, outlines, capitals and the world map. | `v1.1.0` |
+| **Hallawar Via** `Paid`<br>[Hallawar](https://github.com/support421/hallawar-tv-download) | Based on Chiaki for Samsung TV by wrongsounds. | `n/a` |
 | **Hat Game**<br>[duntik](https://github.com/duntik/tizen_game_hat) | Team word game: Hat Game, Charades and Alias. | `v1.1.0` |
 | **Higher or Lower**<br>[duntik](https://github.com/duntik/tizen_game_higherlower) | Family quiz: is the hidden number higher or lower? | `v1.1.0` |
 | **Mafia**<br>[duntik](https://github.com/duntik/tizen_game_mafia) | Mafia party game for 5 to 16 players: the TV hosts and narrates, secret roles and night moves are on each player's phone via a QR code. | `v1.1.0` |
@@ -262,6 +263,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Tizen Steam Link**<br>[pebeto](https://github.com/pebeto/tizen-steam-link) | Unofficial Steam Link client for Samsung Tizen 5.5+ TVs: streams games from Steam on a PC or Steam Deck, with the TV's hardware decoder and controllers, keyboard and mouse passed through. | `v0.5.0` |
 | **TransportTycoonDeluxe**<br>[dos-ise](https://github.com/dos-ise/openttd-tizen) | OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe. | `v15.3` |
 | **Vibelight**<br>[OpenstreamCo](https://github.com/OpenstreamCo/Vibelight-for-Tizen) | Native Moonlight client for Samsung TVs with Tizen 7 or newer, written from scratch in C# for low latency: H.264, HEVC and AV1 up to 4K60, HDR10, gamepads, keyboard and mouse. | `v1.3.0` |
+| **VibeLight Tizen by samirmartins**<br>[samirmartins](https://github.com/samirmartins/vibelight-tizen) | Moonlight-based client for streaming PC games from Vibeshine/Sunshine to Samsung Tizen TVs. | `v5.0.1` |
 | **Who Am I?**<br>[duntik](https://github.com/duntik/tizen_game_whoami) | Forehead guessing game for 2–12 players: your phone shows a name everyone sees but you. | `v1.1.0` |
 
 </details>

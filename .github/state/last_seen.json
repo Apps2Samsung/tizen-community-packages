@@ -229,6 +229,7 @@
   "release:reisxd/TizenBrew": "v2.0.5",
   "release:rfsmason/immich-tv-for-samsung": "v0.1.2-beta.3",
   "release:rokas-c/oddword": "v1.4.7",
+  "release:samirmartins/vibelight-tizen": "v5.0.1",
   "release:sanwhere/sky-iptv-tizen": "v1.1.1",
   "release:sarthakpan/YesMusic": "v1.0.6",
   "release:sfsdffesfsfg-cloud/tacplayer": "v0.1.0",
@@ -501,6 +502,7 @@
   "config:release:reisxd/TizenBrew": "554575312a670b24",
   "config:release:rfsmason/immich-tv-for-samsung": "75cdf5fd7e62f155",
   "config:release:rokas-c/oddword": "f9a9b78a432d1104",
+  "config:release:samirmartins/vibelight-tizen": "3ae61154275ea6d3",
   "config:release:sanwhere/sky-iptv-tizen": "5c4031ad6d3d405c",
   "config:release:sarthakpan/YesMusic": "224a838d387135e8",
   "config:release:sfsdffesfsfg-cloud/tacplayer": "6d1c4ae8460ef0cc",
@@ -543,7 +545,7 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1387",
-  "stale:release:andrearicci93/vetro": "community-1387",
-  "stale:release:christopherklint97/streamvault": "community-1387"
+  "stale:release:MrSimmo/sonance3": "community-1388",
+  "stale:release:andrearicci93/vetro": "community-1388",
+  "stale:release:christopherklint97/streamvault": "community-1388"
 }
