@@ -1,12 +1,13 @@
 {
   "name": "MonoServer",
-  "description": "TorrServer-compatible torrent streaming server written in Rust (rqbit) that runs as a background service on the TV itself. TorrServer MatriX API and web interface on port 8099, with a small status launcher. Two packages: one for Tizen 4.0 to 5.5, one for Tizen 6 and newer.",
+  "description": "TorrServer-compatible torrent streaming server that runs as a background service on the TV itself. TorrServer MatriX API and web interface on port 8099, with a small status launcher. Three packages: Tizen 2.4-3 (JavaScript, experimental), Tizen 4-5.5 and Tizen 6+ (both written in Rust, rqbit).",
   "category": "tools",
   "repo": "cash94/MonoServer",
   "source": "release",
   "branch": "main",
   "assets": [
-    { "match": "MonoServer-Tizen.wgt", "variant": "Tizen 4.0 to 5.5", "output_name": "MonoServer.wgt" },
-    { "match": "MonoServer-Tizen6.wgt", "variant": "Tizen 6 and newer", "output_name": "MonoServer-Tizen6.wgt" }
+    { "match": "MonoServer-Tizen2.4-3.wgt", "variant": "Tizen 2.4-3", "output_name": "MonoServer-Tizen2.4-3.wgt" },
+    { "match": "MonoServer-Tizen4-5.5.wgt", "variant": "Tizen 4-5.5", "output_name": "MonoServer.wgt" },
+    { "match": "MonoServer-Tizen6+.wgt", "variant": "Tizen 6+", "output_name": "MonoServer-Tizen6.wgt" }
   ]
 }
