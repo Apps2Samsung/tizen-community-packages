@@ -1,0 +1,13 @@
+{
+  "name": "Oche TV",
+  "description": "Unofficial PDCTV darts client: live sessions with rewind, replays, highlights and search. REQUIRES your own active PDCTV subscription from pdc.tv; sign in on the TV with your PDC account. French and English menus.",
+  "category": "streaming",
+  "repo": "Balgio-ca/oche-tv",
+  "repo_label": "Balgio-ca",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^OcheTV-.*[.]wgt$", "output_name": "OcheTV.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/Balgio-ca/oche-tv/main/docs/images/home.jpg"
+}
