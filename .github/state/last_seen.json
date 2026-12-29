@@ -43,10 +43,10 @@
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
   "release:Ahmed-Makled/km-tv": "v1.0.328",
   "release:Amedeo2027/free-player": "v1.17.10",
-  "release:Amedeo2027/noor-ramadan": "v0.1.9",
+  "release:Amedeo2027/noor-ramadan": "v0.3.2",
   "release:Anostraca/couchly": "couchly-v1.1.1",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
-  "release:Apps2Samsung/TV-Store": "v0.3.65",
+  "release:Apps2Samsung/TV-Store": "v0.3.66",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.60",
   "release:Artic0din/Auger-Tizen": "v1.17.1",
   "release:BQRA/televis-tizen": "2.3.1",
@@ -553,7 +553,7 @@
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1393",
-  "stale:release:andrearicci93/vetro": "community-1393",
-  "stale:release:christopherklint97/streamvault": "community-1393"
+  "stale:release:MrSimmo/sonance3": "community-1394",
+  "stale:release:andrearicci93/vetro": "community-1394",
+  "stale:release:christopherklint97/streamvault": "community-1394"
 }
