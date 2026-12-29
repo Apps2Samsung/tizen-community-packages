@@ -1,0 +1,14 @@
+{
+  "name": "YesMusic",
+  "description": "Ad-free YouTube Music client for Samsung TVs with personalized mixes, mood & chart discovery, synced watch history & queue, lyrics, video toggle and audio visualizer (based on OmegaTube).",
+  "category": "streaming",
+  "repo": "sarthakpan/YesMusic",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^org\\.yesmusic\\.app-.*\\.tpk$",
+      "output_name": "YesMusic.tpk"
+    }
+  ]
+}
