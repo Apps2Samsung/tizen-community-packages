@@ -1,0 +1,11 @@
+{
+  "name": "CCC Media",
+  "description": "Browse and play Chaos Computer Club talks and live streams from media.ccc.de (40C3, full Congress archive back to 17C3, WebVTT/SRT subtitles, audio language & HD/SD selection, and resume).",
+  "category": "streaming",
+  "repo": "mcuelenaere/ccc-media-tizen",
+  "repo_label": "mcuelenaere",
+  "source": "release",
+  "branch": "main",
+  "output_name": "CCC-Media.wgt",
+  "preview_image": "https://raw.githubusercontent.com/mcuelenaere/ccc-media-tizen/main/preview.png"
+}
