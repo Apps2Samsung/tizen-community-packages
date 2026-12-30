@@ -1,0 +1,16 @@
+{
+  "name": "MiluTV",
+  "description": "IPTV player for your own Xtream Codes account or M3U URL: live TV with a guide, movies and series with resume, the versions of a movie grouped in one entry, and a Kids Mode filtered by age. No channels included, Tizen 4.0 or newer. Free without ads; an optional Premium subscription, bought in the phone app, adds unlimited movie details, up to 6 profiles and sync between devices. Also on iPhone, iPad, Apple TV, Android phones and tablets, Android TV, Fire TV, Windows and Mac.",
+  "category": "iptv",
+  "flags": ["closed-source", "freemium"],
+  "repo": "jmonsellier/milutv-samsung",
+  "repo_label": "MiluTV",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^MiluTV-[0-9.]+\\.wgt$",
+      "output_name": "MiluTV.wgt"
+    }
+  ]
+}
