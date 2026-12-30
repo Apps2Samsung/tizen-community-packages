@@ -62,7 +62,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **ImmiTV**<br>[xHiqhAim](https://gitlab.com/xHiqhAim/immitv) | Lightweight Immich photo and video client for Samsung Tizen 4.0 TVs: remote-control navigation, hardware-accelerated AVPlay video playback and a month-based timeline. | `142e6ae` |
 | **J-FLIX**<br>[ChickenTenderer](https://github.com/ChickenTenderer/j-flix) | Plex client for Samsung TVs: opens fast, direct-plays your media, with music, insights, live settings previews and a customisable UI. | `v1.1.8` |
 | **Jellyfin + Bonfire**<br>[jellyfin](https://github.com/jellyfin/jellyfin-tizen) | Official Jellyfin Tizen client patched with the Bonfire loader for multi-user profile switching. | `ca9421d` |
-| **JellyLean**<br>[MaCHeaMaRoBi](https://github.com/MaCHeaMaRoBi/JellyLean) | Fast, lightweight Jellyfin client without jellyfin-web: AVPlay playback with transcode fallback, Quick Connect, subtitles, SyncPlay and skip intro. | `v1.0.19` |
+| **JellyLean**<br>[MaCHeaMaRoBi](https://github.com/MaCHeaMaRoBi/JellyLean) | Fast, lightweight Jellyfin client without jellyfin-web: AVPlay playback with transcode fallback, Quick Connect, subtitles, SyncPlay and skip intro. | `v1.0.20` |
 | **Kinora**<br>[gekomod](https://github.com/gekomod/kinora) | Kinora is an alternative to the Jellyfin and Moonfin apps: your movies and series on your TV, with profiles and easy remote control. | `v0.1.121` |
 | **Kodi**<br>[Ricrdsson1](https://github.com/Ricrdsson1/kodi-tizen-wasm) | Unofficial WebAssembly port of Kodi for Samsung Tizen TVs (alpha). | `Alpha-0.0.13` |
 | **Kodi-TeX**<br>[PatrickSt1991](https://github.com/PatrickSt1991/tex-tizen) | Kodi TeX web interface ported to Samsung Tizen. | `tex-tizen-v1.3.0-2026-06-09-0952` |
@@ -265,7 +265,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Tizen Steam Link**<br>[pebeto](https://github.com/pebeto/tizen-steam-link) | Unofficial Steam Link client for Samsung Tizen 5.5+ TVs: streams games from Steam on a PC or Steam Deck, with the TV's hardware decoder and controllers, keyboard and mouse passed through. | `v0.5.0` |
 | **TransportTycoonDeluxe**<br>[dos-ise](https://github.com/dos-ise/openttd-tizen) | OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe. | `v15.3` |
 | **Vibelight**<br>[OpenstreamCo](https://github.com/OpenstreamCo/Vibelight-for-Tizen) | Native Moonlight client for Samsung TVs with Tizen 7 or newer, written from scratch in C# for low latency: H.264, HEVC and AV1 up to 4K60, HDR10, gamepads, keyboard and mouse. | `v1.3.0` |
-| **VibeLight Tizen by samirmartins**<br>[samirmartins](https://github.com/samirmartins/vibelight-tizen) | Moonlight-based client for streaming PC games from Vibeshine/Sunshine to Samsung Tizen TVs. | `v5.0.2` |
+| **VibeLight Tizen by samirmartins**<br>[samirmartins](https://github.com/samirmartins/vibelight-tizen) | Stream PC games to Samsung TVs running Tizen 5.5+ via VibeShine or Sunshine. | `v5.0.2` |
 | **Who Am I?**<br>[duntik](https://github.com/duntik/tizen_game_whoami) | Forehead guessing game for 2–12 players: your phone shows a name everyone sees but you. | `v1.1.0` |
 
 </details>

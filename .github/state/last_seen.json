@@ -68,7 +68,7 @@
   "release:LeiYi1196/frame-ktv-tizen": "v0.2.0",
   "release:LeiYi1196/vinyl-tizen": "v0.5.7",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
-  "release:MaCHeaMaRoBi/JellyLean": "v1.0.19",
+  "release:MaCHeaMaRoBi/JellyLean": "v1.0.20",
   "release:Megatro-nn/megatron-tizen-tv": "v1.0.4",
   "release:MrHumanRebel/airtizen": "v3.1.3",
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
@@ -553,8 +553,8 @@
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1400",
-  "stale:release:andrearicci93/vetro": "community-1400",
-  "stale:release:christopherklint97/streamvault": "community-1400",
-  "stale:release:pley-media-server/pley": "community-1400"
+  "stale:release:MrSimmo/sonance3": "community-1401",
+  "stale:release:andrearicci93/vetro": "community-1401",
+  "stale:release:christopherklint97/streamvault": "community-1401",
+  "stale:release:pley-media-server/pley": "community-1401"
 }
