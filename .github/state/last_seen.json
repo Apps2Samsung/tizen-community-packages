@@ -174,7 +174,7 @@
   "release:exzos28/tizen-os-ambilight": "v1.6.0",
   "release:fidoboy/moonlight-tizen-ac3": "v2.1.2",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
-  "release:gekomod/kinora": "v0.1.121",
+  "release:gekomod/kinora": "v0.1.124",
   "release:helalaou/AeroTizen": "launcher-v3.9.0",
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
@@ -563,8 +563,8 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1415",
-  "stale:release:andrearicci93/vetro": "community-1415",
-  "stale:release:christopherklint97/streamvault": "community-1415",
-  "stale:release:pley-media-server/pley": "community-1415"
+  "stale:release:MrSimmo/sonance3": "community-1416",
+  "stale:release:andrearicci93/vetro": "community-1416",
+  "stale:release:christopherklint97/streamvault": "community-1416",
+  "stale:release:pley-media-server/pley": "community-1416"
 }
