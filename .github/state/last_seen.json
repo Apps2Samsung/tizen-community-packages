@@ -46,7 +46,7 @@
   "release:Amedeo2027/noor-ramadan": "v0.3.2",
   "release:Anostraca/couchly": "couchly-v1.1.3",
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
-  "release:Apps2Samsung/TV-Store": "v0.3.72",
+  "release:Apps2Samsung/TV-Store": "v0.3.74",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.60",
   "release:BQRA/televis-tizen": "2.3.1",
   "release:Balgio-ca/oche-tv": "v0.3.1",
@@ -56,7 +56,7 @@
   "release:Dysprohol/duobeam": "v0.8.9",
   "release:Edsol/go2rtc-tizen": "v0.1.0",
   "release:ElementumOrg/elementum-tv": "v0.5.0",
-  "release:EmmaDuch/luciole-tv": "v1.1.0",
+  "release:EmmaDuch/luciole-tv": "v1.2.0",
   "release:IIyn/omegatube": "v1.8.0",
   "release:JJrexWang/FnTV-for-Tizen": "v1.6.0",
   "release:JungeJ/hourly-art-tv": "v1.3.0",
@@ -563,9 +563,8 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1417",
-  "stale:release:andrearicci93/vetro": "community-1417",
-  "stale:release:christopherklint97/streamvault": "community-1417",
-  "stale:release:pley-media-server/pley": "community-1417",
-  "stale:direct:revocoder00/revoplayer-samsung": "community-1417"
+  "stale:release:MrSimmo/sonance3": "community-1418",
+  "stale:release:andrearicci93/vetro": "community-1418",
+  "stale:release:christopherklint97/streamvault": "community-1418",
+  "stale:release:pley-media-server/pley": "community-1418"
 }
