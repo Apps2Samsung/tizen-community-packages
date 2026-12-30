@@ -1,0 +1,89 @@
+name: "🧱 List a plugin"
+description: "Ask for your plugin (a space of your own in TV-Store and Apps2Samsung) to be listed in the catalog"
+title: "[Plugin] <Plugin name>"
+labels: ["plugin"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A plugin gives one catalog category a space of its own in TV-Store and Apps2Samsung: a card, and behind it
+        that category's apps in your words and colours. You keep one JSON file at an address of your own.
+
+        **You do not need to be listed to use a plugin.** Anyone can add yours by its address, in TV-Store
+        (Settings, Plugins) and in Apps2Samsung. Being listed means every TV-Store shows your space without anyone
+        adding it, turned on.
+
+        Not made one yet? Start from the [template](https://github.com/Apps2Samsung/plugin-template) and read
+        [how a plugin works](https://github.com/Apps2Samsung/TV-Store/blob/main/docs/plugins.md).
+
+        Listing is one entry in [`data/plugins.json`](https://github.com/Apps2Samsung/tizen-community-packages/blob/main/data/plugins.json).
+        A pull request that adds it is welcome too; this form is for when you'd prefer a maintainer to do it.
+
+  - type: input
+    id: plugin_id
+    attributes:
+      label: "Plugin id"
+      description: "The `id` in your plugin file: 2 to 32 of a-z, 0-9 and -."
+      placeholder: "my-space"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_file
+    attributes:
+      label: "Plugin file address"
+      description: "The https address of your plugin file. It must stay yours: you change the file there, with no catalog release."
+      placeholder: "https://raw.githubusercontent.com/you/your-repository/main/plugin.json"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_category
+    attributes:
+      label: "Catalog category of your space"
+      description: "The `category` in your plugin file. Your space shows the catalog apps in this category."
+      placeholder: "my-category"
+    validations:
+      required: true
+
+  - type: textarea
+    id: plugin_apps
+    attributes:
+      label: "The apps in that category"
+      description: "Which catalog apps belong in your space: the ones already in the catalog, and the ones you are contributing. A space with no apps in the catalog shows no card."
+      placeholder: |
+        - Already in the catalog: ...
+        - Contributed in pull request / issue: ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: plugin_code
+    attributes:
+      label: "Does the plugin bring code of its own?"
+      description: "A `script` in the plugin file. It runs on the TV only, in a closed frame inside your space."
+      options:
+        - "No, only the file"
+        - "Yes, it has a script"
+    validations:
+      required: true
+
+  - type: textarea
+    id: plugin_about
+    attributes:
+      label: "Who you are and what the space is for"
+      description: "A few lines: the project, who maintains it, where its source is."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: plugin_confirm
+    attributes:
+      label: "What you confirm"
+      options:
+        - label: "I make or maintain this plugin, or have its maker's permission."
+          required: true
+        - label: "The plugin file is at an address I control and will keep reachable."
+          required: true
+        - label: "I tried the plugin on a TV by adding it by its address, and it loads."
+          required: true
