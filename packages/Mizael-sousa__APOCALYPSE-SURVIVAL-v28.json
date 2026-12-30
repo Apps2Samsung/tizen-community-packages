@@ -1,0 +1,11 @@
+{
+  "name": "Apocalypse Survival",
+  "description": "2D survival game made for Samsung TVs (Sobrevivência ao Apocalipse): gather, craft and build a shelter, farm through the seasons, raise animals, help survivors and explore caves, villages and bunkers. Played with the remote or a gamepad, fully offline; the game text is in Portuguese. Tizen 4.0+.",
+  "category": "games",
+  "repo": "Mizael-sousa/APOCALYPSE-SURVIVAL-v28",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^ApocalypseSurvival-v[0-9.]+[.]wgt$", "output_name": "ApocalypseSurvival.wgt" }
+  ]
+}
