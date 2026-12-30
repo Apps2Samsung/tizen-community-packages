@@ -1,8 +1,8 @@
 {
   "name": "Auger",
-  "description": "Third-party Samsung TV client for Silo self-hosted media servers (Tizen 8.0+).",
+  "description": "Third-party Samsung TV client for Silo self-hosted media servers (Tizen 4.0+; support for 4.0 to 7.0 is experimental).",
   "category": "media",
-  "repo": "Artic0din/Auger-Tizen",
+  "repo": "threadalus/Auger-Tizen",
   "source": "release",
   "branch": "main",
   "assets": [
