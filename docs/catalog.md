@@ -224,6 +224,8 @@ vouches for:
 | `id` | The plugin's id, 2 to 32 of `a-z 0-9 -`. The file at `url` must carry the same id, or a client ignores it. |
 | `url` | The https address of the plugin's file. Its maker changes that file without a catalog release. |
 
+Asking for a plugin to be listed: the [List a plugin](https://github.com/Apps2Samsung/tizen-community-packages/issues/new?template=list-plugin.yml) form, or a pull request that adds the entry. A maker starts from the [plugin template](https://github.com/Apps2Samsung/plugin-template).
+
 The list is `data/plugins.json`. The file format, and what a plugin's own script may do, is in
 TV-Store's `docs/plugins.md`. A client offers a listed plugin switched on and lets the user turn it
 off; a client that knows no plugins shows the category as any other.
