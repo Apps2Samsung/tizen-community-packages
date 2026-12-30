@@ -2,13 +2,13 @@ name: Prune old releases
 
 # Removes community-<N> releases that are older than 30 days and that no catalog.json of the
 # last 30 days points into (scripts/prune-releases.py, docs/catalog.md "Where the files are").
-# Started by hand it is a dry run unless "delete" is ticked. One scheduled run, on
-# 30 December, deletes: that is the day the last full bundles turn 30 days old.
+# Started by hand it is a dry run unless "delete" is ticked. The daily run deletes: a release
+# becomes removable once the release after it is 30 days old too, so every day a few more are,
+# and a run on one date can't finish the job.
 on:
   schedule:
-    # 30 December only, after noon UTC, at an odd minute (GitHub delays schedules that fire
-    # on the hour). Remove this trigger once it has run, or it fires again next year.
-    - cron: '23 12 30 12 *'
+    # Daily, at an odd minute (GitHub delays schedules that fire on the hour).
+    - cron: '23 3 * * *'
   workflow_dispatch:
     inputs:
       delete:
