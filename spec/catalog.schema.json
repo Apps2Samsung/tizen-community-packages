@@ -39,6 +39,19 @@
       "additionalProperties": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
       "description": "Category id to tile colour (#RRGGBB). A category without an entry has no colour of its own."
     },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "url"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,31}$", "description": "The plugin's id. The file at url must carry the same id." },
+          "url": { "type": "string", "pattern": "^https://", "description": "Where the plugin's maker keeps its file." }
+        }
+      },
+      "description": "The plugins this catalog vouches for (docs/catalog.md, Plugins). Missing in older releases."
+    },
     "apps": {
       "type": "array",
       "items": { "$ref": "#/$defs/file" },

@@ -17,6 +17,9 @@
     "tools": "#5C677D",
     "other": "#868E96"
   },
+  "plugins": [
+    { "id": "retro-shelf", "url": "https://example.org/retro-shelf/plugin.json" }
+  ],
   "apps": [
     {
       "file": "ExamplePlayer.wgt",

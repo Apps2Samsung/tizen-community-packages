@@ -20,6 +20,7 @@ on:
       - 'packages/*.json'
       - 'apps/**'
       - 'data/categories.json'
+      - 'data/plugins.json'
       - 'scripts/added-dates.py'
       - 'scripts/build-catalog.sh'
       - 'scripts/build-manifests.sh'

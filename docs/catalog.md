@@ -90,6 +90,7 @@ not in bundle order (it had `community-999` before `community-1001`).
 | `attribution` | `name` and `url`: how to credit the catalog. Keep both fields in any copy you publish. |
 | `categories` | Category id to English display name. **The key order is the display order.** Always contains `other`. |
 | `category_colors` | Category id to tile colour, `#RRGGBB`. |
+| `plugins[]` | The plugins this catalog vouches for: `id` and `url` (see [Plugins](#plugins)). |
 | `apps[]` | One entry **per shipped file**, sorted by file name. Several files can be one app (see `group`). |
 | `removed[]` | Apps that left the catalog. Never installable; listed so a client can tell a user who still has one why it gets no more updates. |
 
@@ -211,6 +212,25 @@ these fields, so a client that follows [Where to get it](#where-to-get-it) needs
 
 Don't link to a removed app's source or offer a way to install it.
 
+## Plugins
+
+A plugin gives one category a space of its own in TV-Store and Apps2Samsung: a card, and behind it
+that category's apps in the plugin's own colours and words. The plugin is described by its maker in
+one JSON file, kept at the maker's own address. `plugins[]` only says which plugins this catalog
+vouches for:
+
+| Field | Meaning |
+|-------|---------|
+| `id` | The plugin's id, 2 to 32 of `a-z 0-9 -`. The file at `url` must carry the same id, or a client ignores it. |
+| `url` | The https address of the plugin's file. Its maker changes that file without a catalog release. |
+
+The list is `data/plugins.json`. The file format, and what a plugin's own script may do, is in
+TV-Store's `docs/plugins.md`. A client offers a listed plugin switched on and lets the user turn it
+off; a client that knows no plugins shows the category as any other.
+
+`plugins/tizenforge.json` in this repository is the first plugin's file, kept here until its
+maker hosts it; then only the `url` in `data/plugins.json` changes.
+
 ## Unknown fields and values
 
 The catalog grows without a new `schemaVersion` (see [Versioning](#versioning)), so a client **must not**
@@ -221,7 +241,8 @@ break on something it doesn't know:
 | A field it doesn't know | Ignore it. |
 | A `category` that is not in `categories`, or not one it knows | Show the app under `other`. A client with its own translations uses the English name from `categories` for an id it has no translation for. |
 | A category without a `category_colors` entry | Use its own default colour. |
-| A missing `categories`, `category_colors` or `removed` | Treat it as empty (older releases don't have them). |
+| A missing `categories`, `category_colors`, `plugins` or `removed` | Treat it as empty (older releases don't have them). |
+| `plugins` when it doesn't support plugins | Ignore it. The apps of a plugin's category stay ordinary apps of that category. |
 | A `flags` value it doesn't know | Ignore it, or show it as a plain label. |
 | A `reason` it doesn't know | Show a generic "removed from the catalog" text. |
 | A `cert_level` other than `partner` | Treat it as a Public certificate. |
