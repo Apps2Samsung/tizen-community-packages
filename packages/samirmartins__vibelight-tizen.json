@@ -1,6 +1,7 @@
 {
   "name": "VibeLight Tizen by samirmartins",
-  "description": "Moonlight-based client for streaming PC games from Vibeshine/Sunshine to Samsung Tizen TVs.",
+  "description": "Stream PC games to Samsung TVs running Tizen 5.5+ via VibeShine or Sunshine. Fork of BrightCraft's Moonlight Tizen.",
+  "preview_image": "https://raw.githubusercontent.com/samirmartins/vibelight-tizen/master/docs/images/apps2samsung-preview.jpg",
   "category": "games",
   "repo": "samirmartins/vibelight-tizen",
   "source": "release",
