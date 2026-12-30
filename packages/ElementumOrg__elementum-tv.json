@@ -1,0 +1,12 @@
+{
+  "name": "Elementum",
+  "description": "TV front-end for your own Elementum torrent streaming server on the local network: movies, shows and your IPTV playlists, played with AVPlay. Needs Elementum 0.1.124 or newer running on another device (Kodi add-on, server or Docker); Tizen 4.0+.",
+  "category": "streaming",
+  "repo": "ElementumOrg/elementum-tv",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/ElementumOrg/elementum-tv/main/docs/screenshots/01-home.jpg",
+  "assets": [
+    { "match": "^Elementum-[0-9.]+[.]wgt$", "output_name": "Elementum.wgt" }
+  ]
+}
