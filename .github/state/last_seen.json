@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "053a31e13e9a0e87be1c674a258cb6f3eafbf2b2",
-  "build:pley-media-server/pley@master": "ac8cc09b2c78c871c112d801e846aa4a77a7e216",
+  "build:pley-media-server/pley@master": "e1f862269a6da8cfeb8e35b9823408c5e1bd5f8c",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -48,7 +48,7 @@
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.66",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.60",
-  "release:Artic0din/Auger-Tizen": "v1.17.2",
+  "release:Artic0din/Auger-Tizen": "v1.19.0",
   "release:BQRA/televis-tizen": "2.3.1",
   "release:Balgio-ca/oche-tv": "v0.3.1",
   "release:Balgio-ca/wiim-app-tizen-samsung-tv": "v1.61.0",
@@ -180,7 +180,7 @@
   "release:iqui27/nuvio-native-legacy": "v2.0.8",
   "release:itsjustdeepred/frigate-viewer": "v0.1.2",
   "release:itsjustdeepred/lumen": "v0.8.1",
-  "release:iwinties/herald": "v0.14.1",
+  "release:iwinties/herald": "v0.15.0",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
   "release:josepvarela/OsmTwichPlayer": "v4.5.0",
   "release:kingflooow/floh-iptv": "v1.9.0",
@@ -553,7 +553,7 @@
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1397",
-  "stale:release:andrearicci93/vetro": "community-1397",
-  "stale:release:christopherklint97/streamvault": "community-1397"
+  "stale:release:MrSimmo/sonance3": "community-1398",
+  "stale:release:andrearicci93/vetro": "community-1398",
+  "stale:release:christopherklint97/streamvault": "community-1398"
 }
