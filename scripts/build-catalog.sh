@@ -14,6 +14,9 @@
 # "categories" ({id: English name}, key order = display order) and "category_colors"
 # ({id: "#RRGGBB"}) come from data/categories.json, the one list of categories; the
 # manifests are checked against it first (scripts/check-categories.py).
+# "plugins" ([{id, url}]) comes from data/plugins.json: the plugins TV-Store and Apps2Samsung
+# offer (docs/catalog.md, Plugins). Each is a space of its own for one category, described by
+# its maker in the file at url; the catalog only says which ones it vouches for.
 # "adult": true is copied onto each of the package's files when the package
 # declares it, so Apps2Samsung can hide those entries until the user turns on
 # its 18+ toggle (a group is adult when any of its files is). Left out when false.
@@ -77,9 +80,10 @@ if [ ${#files[@]} -eq 0 ]; then
 fi
 
 CATEGORIES="$(dirname "$0")/../data/categories.json"
+PLUGINS="$(dirname "$0")/../data/plugins.json"
 python3 -I "$(dirname "$0")/check-categories.py" --categories "$CATEGORIES" "${files[@]}" >&2
 
-jq -s --slurpfile cats "$CATEGORIES" '
+jq -s --slurpfile cats "$CATEGORIES" --slurpfile plugs "$PLUGINS" '
   def strip_ext: sub("\\.(wgt|tpk)$"; "");
   def entries:
     . as $p
@@ -112,6 +116,7 @@ jq -s --slurpfile cats "$CATEGORIES" '
     },
     categories: ( $cats[0] | map({ (.id): .name }) | add ),
     category_colors: ( $cats[0] | map(select(.color) | { (.id): .color }) | add ),
+    plugins: ( $plugs[0] | map({ id, url }) ),
     apps: ( map(select(.enabled != false)) | map(entries) | add | sort_by(.file | ascii_downcase) ),
     removed: ( map(select(.enabled == false and .removed))
                | map({ name: (.group // .name), repo, host: (.host // "github"), category, reason: .removed.reason,
