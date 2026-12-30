@@ -563,8 +563,9 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1416",
-  "stale:release:andrearicci93/vetro": "community-1416",
-  "stale:release:christopherklint97/streamvault": "community-1416",
-  "stale:release:pley-media-server/pley": "community-1416"
+  "stale:release:MrSimmo/sonance3": "community-1417",
+  "stale:release:andrearicci93/vetro": "community-1417",
+  "stale:release:christopherklint97/streamvault": "community-1417",
+  "stale:release:pley-media-server/pley": "community-1417",
+  "stale:direct:revocoder00/revoplayer-samsung": "community-1417"
 }
