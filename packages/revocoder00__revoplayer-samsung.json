@@ -1,0 +1,11 @@
+{
+  "name": "RevoPlayer",
+  "description": "IPTV player for your own M3U, Xtream or MAC portal list, for Tizen 3.0 and newer. No channels or playlists included. Lists entered on the \"Revo list\" screen are managed through the activation portal at revocoder.com. 3-day free trial, then a paid licence (yearly or lifetime); without one the player stops working.",
+  "category": "iptv",
+  "repo": "revocoder00/revoplayer-samsung",
+  "repo_label": "RevoPlayer",
+  "source": "direct",
+  "url": "https://revocoder.com/downloads/samsung/REVO-PLAYER.wgt",
+  "output_name": "RevoPlayer.wgt",
+  "flags": ["closed-source", "paid"]
+}
