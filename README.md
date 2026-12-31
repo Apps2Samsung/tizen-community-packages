@@ -96,7 +96,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **VeloVistrix**<br>[zephy-lee](https://github.com/zephy-lee/velovistrix-tizen) | Read-only PhotoPrism viewer for Samsung Tizen 5.0+ TVs, driven by the remote: albums, places, calendar, labels and folders from your own server, with slideshow. | `d136678` |
 | **Velox**<br>[SuperDOS](https://github.com/SuperDOS/velox) | Fast Plex client: opens in about a second, scrolls smoothly and plays most files directly on the TV, up to 4K. | `v1.8.0` |
 | **Velvet TV**<br>[aroundmyroom](https://github.com/aroundmyroom/Velvet) | Big-screen TV client for the Velvet self-hosted music server. | `f813306` |
-| **Vemm**<br>[somefosterkid](https://github.com/somefosterkid/vemm) | Unofficial Plex-compatible media player for Samsung Tizen TVs with AVPlay playback, Direct Play and server transcoding. | `preview-0.10.0` |
+| **Vemm**<br>[dragoshont](https://github.com/dragoshont/vemm) | Unofficial Plex-compatible media player for Samsung Tizen TVs with AVPlay playback, Direct Play and server transcoding. | `v0.3.9` |
 | **Vinyl 唱片机**<br>[LeiYi1196](https://github.com/LeiYi1196/vinyl-tizen) | Record player for your own Navidrome server, driven by the remote: turntable with synced lyrics, album wall, artists as a record crate grouped by genre, automatic playlists, FLAC playback. | `v0.5.7` |
 | **WiiM TV**<br>[Balgio-ca](https://github.com/Balgio-ca/wiim-app-tizen-samsung-tv) | Now playing screen and remote for a WiiM streamer. | `v1.61.0` |
 | **Zorofin**<br>[Zoraz01](https://github.com/Zoraz01/zorofin-tizen-releases) | Zorofin native Flutter Jellyfin client for Samsung Tizen 6.0+ (2021+ TVs). | `tizen-v1.5.1` |
