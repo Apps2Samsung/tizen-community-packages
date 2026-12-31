@@ -1,0 +1,11 @@
+{
+  "name": "Vemm",
+  "description": "Unofficial Plex-compatible media player for Samsung Tizen TVs with AVPlay playback, Direct Play and server transcoding.",
+  "category": "media",
+  "repo": "dragoshont/vemm",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^Vemm-[0-9.]+[.]wgt$", "output_name": "Vemm.wgt" }
+  ]
+}
