@@ -48,7 +48,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **AmorecoFlix**<br>[Pablitorox](https://github.com/Pablitorox/AmorecoFlix) | Personal Netflix-style player for a USB drive plugged into the TV: posters, synopses, continue watching, next episode, skip intro, audio and subtitle choice. | `a5551e0` |
-| **ARVIO** `Freemium`<br>[ProdigyV21](https://github.com/ProdigyV21/ARVIO) | Media hub for your own add-ons, home servers (Plex, Jellyfin, Emby) and TV lists, with the same look as ARVIO on Android TV. | `n/a` |
+| **ARVIO** `Freemium`<br>[ProdigyV21](https://github.com/ProdigyV21/ARVIO) | Media hub for your own add-ons, home servers (Plex, Jellyfin, Emby) and TV lists, with the same look as ARVIO on Android TV. | `samsung-tv-v1.0.0` |
 | **Auger**<br>[threadalus](https://github.com/threadalus/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 4.0+; support for 4.0 to 7.0 is experimental). | `v1.26.3` |
 | **Beam-TV**<br>[TAGISWILD](https://github.com/TAGISWILD/beam-tv) | Open-source USB and DLNA media player for Samsung Tizen TVs: subtitles, resume playback, remote navigation, and a local companion server. | `v1.0.1` |
 | **Chorus2-Tizen**<br>[Chorus2-Tizen](https://github.com/PatrickSt1991/chorus2-tizen) | Chorus2-Tizen (Kodi) Samsung Tizen. | `tizen-v21.x-1.0.1-2026-05-21-1443` |
@@ -142,7 +142,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **opencream TV**<br>[opencream-ai](https://github.com/opencream-ai/opencream-tv) | A calm home screen for Samsung TVs with your own Xtream Codes IPTV built in: live TV, films, series, guide search. | `v0.1.6` |
 | **OpenIPTV**<br>[shayanline](https://github.com/shayanline/OpenIPTV) | OpenIPTV supports M3U playlists and Xtream Codes accounts on Samsung Tizen TVs. | `2.3.4` |
 | **OTTplay FOSS**<br>[prog4food](https://github.com/prog4food/ottplay-foss-thin-clients) | FOSS OTT / IPTV thin client for Tizen. | `Sat, 21 Jan 2023 15:15:16 GMT` |
-| **RevoPlayer** `Paid`<br>[RevoPlayer](https://github.com/revocoder00/revoplayer-samsung) | IPTV player for your own M3U, Xtream or MAC portal list, for Tizen 3.0 and newer. | `Wed, 30 Dec 2026 08:25:37 GMT` |
+| **RevoPlayer** `Paid`<br>[RevoPlayer](https://github.com/revocoder00/revoplayer-samsung) | IPTV player for your own M3U, Xtream or MAC portal list, for Tizen 3.0 and newer. | `latest` |
 | **Route** `Paid`<br>[Route](https://github.com/oguzhangunel/route-samsung) | IPTV player for your own Xtream login or M3U list: films and series with posters, Live TV with a now/next guide, profiles with PIN and age limits. | `v1.0.7` |
 | **RÚV**<br>[RÚV VOD](https://github.com/sverrirs/ruv-app-samsung) | Apps for RÚV, the Icelandic national broadcaster: Sarpur on demand, Barnaefni for children, Unglingar for teens, Menntun for education, and Útvarp radio (not affiliated with RÚV) | `2026.08.25-2350` |
 | **RÚV Live**<br>[RÚV Live](https://github.com/sverrirs/ruv-live-samsung) | Live TV from RÚV, the Icelandic national broadcaster: the RÚV and RÚV 2 channels, with the running schedule and rewind inside the live window (not affiliated with RÚV) | `2026.08.25` |
