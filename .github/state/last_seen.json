@@ -201,7 +201,7 @@
   "release:maury91/miauwatch": "v0.7.0",
   "release:mcuelenaere/ccc-media-tizen": "v0.2.3",
   "release:mdluex/mdluex-iptv": "v1.8.0",
-  "release:mejri02/Lumora-TV_iptv_tizen": "v5.2.9",
+  "release:mejri02/Lumora-TV_iptv_tizen": "v5.2.10",
   "release:meocong/prj-tv-samsung": "v1.4.0",
   "release:mestela/grid-launcher-tizen": "v1.0.11",
   "release:mhma26395-ctrl/tizen-iptv-player": "V1.0",
@@ -281,7 +281,7 @@
   "direct:ihovsky/Reelo": "etag:\"6b352ac5-f9f646\"|mod:Wed, 30 Dec 2026 16:01:09 GMT|len:16381510",
   "direct:jhassan8/crunchyroll-tizen": "etag:\"76ace9fae2464614dcd53b068541e9d5bc6d67bea6c673b85b7e550ea564eb36\"|mod:|len:1200086",
   "direct:prog4food/ottplay-foss-thin-clients": "etag:\"0x8DAFBC24D128479\"|mod:Sat, 21 Jan 2023 15:15:16 GMT|len:10090",
-  "direct:revocoder00/revoplayer-samsung": "etag:|mod:|len:12067",
+  "direct:revocoder00/revoplayer-samsung": "etag:|mod:Wed, 30 Dec 2026 08:25:37 GMT|len:1056406",
   "direct:support421/hallawar-tv-download": "etag:\"tqpy44x3hb\"|mod:Sun, 27 Dec 2026 19:28:52 GMT|len:1544159",
   "direct:yadPe/PlayerAVPlay": "etag:\"86d18fae091a6bb45afea7897ba07656ac8c1c6123440d25cddd8ca944129b26\"|mod:|len:32385",
   "config:build:Amedeo2027/nour-tv": "da332cea211d603f",
@@ -568,8 +568,8 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1438",
-  "stale:release:andrearicci93/vetro": "community-1438",
-  "stale:release:christopherklint97/streamvault": "community-1438",
-  "stale:release:pley-media-server/pley": "community-1438"
+  "stale:release:MrSimmo/sonance3": "community-1439",
+  "stale:release:andrearicci93/vetro": "community-1439",
+  "stale:release:christopherklint97/streamvault": "community-1439",
+  "stale:release:pley-media-server/pley": "community-1439"
 }
