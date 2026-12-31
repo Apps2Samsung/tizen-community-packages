@@ -1,0 +1,15 @@
+{
+  "name": "Markdown Viewer",
+  "description": "Shows recipes and other Markdown documents on the TV, up to four side by side. Send them from a phone or PC in the home network, from a USB drive or a web address. Mermaid diagrams supported. For TVs from 2018 on (Tizen 4.0 or newer).",
+  "category": "tools",
+  "repo": "joergp/md-viewer-tizen",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/joergp/md-viewer-tizen/main/docs/columns.png",
+  "assets": [
+    {
+      "match": "^MarkdownViewer[.]wgt$",
+      "output_name": "MarkdownViewer.wgt"
+    }
+  ]
+}
