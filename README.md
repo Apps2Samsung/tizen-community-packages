@@ -142,7 +142,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **opencream TV**<br>[opencream-ai](https://github.com/opencream-ai/opencream-tv) | A calm home screen for Samsung TVs with your own Xtream Codes IPTV built in: live TV, films, series, guide search. | `v0.1.6` |
 | **OpenIPTV**<br>[shayanline](https://github.com/shayanline/OpenIPTV) | OpenIPTV supports M3U playlists and Xtream Codes accounts on Samsung Tizen TVs. | `2.3.4` |
 | **OTTplay FOSS**<br>[prog4food](https://github.com/prog4food/ottplay-foss-thin-clients) | FOSS OTT / IPTV thin client for Tizen. | `Sat, 21 Jan 2023 15:15:16 GMT` |
-| **RevoPlayer** `Paid`<br>[RevoPlayer](https://github.com/revocoder00/revoplayer-samsung) | IPTV player for your own M3U, Xtream or MAC portal list, for Tizen 3.0 and newer. | `Wed, 30 Dec 2026 08:25:37 GMT` |
+| **RevoPlayer** `Paid`<br>[RevoPlayer](https://github.com/revocoder00/revoplayer-samsung) | IPTV player for your own M3U, Xtream or MAC portal list, for Tizen 3.0 and newer. | `latest` |
 | **Route** `Paid`<br>[Route](https://github.com/oguzhangunel/route-samsung) | IPTV player for your own Xtream login or M3U list: films and series with posters, Live TV with a now/next guide, profiles with PIN and age limits. | `v1.0.7` |
 | **RÚV**<br>[RÚV VOD](https://github.com/sverrirs/ruv-app-samsung) | Apps for RÚV, the Icelandic national broadcaster: Sarpur on demand, Barnaefni for children, Unglingar for teens, Menntun for education, and Útvarp radio (not affiliated with RÚV) | `2026.08.25-2350` |
 | **RÚV Live**<br>[RÚV Live](https://github.com/sverrirs/ruv-live-samsung) | Live TV from RÚV, the Icelandic national broadcaster: the RÚV and RÚV 2 channels, with the running schedule and rewind inside the live window (not affiliated with RÚV) | `2026.08.25` |
@@ -322,7 +322,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Free My TV**<br>[simbasjungles](https://github.com/simbasjungles/free-my-tv) | Fast, ad-free home screen with your app shelf, weather, sunset-based day/night theme and a photo screensaver. | `v2.1.0` |
 | **Grid Launcher**<br>[mestela](https://github.com/mestela/grid-launcher-tizen) | Minimal icon-grid home screen: your apps in a grid, HDMI inputs in the bottom row, optional photo screensaver from a NAS. | `v1.0.11` |
 | **Haven**<br>[natureglass](https://github.com/natureglass/haven-tizen-ha) | Home Assistant powered home screen: sensors, lights and scenes by room, weather, live cameras, a Jellyfin client and music from Home Assistant's media folder. | `053a31e` |
-| **Herald** `Freemium`<br>[iwinties](https://github.com/iwinties/herald) | Show smart home alerts and live cameras over your show. | `v0.15.4` |
+| **Herald** `Freemium`<br>[iwinties](https://github.com/iwinties/herald) | Show smart home alerts and live cameras over your show. | `v0.15.5` |
 | **Highdrift**<br>[maniac75](https://github.com/maniac75/highdrift) | Apple's aerial screensaver videos in 4K, full screen, streamed from Apple. | `v2.0.0` |
 | **Hourly Art**<br>[JungeJ](https://github.com/JungeJ/hourly-art-tv) | A different museum artwork every hour, with a label and clock: paintings, modern art, prints and vintage posters. | `v1.3.0` |
 | **Lumen**<br>[itsjustdeepred](https://github.com/itsjustdeepred/lumen) | Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. | `v0.8.1` |
