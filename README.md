@@ -77,7 +77,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **PlayerAVPlay**<br>[yadPe](https://github.com/yadPe/PlayerAVPlay) | AVPlayer app | `latest` |
 | **Pley**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (web) for Samsung TV: movies, shows, music and live TV from your Pley server. | `cf7b49c` |
 | **Pley (native)**<br>[pley-media-server](https://github.com/pley-media-server/pley) | Official Pley client (native) for Samsung TV: movies, shows, music and live TV from your Pley server. | `release-2026-12-30` |
-| **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.6.0` |
+| **Prairie**<br>[Prairie-Server](https://github.com/Prairie-Server/prairie-smarttv) | Flutter client for the self-hosted Prairie media server (native .tpk): multi-server registry with LAN discovery, profiles with PIN, Quick Connect sign-in and AVPlay playback. | `v0.7.0` |
 | **RadioActive2Samsung**<br>[zabique](https://github.com/zabique/RadioActive2Samsung) | Internet radio built for the TV remote, modeled on the radio-active terminal player: thousands of radio-browser.info stations by country, genre or search, favorites you can reorder, sorting by votes, name or plays today, a visualizer, a startup station and five languages. | `v1.0.0` |
 | **Reiverr**<br>[aleksilassila](https://github.com/aleksilassila/reiverr) | A clean combined interface for Jellyfin, TMDB, Radarr and Sonarr, as well as a replacement to Overseerr. | `5923207` |
 | **SamSUCKS**<br>[rfaile313](https://github.com/rfaile313/samsucks) | Fast from-scratch Plex client for Samsung Tizen 6.5+ TVs: smooth scrolling, hardware AVPlay playback with direct play, instant search, audio/subtitle picker and up-next autoplay. | `6b00e92` |
@@ -153,7 +153,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Televis** `Paid`<br>[Televis](https://github.com/BQRA/televis-tizen) | IPTV player for Samsung TVs targeting Tizen 5.0+ (2019+), with live TV, movies and series from user-provided Xtream Codes accounts. | `2.3.1` |
 | **Tizen IPTV Player by mhma26395**<br>[mhma26395-ctrl](https://github.com/mhma26395-ctrl/tizen-iptv-player) | Lightweight IPTV player for compatible Samsung Tizen TVs. | `V1.0` |
 | **TV Hub**<br>[developerdmar-cpu](https://github.com/developerdmar-cpu/TV-Hub) | A free IPTV player for Samsung Smart TVs, featuring Xtream Codes login and easy access to Live TV, Movies, and Series through a clean, modern interface. | `v2.1.0` |
-| **TV IPTV**<br>[arifstia](https://github.com/arifstia/tv-iptv) | IPTV player for Samsung Tizen TVs with M3U/M3U8 playlists, Xtream Codes, XMLTV EPG, programme reminders, stream info and six colour themes. | `v2.3.4` |
+| **TV IPTV**<br>[arifstia](https://github.com/arifstia/tv-iptv) | IPTV player for Samsung Tizen TVs with M3U/M3U8 playlists, Xtream Codes, XMLTV EPG, programme reminders, stream info and six colour themes. | `v2.3.5` |
 | **TVapp**<br>[KaashDev](https://github.com/KaashDev/TVapp) | Enable seamless playback of HLS/m3u8 streams as channels. | `latest` |
 | **TZ Play**<br>[michaellrz](https://github.com/michaellrz/TzPlay-app) | IPTV player for Samsung TVs with Tizen 6.0+: Xtream Codes and M3U, live TV, guide, movies and series. | `v1.3.6` |
 | **VexonTV**<br>[VexonTV](https://github.com/DvzZDev/VexonTV) | Live TV player for Samsung Tizen TVs: M3U, Xtream Codes and Stalker portals, provider EPG and a remote-first interface. | `9aa670e` |
@@ -320,7 +320,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Free My TV**<br>[simbasjungles](https://github.com/simbasjungles/free-my-tv) | Fast, ad-free home screen with your app shelf, weather, sunset-based day/night theme and a photo screensaver. | `v2.1.0` |
 | **Grid Launcher**<br>[mestela](https://github.com/mestela/grid-launcher-tizen) | Minimal icon-grid home screen: your apps in a grid, HDMI inputs in the bottom row, optional photo screensaver from a NAS. | `v1.0.11` |
 | **Haven**<br>[natureglass](https://github.com/natureglass/haven-tizen-ha) | Home Assistant powered home screen: sensors, lights and scenes by room, weather, live cameras, a Jellyfin client and music from Home Assistant's media folder. | `053a31e` |
-| **Herald** `Freemium`<br>[iwinties](https://github.com/iwinties/herald) | Show smart home alerts and live cameras over your show. | `v0.15.3` |
+| **Herald** `Freemium`<br>[iwinties](https://github.com/iwinties/herald) | Show smart home alerts and live cameras over your show. | `v0.15.4` |
 | **Highdrift**<br>[maniac75](https://github.com/maniac75/highdrift) | Apple's aerial screensaver videos in 4K, full screen, streamed from Apple. | `v2.0.0` |
 | **Hourly Art**<br>[JungeJ](https://github.com/JungeJ/hourly-art-tv) | A different museum artwork every hour, with a label and clock: paintings, modern art, prints and vintage posters. | `v1.3.0` |
 | **Lumen**<br>[itsjustdeepred](https://github.com/itsjustdeepred/lumen) | Glasshouse-style Home screen for the Home key: clock, weather, Home Assistant values, apps and inputs over a wallpaper for each time of day. | `v0.8.1` |
