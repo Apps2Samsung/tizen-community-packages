@@ -8,6 +8,6 @@
   "source": "release",
   "branch": "samsung-tv-features",
   "assets": [
-    { "match": "Vemm-.*[.]wgt$", "output_name": "Vemm.wgt" }
+    { "match": "Vemm-.*[.]wgt$", "output_name": "Vemm-superseded.wgt" }
   ]
 }
