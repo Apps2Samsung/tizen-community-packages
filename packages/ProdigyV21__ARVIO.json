@@ -1,0 +1,12 @@
+{
+  "name": "ARVIO",
+  "description": "Media hub for your own add-ons, home servers (Plex, Jellyfin, Emby) and TV lists, with the same look as ARVIO on Android TV. Films, series, live TV with a guide, music, profiles and sync between your devices. No films, series or TV channels included. For Samsung TVs from 2021 (Tizen 6.0 or newer). Free; an optional ARVIO Premium account adds AI subtitles and the assistant without your own AI key.",
+  "category": "media",
+  "flags": ["freemium"],
+  "repo": "ProdigyV21/ARVIO",
+  "source": "release",
+  "branch": "main",
+  "release_tag_prefix": "samsung-tv-",
+  "output_name": "ARVIO.wgt",
+  "preview_image": "https://arvio.tv/assets/home/img/tv-home.webp"
+}
