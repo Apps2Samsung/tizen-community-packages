@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "053a31e13e9a0e87be1c674a258cb6f3eafbf2b2",
-  "build:pley-media-server/pley@master": "7af27f88d093bddac187da1fa565771062d8d9a9",
+  "build:pley-media-server/pley@master": "184fb45995cfc59047eea716efe0cd2a326c65e0",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -184,6 +184,7 @@
   "release:iwinties/herald": "v0.15.4",
   "release:janrydzewski/kick-tv-2.0": "v2.0.1",
   "release:jmonsellier/milutv-samsung": "v1.6.0",
+  "release:joergp/md-viewer-tizen": "v1.0.0",
   "release:josepvarela/OsmTwichPlayer": "v4.5.0",
   "release:kingflooow/floh-iptv": "v1.9.0",
   "release:kromatv/kroma": "v0.1.40",
@@ -465,6 +466,7 @@
   "config:release:iwinties/herald": "c391cc9c549e5173",
   "config:release:janrydzewski/kick-tv-2.0": "cb85c20f71e895c0",
   "config:release:jmonsellier/milutv-samsung": "ee1a3521d88b92a9",
+  "config:release:joergp/md-viewer-tizen": "6d57b63d2ebb6ebd",
   "config:release:josepvarela/OsmTwichPlayer": "6aac09e421ed216c",
   "config:release:kingflooow/floh-iptv": "bb1c6e5df427e704",
   "config:release:kromatv/kroma": "c72d1995164ed418",
@@ -562,8 +564,8 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1423",
-  "stale:release:andrearicci93/vetro": "community-1423",
-  "stale:release:christopherklint97/streamvault": "community-1423",
-  "stale:release:pley-media-server/pley": "community-1423"
+  "stale:release:MrSimmo/sonance3": "community-1424",
+  "stale:release:andrearicci93/vetro": "community-1424",
+  "stale:release:christopherklint97/streamvault": "community-1424",
+  "stale:release:pley-media-server/pley": "community-1424"
 }
