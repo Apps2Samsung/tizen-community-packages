@@ -48,7 +48,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
 | **AmorecoFlix**<br>[Pablitorox](https://github.com/Pablitorox/AmorecoFlix) | Personal Netflix-style player for a USB drive plugged into the TV: posters, synopses, continue watching, next episode, skip intro, audio and subtitle choice. | `a5551e0` |
-| **Auger**<br>[threadalus](https://github.com/threadalus/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 4.0+; support for 4.0 to 7.0 is experimental). | `v1.24.0` |
+| **Auger**<br>[threadalus](https://github.com/threadalus/Auger-Tizen) | Third-party Samsung TV client for Silo self-hosted media servers (Tizen 4.0+; support for 4.0 to 7.0 is experimental). | `v1.25.0` |
 | **Beam-TV**<br>[TAGISWILD](https://github.com/TAGISWILD/beam-tv) | Open-source USB and DLNA media player for Samsung Tizen TVs: subtitles, resume playback, remote navigation, and a local companion server. | `v1.0.1` |
 | **Chorus2-Tizen**<br>[Chorus2-Tizen](https://github.com/PatrickSt1991/chorus2-tizen) | Chorus2-Tizen (Kodi) Samsung Tizen. | `tizen-v21.x-1.0.1-2026-05-21-1443` |
 | **Couchly**<br>[Anostraca](https://github.com/Anostraca/couchly) | Plex, Jellyfin and Emby client for Samsung Tizen TVs, built with Flutter (native .tpk). | `couchly-v1.1.3` |
@@ -158,7 +158,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **TZ Play**<br>[michaellrz](https://github.com/michaellrz/TzPlay-app) | IPTV player for Samsung TVs with Tizen 6.0+: Xtream Codes and M3U, live TV, guide, movies and series. | `v1.3.6` |
 | **VexonTV**<br>[VexonTV](https://github.com/DvzZDev/VexonTV) | Live TV player for Samsung Tizen TVs: M3U, Xtream Codes and Stalker portals, provider EPG and a remote-first interface. | `9aa670e` |
 | **VidiList - IPTV Player**<br>[vibec0ding01](https://github.com/vibec0ding01/VidiList-Samsung) | Plays user-provided M3U and Xtream playlists with XMLTV programme guide, favourites and local phone transfer. | `v1.1.1` |
-| **VortixTV**<br>[Rusty24h](https://github.com/Rusty24h/VortixTV) | All in one IPTV player supporting Stalker MAG portals, Xtream Codes, M3U/M3U8, and MPEG-DASH (Widevine, PlayReady & ClearKey DRM). | `2.3.3` |
+| **VortixTV**<br>[Rusty24h](https://github.com/Rusty24h/VortixTV) | All in one IPTV player supporting Stalker MAG portals, Xtream Codes, M3U/M3U8, and MPEG-DASH (Widevine, PlayReady & ClearKey DRM). | `2.3.4` |
 | **WEMIN TV Player**<br>[Shicknovz](https://github.com/Shicknovz/WEMIN_TV_Player) | Player for Samsung Tizen 5.5+ based on Saimo TV (MIT). | `v0.4.0` |
 | **Xtivio IPTV**<br>[Xtivio](https://github.com/xtivio/xtivio-iptv) | Free IPTV player for M3U, Xtream Codes and Stalker portals, with a guide, catch-up, movies and series with resume, and pairing from your phone. | `v1.0.15` |
 
@@ -228,7 +228,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
-| **Apocalypse Survival**<br>[Mizael-sousa](https://github.com/Mizael-sousa/APOCALYPSE-SURVIVAL-v28) | 2D survival game made for Samsung TVs (Sobrevivência ao Apocalipse): gather, craft and build a shelter, farm through the seasons, raise animals, help survivors and explore caves, villages and bunkers. | `V64` |
+| **Apocalypse Survival**<br>[Mizael-sousa](https://github.com/Mizael-sousa/APOCALYPSE-SURVIVAL-v28) | 2D survival game made for Samsung TVs (Sobrevivência ao Apocalipse): gather, craft and build a shelter, farm through the seasons, raise animals, help survivors and explore caves, villages and bunkers. | `V72` |
 | **Baloney**<br>[duntik](https://github.com/duntik/tizen_game_baloney) | Bluffing quiz for 3 to 8 players: type a believable fake answer on your phone via a QR code, then find the true one; plus a daily paper for the remote alone. | `v1.1.0` |
 | **Chiaki for Samsung TV**<br>[wrongsounds](https://github.com/wrongsounds/chiaki-for-samsung-tv) | PlayStation Remote Play for Samsung TVs from 2016 on, with a new TV interface and your phone as a controller. | `v0.6.2` |
 | **Chiaki-Tizen**<br>[Chiaki-Tizen](https://github.com/Trent407/chiaki-tizen) | An open source PlayStation remote play project serving as the next-generation of Chiaki. | `v0.3.0` |
