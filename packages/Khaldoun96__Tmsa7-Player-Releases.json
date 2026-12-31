@@ -1,0 +1,17 @@
+{
+  "name": "Tmsa7 Player",
+  "description": "Free media player for user-provided M3U playlists, Xtream accounts and Stalker portals. No channels, subscriptions or media included.",
+  "category": "iptv",
+  "repo": "Khaldoun96/Tmsa7-Player-Releases",
+  "source": "release",
+  "branch": "main",
+  "flags": [
+    "closed-source"
+  ],
+  "assets": [
+    {
+      "match": "^Tmsa7-Player-samsung\\.wgt$",
+      "output_name": "Tmsa7-Player-samsung.wgt"
+    }
+  ]
+}
