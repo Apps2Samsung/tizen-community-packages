@@ -1,5 +1,7 @@
 {
-  "name": "Vemm",
+  "name": "Vemm (preview fork)",
+  "enabled": false,
+  "removed": { "reason": "superseded", "note": "Replaced by the official Vemm build. Install Vemm again from the catalogue; you may need to link Plex once more." },
   "description": "Unofficial Plex-compatible media player for Samsung Tizen TVs with AVPlay playback, Direct Play and server transcoding.",
   "category": "media",
   "repo": "somefosterkid/vemm",
