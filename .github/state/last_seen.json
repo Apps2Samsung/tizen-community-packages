@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "053a31e13e9a0e87be1c674a258cb6f3eafbf2b2",
-  "build:pley-media-server/pley@master": "184fb45995cfc59047eea716efe0cd2a326c65e0",
+  "build:pley-media-server/pley@master": "3dd0113d578a7dc689f880501efd7f492d8d3bb6",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -132,7 +132,7 @@
   "release:andrearicci93/vetro": "v0.7.9",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.5",
   "release:arifstia/tv-iptv": "v2.3.5",
-  "release:arifstia/youtube-mod-rust": "v2.5.6",
+  "release:arifstia/youtube-mod-rust": "v2.5.7",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.11",
   "release:cash94/MonoServer": "v2.0.22",
@@ -566,8 +566,8 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1427",
-  "stale:release:andrearicci93/vetro": "community-1427",
-  "stale:release:christopherklint97/streamvault": "community-1427",
-  "stale:release:pley-media-server/pley": "community-1427"
+  "stale:release:MrSimmo/sonance3": "community-1428",
+  "stale:release:andrearicci93/vetro": "community-1428",
+  "stale:release:christopherklint97/streamvault": "community-1428",
+  "stale:release:pley-media-server/pley": "community-1428"
 }
