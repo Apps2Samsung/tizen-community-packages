@@ -1,4 +1,4 @@
-name: TEMP try the renewed Tizen CA
+name: TEMP package without a certificate
 on:
   push:
     branches: [ci-renew-tizen-ca]
@@ -20,57 +20,6 @@ jobs:
           key: tizen-web-sdk-4.0
           fail-on-cache-miss: true
       - run: chmod -R +x tizen-studio
-      - name: Renew the Tizen certificate authorities
-        run: |
-          BASE="https://download.tizen.org/sdk/tizenstudio/official"
-          GEN="${GITHUB_WORKSPACE}/tizen-studio/tools/certificate-generator"
-          curl -fsSL --retry 3 -o pkg_list "${BASE}/pkg_list_ubuntu-64"
-          block=$(awk 'BEGIN { RS = "" } /(^|\n)Package *: *certificate-generator(\n|$)/' pkg_list)
-          path=$(printf '%s\n' "$block" | sed -n 's/^Path *: *//p' | head -1)
-          sha=$(printf '%s\n' "$block" | sed -n 's/^SHA256 *: *//p' | head -1)
-          case "$path" in
-            /binary/certificate-generator_*.zip) ;;
-            *) echo "::error::the Tizen package list names no certificate-generator"; exit 1 ;;
-          esac
-          curl -fsSL --retry 3 -o generator.zip "${BASE}${path}"
-          echo "${sha}  generator.zip" | sha256sum -c -
-          unzip -q -o generator.zip 'data/tools/certificate-generator/*' -d generator
-          cp -r generator/data/tools/certificate-generator/. "${GEN}/"
-          rm -rf pkg_list generator.zip generator
-          CA="${GEN}/certificates/developer/tizen-developer-ca.cer"
-          # Still valid a month from now, or the run says so here and not as a bare exit 1.
-          openssl x509 -in "$CA" -noout -subject -enddate -checkend 2592000 \
-            || openssl x509 -inform der -in "$CA" -noout -subject -enddate -checkend 2592000
-      - name: Create signing certificate
-        # `tizen certificate` of this Tizen Studio fails with the renewed authority
-        # too, and does not say why. The author certificate is made here instead,
-        # signed by that authority with its own key, in the shape the SDK gives one.
-        env:
-          NODE_OPTIONS: ''
-        run: |
-          GEN="${GITHUB_WORKSPACE}/tizen-studio/tools/certificate-generator/certificates/developer"
-          mkdir -p tizen-studio-data/keystore/author tizen-studio-data/profile
-          CA_PASS=$(sed -n 's/^PASSWD_OF_ISSUER_FOR_DEV=//p' "${GEN}/conf.ini" | tr -d '\r')
-          printf '%s\n' "basicConstraints=CA:FALSE" "keyUsage=digitalSignature,keyEncipherment" \
-            "extendedKeyUsage=clientAuth,emailProtection" "subjectKeyIdentifier=hash" > author.ext
-          openssl req -new -newkey rsa:2048 -nodes -keyout author.key -out author.csr \
-            -subj "/C=NL/ST=Community/L=World/O=${CERT_NAME}/CN=${CERT_NAME}/emailAddress=community@example.org"
-          openssl x509 -req -in author.csr -sha256 -days 365 -extfile author.ext \
-            -CA "${GEN}/tizen-developer-ca.cer" -CAkey "${GEN}/tizen-developer-ca-privatekey.pem" \
-            -passin "pass:${CA_PASS}" -set_serial "$(date +%s%3N)" -out author.crt
-          # Triple DES and a SHA-1 MAC: what the Java in Tizen Studio can open.
-          openssl pkcs12 -export -inkey author.key -in author.crt \
-            -certfile "${GEN}/tizen-developer-ca.cer" -name "$CERT_NAME" \
-            -keypbe PBE-SHA1-3DES -certpbe PBE-SHA1-3DES -macalg sha1 \
-            -passout "pass:${CERT_PASSWORD}" -out "tizen-studio-data/keystore/author/${CERT_NAME}.p12"
-          rm -f author.key author.csr author.crt author.ext
-          ./tizen-studio/tools/ide/bin/tizen security-profiles add \
-            -n "$CERT_NAME" \
-            -a "./tizen-studio-data/keystore/author/${CERT_NAME}.p12" \
-            -p "$CERT_PASSWORD"
-          ./tizen-studio/tools/ide/bin/tizen cli-config \
-            "profiles.path=./tizen-studio-data/profile/profiles.xml"
-
       - name: Create expect script
         run: |
           printf '%s\n' \
@@ -86,7 +35,7 @@ jobs:
             > package.exp
           chmod +x package.exp
       - run: sudo apt-get install -y --no-install-recommends expect
-      - name: Package a two-file app
+      - name: Package a two-file app, from its own folder as the real job does
         env:
           TIZEN_PATH: ${{ github.workspace }}/tizen-studio
         run: |
@@ -94,9 +43,6 @@ jobs:
           printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>' '<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://example.org/Try" version="1.0.0">' '<tizen:application id="abcdefghij.Try" package="abcdefghij" required_version="2.3"/>' '<content src="index.html"/><name>Try</name></widget>' > config.xml
           echo '<!doctype html><title>Try</title>' > index.html
           "$TIZEN_PATH/tools/ide/bin/tizen" build-web
-          cd ..
-          # From the workspace root, as the real job does: profiles.path is relative.
-          ./package.exp "$PWD/app/.buildResult"
-          ls -l app/.buildResult/*.wgt
-          unzip -l app/.buildResult/*.wgt | grep signature
-          test "$(unzip -l app/.buildResult/*.wgt | grep -c signature)" = 2
+          expect "$GITHUB_WORKSPACE/package.exp" "$PWD/.buildResult"
+          ls -l .buildResult/*.wgt
+          unzip -l .buildResult/*.wgt
