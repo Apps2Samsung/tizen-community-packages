@@ -1,0 +1,13 @@
+{
+  "name": "YT Mod",
+  "description": "Customizable ad-free YouTube TV: add up to 10 scripts of your own by URL, next to the bundled TizenTube userscript by Reis Can (ad blocking, SponsorBlock, DeArrow, speed control). Built in for parents, behind a PIN: Screen Time (daily limit, viewing sessions, eye breaks) and Math Tube (a sum to solve every few minutes). Can fetch newer TizenTube versions from npm if you choose to. After install, set Developer Mode Host PC IP to 127.0.0.1 and restart the TV. Not for Tizen 3; tested on The Frame 2022.",
+  "category": "streaming",
+  "repo": "alfrededison/tizen-ytmod",
+  "source": "release",
+  "branch": "main",
+  "flags": ["self-updating"],
+  "assets": [
+    { "match": "^ytmod-unsigned[.]wgt$", "output_name": "YTMod.wgt" }
+  ],
+  "preview_image": "https://raw.githubusercontent.com/alfrededison/tizen-ytmod/main/docs/screenshots/cover.png"
+}
