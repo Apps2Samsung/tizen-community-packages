@@ -94,6 +94,9 @@ jobs:
           printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>' '<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://example.org/Try" version="1.0.0">' '<tizen:application id="abcdefghij.Try" package="abcdefghij" required_version="2.3"/>' '<content src="index.html"/><name>Try</name></widget>' > config.xml
           echo '<!doctype html><title>Try</title>' > index.html
           "$TIZEN_PATH/tools/ide/bin/tizen" build-web
-          ../package.exp "$PWD/.buildResult"
-          ls -l .buildResult/*.wgt
-          unzip -l .buildResult/*.wgt | grep -c 'signature'
+          cd ..
+          # From the workspace root, as the real job does: profiles.path is relative.
+          ./package.exp "$PWD/app/.buildResult"
+          ls -l app/.buildResult/*.wgt
+          unzip -l app/.buildResult/*.wgt | grep signature
+          test "$(unzip -l app/.buildResult/*.wgt | grep -c signature)" = 2
