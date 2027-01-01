@@ -61,7 +61,7 @@
   "release:JJrexWang/FnTV-for-Tizen": "v1.6.0",
   "release:JungeJ/hourly-art-tv": "v1.3.0",
   "release:Kepler75/StremioK": "v2.5.5",
-  "release:Khaldoun96/Tmsa7-Player-Releases": "v2027.01.01-1",
+  "release:Khaldoun96/Tmsa7-Player-Releases": "v2027.01.01-2",
   "release:KirshSaft/TV-Lock": "v1.5.0",
   "release:Knikt/APL-Launcher": "v2.1.3",
   "release:Knikt/APL-TV": "v3.9.8",
@@ -253,7 +253,7 @@
   "release:thalesv6/scummvm-tizen": "v0.3.1",
   "release:therosaer/SubTizen": "v1.2.1",
   "release:thomasrtg/native-aio": "v1.3.1",
-  "release:threadalus/Auger-Tizen": "v1.28.0",
+  "release:threadalus/Auger-Tizen": "v1.28.1",
   "release:titlog/bilibili-tizen": "v1.6.12",
   "release:titlog/douyin-tizen": "v1.4.22",
   "release:titlog/pikpak-tizen": "v1.0.1",
@@ -568,9 +568,9 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:build:pley-media-server/pley": "community-1441",
-  "stale:release:MrSimmo/sonance3": "community-1441",
-  "stale:release:andrearicci93/vetro": "community-1441",
-  "stale:release:christopherklint97/streamvault": "community-1441",
-  "stale:release:pley-media-server/pley": "community-1441"
+  "stale:build:pley-media-server/pley": "community-1442",
+  "stale:release:MrSimmo/sonance3": "community-1442",
+  "stale:release:andrearicci93/vetro": "community-1442",
+  "stale:release:christopherklint97/streamvault": "community-1442",
+  "stale:release:pley-media-server/pley": "community-1442"
 }
