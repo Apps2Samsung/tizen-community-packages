@@ -10,6 +10,11 @@
   "source": "release",
   "branch": "main",
   "release_tag_prefix": "v",
-  "output_name": "OmniTV-samsung.wgt",
+  "assets": [
+    {
+      "match": "OmniTV-samsung.wgt",
+      "output_name": "OmniTV-samsung.wgt"
+    }
+  ],
   "preview_image": "https://raw.githubusercontent.com/stylianosc/omnitv-downloads/main/preview.jpg"
 }
