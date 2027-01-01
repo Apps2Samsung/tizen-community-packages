@@ -1,0 +1,10 @@
+{
+  "name": "PC Mode Button",
+  "description": "Makes the remote's Samsung TV Plus button switch to the computer on your HDMI input instead. TV Plus can't be watched while installed. Made for a 2025 Smart Monitor M7. No root.",
+  "category": "tools",
+  "cert_level": "partner",
+  "repo": "Pranay-a-1/tizen-pc-mode-button",
+  "source": "release",
+  "branch": "main",
+  "output_name": "PcModeButton.wgt"
+}
