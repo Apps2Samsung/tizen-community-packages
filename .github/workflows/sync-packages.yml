@@ -580,14 +580,54 @@ jobs:
 
       - name: Fix Tizen Studio permissions
         run: chmod -R +x tizen-studio
-      - name: Create signing certificate
+      # The Tizen Developers CA in the cached Tizen Studio ended on 2027-01-01, and
+      # `tizen certificate` fails from that day on. Tizen publishes the renewed
+      # authority (to 2041) in its certificate-generator package: the one its own
+      # package list names is laid over the cached one.
+      - name: Renew the Tizen certificate authorities
         run: |
+          BASE="https://download.tizen.org/sdk/tizenstudio/official"
+          GEN="${GITHUB_WORKSPACE}/tizen-studio/tools/certificate-generator"
+          curl -fsSL --retry 3 -o pkg_list "${BASE}/pkg_list_ubuntu-64"
+          block=$(awk 'BEGIN { RS = "" } /(^|\n)Package *: *certificate-generator(\n|$)/' pkg_list)
+          path=$(printf '%s\n' "$block" | sed -n 's/^Path *: *//p' | head -1)
+          sha=$(printf '%s\n' "$block" | sed -n 's/^SHA256 *: *//p' | head -1)
+          case "$path" in
+            /binary/certificate-generator_*.zip) ;;
+            *) echo "::error::the Tizen package list names no certificate-generator"; exit 1 ;;
+          esac
+          curl -fsSL --retry 3 -o generator.zip "${BASE}${path}"
+          echo "${sha}  generator.zip" | sha256sum -c -
+          unzip -q -o generator.zip 'data/tools/certificate-generator/*' -d generator
+          cp -r generator/data/tools/certificate-generator/. "${GEN}/"
+          rm -rf pkg_list generator.zip generator
+          CA="${GEN}/certificates/developer/tizen-developer-ca.cer"
+          # Still valid a month from now, or the run says so here and not as a bare exit 1.
+          openssl x509 -in "$CA" -noout -subject -enddate -checkend 2592000 \
+            || openssl x509 -inform der -in "$CA" -noout -subject -enddate -checkend 2592000
+      - name: Create signing certificate
+        # `tizen certificate` of this Tizen Studio fails with the renewed authority
+        # too, and does not say why. The author certificate is made here instead,
+        # signed by that authority with its own key, in the shape the SDK gives one.
+        env:
+          NODE_OPTIONS: ''
+        run: |
+          GEN="${GITHUB_WORKSPACE}/tizen-studio/tools/certificate-generator/certificates/developer"
           mkdir -p tizen-studio-data/keystore/author tizen-studio-data/profile
-          ./tizen-studio/tools/ide/bin/tizen certificate \
-            -a "$CERT_NAME" -p "$CERT_PASSWORD" \
-            -c NL -s Community -ct World \
-            -o "$CERT_NAME" -n "$CERT_NAME" \
-            -e community@example.org -f "$CERT_NAME"
+          CA_PASS=$(sed -n 's/^PASSWD_OF_ISSUER_FOR_DEV=//p' "${GEN}/conf.ini" | tr -d '\r')
+          printf '%s\n' "basicConstraints=CA:FALSE" "keyUsage=digitalSignature,keyEncipherment" \
+            "extendedKeyUsage=clientAuth,emailProtection" "subjectKeyIdentifier=hash" > author.ext
+          openssl req -new -newkey rsa:2048 -nodes -keyout author.key -out author.csr \
+            -subj "/C=NL/ST=Community/L=World/O=${CERT_NAME}/CN=${CERT_NAME}/emailAddress=community@example.org"
+          openssl x509 -req -in author.csr -sha256 -days 365 -extfile author.ext \
+            -CA "${GEN}/tizen-developer-ca.cer" -CAkey "${GEN}/tizen-developer-ca-privatekey.pem" \
+            -passin "pass:${CA_PASS}" -set_serial "$(date +%s%3N)" -out author.crt
+          # Triple DES and a SHA-1 MAC: what the Java in Tizen Studio can open.
+          openssl pkcs12 -export -inkey author.key -in author.crt \
+            -certfile "${GEN}/tizen-developer-ca.cer" -name "$CERT_NAME" \
+            -keypbe PBE-SHA1-3DES -certpbe PBE-SHA1-3DES -macalg sha1 \
+            -passout "pass:${CERT_PASSWORD}" -out "tizen-studio-data/keystore/author/${CERT_NAME}.p12"
+          rm -f author.key author.csr author.crt author.ext
           ./tizen-studio/tools/ide/bin/tizen security-profiles add \
             -n "$CERT_NAME" \
             -a "./tizen-studio-data/keystore/author/${CERT_NAME}.p12" \
