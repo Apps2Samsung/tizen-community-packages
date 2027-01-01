@@ -29,7 +29,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "053a31e13e9a0e87be1c674a258cb6f3eafbf2b2",
-  "build:pley-media-server/pley@master": "b5f4ffe1e441bb2ce50922d28ca076d6bd520a3c",
+  "build:pley-media-server/pley@master": "db6b2c7839414d0c3564d765940d092efa06dd46",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -39,7 +39,7 @@
   "build:zephy-lee/velovistrix-tizen@main": "d13667833b1896c1eef5ce78b92307387476d172",
   "build:zonya/sendspin-cinema-tizen@main": "366de98dbe7dcb41c606477e8ef50b9a463e1766",
   "release:3n9/DirigeraTizenJS": "v0.4.2-beta",
-  "release:AdvaithAvinash/AniUltimatium": "stable-v1.38",
+  "release:AdvaithAvinash/AniUltimatium": "stable-v1.40",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
   "release:Ahmed-Makled/km-tv": "v1.0.328",
   "release:Amedeo2027/free-player": "v1.17.10",
@@ -568,9 +568,9 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:build:pley-media-server/pley": "community-1442",
-  "stale:release:MrSimmo/sonance3": "community-1442",
-  "stale:release:andrearicci93/vetro": "community-1442",
-  "stale:release:christopherklint97/streamvault": "community-1442",
-  "stale:release:pley-media-server/pley": "community-1442"
+  "stale:build:pley-media-server/pley": "community-1443",
+  "stale:release:MrSimmo/sonance3": "community-1443",
+  "stale:release:andrearicci93/vetro": "community-1443",
+  "stale:release:christopherklint97/streamvault": "community-1443",
+  "stale:release:pley-media-server/pley": "community-1443"
 }
