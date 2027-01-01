@@ -580,21 +580,14 @@ jobs:
 
       - name: Fix Tizen Studio permissions
         run: chmod -R +x tizen-studio
-      - name: Create signing certificate
-        run: |
-          mkdir -p tizen-studio-data/keystore/author tizen-studio-data/profile
-          ./tizen-studio/tools/ide/bin/tizen certificate \
-            -a "$CERT_NAME" -p "$CERT_PASSWORD" \
-            -c NL -s Community -ct World \
-            -o "$CERT_NAME" -n "$CERT_NAME" \
-            -e community@example.org -f "$CERT_NAME"
-          ./tizen-studio/tools/ide/bin/tizen security-profiles add \
-            -n "$CERT_NAME" \
-            -a "./tizen-studio-data/keystore/author/${CERT_NAME}.p12" \
-            -p "$CERT_PASSWORD"
-          ./tizen-studio/tools/ide/bin/tizen cli-config \
-            "profiles.path=./tizen-studio-data/profile/profiles.xml"
-
+      # No signing certificate is made here. The step that made one ("tizen
+      # certificate") fails since 2027-01-01, when the Tizen Developers CA in this
+      # Tizen Studio ended, and took every build leg with it. Its certificate was
+      # never used: the profile path it set is relative, packaging runs from the
+      # project's folder, and the packager then says "There is no CommunityPack"
+      # and writes the package without a signature. That is what this catalog
+      # ships and expects: a package is signed at install time, with the user's
+      # certificate.
       - name: Create expect script
         run: |
           printf '%s\n' \
