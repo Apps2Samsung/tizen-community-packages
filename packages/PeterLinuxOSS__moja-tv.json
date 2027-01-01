@@ -1,0 +1,18 @@
+{
+  "name": "Moja TV",
+  "description": "Unofficial client for your own TeatrO / flexiTV subscription (Slovakia, Czechia): live TV, catch-up archive, commercial breaks marked on the timeline and optional Home Assistant control. Slovak interface.",
+  "category": "iptv",
+  "repo": "PeterLinuxOSS/moja-tv",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^MojaTV[.]wgt$",
+      "output_name": "MojaTV.wgt"
+    }
+  ],
+  "flags": [
+    "self-updating"
+  ],
+  "preview_image": "https://raw.githubusercontent.com/PeterLinuxOSS/moja-tv/main/docs/ovladanie.png"
+}
