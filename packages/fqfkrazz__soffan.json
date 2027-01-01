@@ -1,0 +1,12 @@
+{
+  "name": "Soffan",
+  "description": "Jellyfin and Seerr in one app, for your own servers: continue watching, discover and request new titles, trailers, skip intro. In English and Swedish.",
+  "category": "media",
+  "repo": "fqfkrazz/soffan",
+  "source": "release",
+  "branch": "main",
+  "preview_image": "https://raw.githubusercontent.com/fqfkrazz/soffan/main/docs/home.png",
+  "assets": [
+    { "match": "^Soffan[.]wgt$", "output_name": "Soffan.wgt" }
+  ]
+}
