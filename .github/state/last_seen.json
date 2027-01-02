@@ -228,7 +228,7 @@
   "release:no-cover/youtube-dummy": "1.0.0",
   "release:numbereleven-a/Tizen2.4-Media-Player": "v1.0",
   "release:numbereleven-a/TizenTube-2.4-Native": "v1.1.2",
-  "release:numbereleven-a/TizenTube-old-tizen": "v2.6.0",
+  "release:numbereleven-a/TizenTube-old-tizen": "v2.6.1",
   "release:numbereleven-a/inet-speed-old-tizen": "v1.2.0",
   "release:numbereleven-a/smarttv-twitch-old-tizen": "4.1.9",
   "release:oguzhangunel/route-samsung": "v1.0.8",
@@ -258,7 +258,7 @@
   "release:therosaer/SubTizen": "v1.2.1",
   "release:thomasrtg/native-aio": "v1.3.1",
   "release:threadalus/Auger-Tizen": "v1.44.2",
-  "release:titlog/bilibili-tizen": "v1.6.14",
+  "release:titlog/bilibili-tizen": "v1.6.16",
   "release:titlog/douyin-tizen": "v1.4.23",
   "release:titlog/pikpak-tizen": "v1.0.1",
   "release:titlog/telegram-tizen": "v1.7.0",
@@ -577,7 +577,7 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1462",
-  "stale:release:andrearicci93/vetro": "community-1462",
-  "stale:release:christopherklint97/streamvault": "community-1462"
+  "stale:release:MrSimmo/sonance3": "community-1463",
+  "stale:release:andrearicci93/vetro": "community-1463",
+  "stale:release:christopherklint97/streamvault": "community-1463"
 }
