@@ -782,3 +782,7 @@ downloads the file your manifest picks: it fails if that file has no `config.xml
 The bot may also post **Policy hints**: guesses about [What we accept](#-what-we-accept), such as a
 missing `closed-source`, `self-updating` or pricing flag, or a fork that should share its original's `group`.
 They never fail the check; a maintainer reads them while reviewing.
+
+It may post an **AI first pass** too: a free AI model compares your PR text and manifest with the
+repository and the downloaded package, and fills in a short checklist. It can be wrong, it never
+fails the check, and it doesn't approve or reject anything; a maintainer decides.
