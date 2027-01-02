@@ -1,6 +1,6 @@
 {
   "name": "Surround Test Fan3k",
-  "description": "Surround sound and Dolby Atmos test: 5.1 channel test with voice announcements, 5.1.4+ music demo, Atmos and A/V sync tests for any soundbar or receiver over HDMI eARC/ARC. Flashing-light epilepsy warning on the sync test.",
+  "description": "Dolby Atmos and surround sound test for any soundbar or receiver over HDMI eARC/ARC: 5.1 channel test with voice announcements, 5.1.4+ music demo, Atmos test and A/V sync test (flashing-light epilepsy warning).",
   "category": "tools",
   "repo": "fan3k/surround-test-tv",
   "source": "release",
