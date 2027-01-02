@@ -39,7 +39,7 @@
   "build:zephy-lee/velovistrix-tizen@main": "d13667833b1896c1eef5ce78b92307387476d172",
   "build:zonya/sendspin-cinema-tizen@main": "366de98dbe7dcb41c606477e8ef50b9a463e1766",
   "release:3n9/DirigeraTizenJS": "v0.4.2-beta",
-  "release:AdvaithAvinash/AniUltimatium": "stable-v1.59",
+  "release:AdvaithAvinash/AniUltimatium": "stable-v1.60",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
   "release:Ahmed-Makled/km-tv": "v1.0.336",
   "release:Amedeo2027/free-player": "v1.17.10",
@@ -183,6 +183,7 @@
   "release:exzos28/reel": "v0.7.3",
   "release:exzos28/tizen-os-ambilight": "v1.6.0",
   "release:fan3k/nettest-tv": "v0.4.4",
+  "release:fan3k/surround-test-tv": "v0.4.5",
   "release:fidoboy/moonlight-tizen-ac3": "v2.1.5",
   "release:fqfkrazz/soffan": "v0.12.0",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
@@ -480,6 +481,7 @@
   "config:release:exzos28/reel": "76d10155f43c721b",
   "config:release:exzos28/tizen-os-ambilight": "2ec9266bc67eee53",
   "config:release:fan3k/nettest-tv": "2d1db1cee5178bec",
+  "config:release:fan3k/surround-test-tv": "721e772ce6dd1c49",
   "config:release:fidoboy/moonlight-tizen-ac3": "e04600730b410f7d",
   "config:release:fqfkrazz/soffan": "ddaa919056dfd6ae",
   "config:release:gabrielmaialva33/streamix-tv": "12a04c8f121d7a2c",
@@ -593,7 +595,7 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1478",
-  "stale:release:andrearicci93/vetro": "community-1478",
-  "stale:release:christopherklint97/streamvault": "community-1478"
+  "stale:release:MrSimmo/sonance3": "community-1479",
+  "stale:release:andrearicci93/vetro": "community-1479",
+  "stale:release:christopherklint97/streamvault": "community-1479"
 }
