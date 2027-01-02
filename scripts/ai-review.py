@@ -455,7 +455,8 @@ def merge_blockers(job_status, pr, pr_files, manifests, reviewed, hints, scan):
     levels = {p.get("file"): p.get("level") for p in (scan or {}).get("packages", [])}
     for path in manifests:
         m, answer = reviewed.get(path, (None, None))
-        label = os.path.basename(path)
+        # Only characters a manifest file name can have: the reasons go into the comment as they are.
+        label = re.sub(r"[^A-Za-z0-9._-]", "", os.path.basename(path))
         if m is None or answer is None:
             why.append(f"{label}: no first pass")
             continue
@@ -539,7 +540,7 @@ def main(argv=None):
         why = merge_blockers(args.job_status, pr, files if isinstance(files, list) else None, manifests, reviewed, hints, scan)
         if out:
             if why:
-                out += "\n**Merging:** left for a maintainer (" + "; ".join(plain(w, 120) for w in why[:6]) + ").\n"
+                out += "\n**Merging:** left for a maintainer (" + "; ".join(why[:6]) + ").\n"
             else:
                 out += "\n**Merging:** every check is quiet, so this PR is merged automatically when validation finishes.\n"
         with open(args.automerge_out, "w", encoding="utf-8") as fh:
