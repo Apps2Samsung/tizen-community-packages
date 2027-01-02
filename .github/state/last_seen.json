@@ -41,7 +41,7 @@
   "release:3n9/DirigeraTizenJS": "v0.4.2-beta",
   "release:AdvaithAvinash/AniUltimatium": "stable-v1.58",
   "release:AdvaithAvinash/UltimatiumTube": "stable-v1.19.4",
-  "release:Ahmed-Makled/km-tv": "v1.0.328",
+  "release:Ahmed-Makled/km-tv": "v1.0.336",
   "release:Amedeo2027/free-player": "v1.17.10",
   "release:Amedeo2027/noor-ramadan": "v0.3.2",
   "release:Anostraca/couchly": "couchly-v1.1.3",
@@ -185,7 +185,7 @@
   "release:fidoboy/moonlight-tizen-ac3": "v2.1.5",
   "release:fqfkrazz/soffan": "v0.12.0",
   "release:gabrielmaialva33/streamix-tv": "v1.0.027",
-  "release:gekomod/kinora": "v0.1.151",
+  "release:gekomod/kinora": "v0.1.157",
   "release:helalaou/AeroTizen": "launcher-v4.0.0",
   "release:hvmzx/Athan-TV": "v0.1.0",
   "release:igFr0sty/kick-tv-tizen-tr": "v2.4.0",
@@ -589,7 +589,7 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1474",
-  "stale:release:andrearicci93/vetro": "community-1474",
-  "stale:release:christopherklint97/streamvault": "community-1474"
+  "stale:release:MrSimmo/sonance3": "community-1475",
+  "stale:release:andrearicci93/vetro": "community-1475",
+  "stale:release:christopherklint97/streamvault": "community-1475"
 }
