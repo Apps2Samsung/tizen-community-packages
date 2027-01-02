@@ -110,6 +110,7 @@
   "release:SherrySingh03/settle": "v1.1.1",
   "release:Shicknovz/WEMIN_TV_Player": "v0.4.0",
   "release:Stashified/StashZen": "v0.45.0",
+  "release:SuperDOS/quies": "v0.1.0",
   "release:SuperDOS/velox": "v1.9.3",
   "release:SushyDev/tizen-youtube": "v1.6.0",
   "release:Sype0/retroarch-tizen": "v0.3.4",
@@ -126,7 +127,7 @@
   "release:Viren070/AIOStreams": "tizen-v0.19.0",
   "release:WMP/moonlight-tizen50": "v1.0",
   "release:Zoraz01/zorofin-tizen-releases": "tizen-v1.5.1",
-  "release:abdok30303-coder/abrar": "v1.0.93",
+  "release:abdok30303-coder/abrar": "v1.0.94",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.378",
   "release:ahmad-crossplatform/bro-tv-installables": "v1.1.4-tizen",
   "release:alfrededison/ElegantFrame": "v1.3.1",
@@ -405,6 +406,7 @@
   "config:release:SherrySingh03/settle": "80ad37d438550613",
   "config:release:Shicknovz/WEMIN_TV_Player": "999e2695ba0eb190",
   "config:release:Stashified/StashZen": "39c7e3fdbe4019fc",
+  "config:release:SuperDOS/quies": "8bd908e89ddd994a",
   "config:release:SuperDOS/velox": "cdd050650976adfa",
   "config:release:SushyDev/tizen-youtube": "91cca388c9ee22ff",
   "config:release:Sype0/retroarch-tizen": "9c07022d0fc1511e",
@@ -589,7 +591,7 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1476",
-  "stale:release:andrearicci93/vetro": "community-1476",
-  "stale:release:christopherklint97/streamvault": "community-1476"
+  "stale:release:MrSimmo/sonance3": "community-1477",
+  "stale:release:andrearicci93/vetro": "community-1477",
+  "stale:release:christopherklint97/streamvault": "community-1477"
 }
