@@ -251,6 +251,7 @@
   "release:simbasjungles/free-my-tv": "v2.1.0",
   "release:smjmusavi/Lumio-IPTV": "v3.1.0",
   "release:stremio-origin/tizen": "v1.2.0",
+  "release:stylianosc/omnitv-downloads": "v1.6.0",
   "release:support421/7le-player-samsung": "v5.0.2",
   "release:sverrirs/ruv-app-samsung": "2026.08.25-2350",
   "release:sverrirs/ruv-live-samsung": "2026.08.25",
@@ -540,6 +541,7 @@
   "config:release:simbasjungles/free-my-tv": "5f60fd3eb618f4ec",
   "config:release:smjmusavi/Lumio-IPTV": "779044727af482ab",
   "config:release:stremio-origin/tizen": "6240bc9ae2a695c9",
+  "config:release:stylianosc/omnitv-downloads": "e5e537e6fd5b90c1",
   "config:release:support421/7le-player-samsung": "5b063532d153c682",
   "config:release:sverrirs/ruv-app-samsung": "5513008340ed5428",
   "config:release:sverrirs/ruv-live-samsung": "a0f535f6561d505e",
@@ -577,7 +579,7 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1463",
-  "stale:release:andrearicci93/vetro": "community-1463",
-  "stale:release:christopherklint97/streamvault": "community-1463"
+  "stale:release:MrSimmo/sonance3": "community-1465",
+  "stale:release:andrearicci93/vetro": "community-1465",
+  "stale:release:christopherklint97/streamvault": "community-1465"
 }
