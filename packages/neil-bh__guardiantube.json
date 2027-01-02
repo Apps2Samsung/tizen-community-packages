@@ -7,6 +7,6 @@
   "branch": "main",
   "assets": [
     { "match": "^GuardianTube[.]wgt$", "variant": "2021 or later", "output_name": "GuardianTube.wgt" },
-    { "match": "^GuardianTube-Old-Experimental[.]wgt$", "variant": "2017 to 2020, experimental", "output_name": "GuardianTube-Old-Experimental.wgt" }
+    { "match": "^GuardianTube-Old-Experimental[.]wgt$", "variant": "Older TVs, 2017 to 2020, experimental", "output_name": "GuardianTube-Old-Experimental.wgt" }
   ]
 }
