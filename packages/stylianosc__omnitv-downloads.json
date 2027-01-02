@@ -1,9 +1,10 @@
 {
   "name": "OmniTV",
-  "description": "IPTV player for your own Xtream Codes and M3U playlists with live sports schedules, EPG TV guide, catch-up, multi-device sync, and subtitles for Samsung Tizen 5.0+ TVs. No channels, movies, or playlists included.",
+  "description": "IPTV player for your own Xtream Codes and M3U playlists with live sports schedules, EPG TV guide, catch-up, multi-device sync, and subtitles for Samsung Tizen 5.0+ TVs. No channels, movies, or playlists included. Free trial, then a paid plan, paid on your phone or computer.",
   "category": "iptv",
   "flags": [
-    "closed-source"
+    "closed-source",
+    "paid"
   ],
   "repo": "stylianosc/omnitv-downloads",
   "repo_label": "OmniTV",
