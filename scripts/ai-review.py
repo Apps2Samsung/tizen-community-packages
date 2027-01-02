@@ -16,10 +16,18 @@ The PR author writes most of what the model reads, so the answer is advice for
 a person and nothing else: this script always exits 0, never fails a PR, and
 writes an empty file when no model answers.
 
-The model is Gemini on its free tier, with GEMINI_API_KEY (nothing happens when
-it is unset). AI_REVIEW_GEMINI_MODELS is a comma-separated list of model ids to
-try first. After those, the script asks the API which models the key can use and
-tries the newest Flash models, so a retired model id does not stop the review.
+Models, free tiers only, first one that answers wins:
+  1. Gemini, with GEMINI_API_KEY. AI_REVIEW_GEMINI_MODELS is a comma-separated
+     list of model ids to try first; after those, the newest Flash models the
+     API lists for the key.
+  2. OpenRouter, with OPENROUTER_API_KEY. AI_REVIEW_OPENROUTER_MODELS likewise;
+     after those, free models from OpenRouter's list, DeepSeek first.
+A provider without a key is skipped, and a retired model id only costs one try.
+
+With --automerge-out the script also decides whether the PR may be merged
+without a maintainer (see merge_blockers) and writes "true" or "false" to that
+file. The model's answer is one condition of several; the others are facts a
+submitter can't talk their way around.
 
 The rules below are a short copy of packages/README.md "What we accept" plus the
 maintainers' standing rulings. Update RULES when that section changes.
@@ -38,6 +46,10 @@ DEFAULT_GEMINI_MODELS = "gemini-3.8-flash,gemini-3.5-flash-lite"
 # Models found through the API: text Flash models only, at most this many tried.
 DISCOVER_SKIP = re.compile(r"image|tts|audio|live|embed|vision|robotics|computer|exp|preview", re.I)
 DISCOVER_MAX = 4
+OPENROUTER_API = "https://openrouter.ai/api/v1"
+DEFAULT_OPENROUTER_MODELS = "deepseek/deepseek-chat:free"
+# Scan levels that need no person: nothing found, or notes only.
+QUIET_SCAN = ("clean", "info")
 MAX_MANIFESTS = 3
 
 # (id, label in the comment, what the model is asked)
@@ -277,28 +289,69 @@ def discovered_models():
     return [name for _, name in sorted(found)][:DISCOVER_MAX]
 
 
+def ask_openrouter(model, prompt):
+    data = post_json(f"{OPENROUTER_API}/chat/completions", {"Authorization": f"Bearer {os.environ.get('OPENROUTER_API_KEY', '')}"}, {
+        "model": model, "temperature": 0, "max_tokens": 4000,
+        "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
+    })
+    return data["choices"][0]["message"]["content"]
+
+
+def discovered_openrouter_models():
+    """Free models on OpenRouter, DeepSeek first; empty when the list can't be read."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"{OPENROUTER_API}/models"), timeout=30) as r:
+            models = json.load(r).get("data", [])
+    except Exception as e:
+        log(f"ai-review: OpenRouter model list: {type(e).__name__}")
+        return []
+    found = []
+    for m in models:
+        name = str(m.get("id", ""))
+        if not name.endswith(":free") or (m.get("context_length") or 0) < 32000:
+            continue
+        # DeepSeek first, then the largest context.
+        found.append(((0 if name.startswith("deepseek/") else 1, -(m.get("context_length") or 0), name), name))
+    return [name for _, name in sorted(found)][:DISCOVER_MAX]
+
+
+def configured(var, default):
+    return [x.strip() for x in (os.environ.get(var) or default).split(",") if x.strip()]
+
+
 def providers():
-    """Model ids to try, in order: the configured ones, then what the API lists."""
-    if not os.environ.get("GEMINI_API_KEY"):
-        log("ai-review: no GEMINI_API_KEY; nothing to ask")
-        return
-    tried = set()
-    for model in filter(None, (x.strip() for x in (os.environ.get("AI_REVIEW_GEMINI_MODELS") or DEFAULT_GEMINI_MODELS).split(","))):
-        tried.add(model)
-        yield model
-    for model in discovered_models():
-        if model not in tried:
-            yield model
+    """(name, function, model id) to try, in order."""
+    plans = (
+        ("Gemini", "GEMINI_API_KEY", ask_gemini, "AI_REVIEW_GEMINI_MODELS", DEFAULT_GEMINI_MODELS, discovered_models),
+        ("OpenRouter", "OPENROUTER_API_KEY", ask_openrouter, "AI_REVIEW_OPENROUTER_MODELS", DEFAULT_OPENROUTER_MODELS, discovered_openrouter_models),
+    )
+    for label, key, fn, var, default, discover in plans:
+        if not os.environ.get(key):
+            continue
+        tried = set()
+        for model in configured(var, default):
+            tried.add(model)
+            yield f"{label}, {model}", fn, model
+        for model in discover():
+            if model not in tried:
+                yield f"{label}, {model}", fn, model
 
 
 def parse_answer(text):
     """The model's JSON, or None when it isn't the shape asked for."""
     text = (text or "").strip()
-    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
-    try:
-        doc = json.loads(text)
-    except ValueError:
-        return None
+    # Some models wrap the JSON in a code fence or put their reasoning before it:
+    # take the first JSON object in the text that has a "checks" list.
+    doc, at, dec = None, text.find("{"), json.JSONDecoder()
+    while at != -1:
+        try:
+            cand, _ = dec.raw_decode(text, at)
+        except ValueError:
+            cand = None
+        if isinstance(cand, dict) and isinstance(cand.get("checks"), list):
+            doc = cand
+            break
+        at = text.find("{", at + 1)
     if not isinstance(doc, dict) or not isinstance(doc.get("checks"), list):
         return None
     found = {}
@@ -312,10 +365,9 @@ def parse_answer(text):
 
 def ask(prompt):
     """(answer, name of the model that gave it), or (None, None)."""
-    for model in providers():
-        name = f"Gemini, {model}"
+    for name, fn, model in providers():
         try:
-            answer = parse_answer(ask_gemini(model, prompt))
+            answer = parse_answer(fn(model, prompt))
         except urllib.error.HTTPError as e:
             log(f"ai-review: {name}: HTTP {e.code}")
             continue
@@ -360,6 +412,42 @@ def render(name, path, answer, model):
     return "\n".join(lines)
 
 
+def merge_blockers(job_status, pr, pr_files, manifests, reviewed, hints, scan):
+    """Why this PR still needs a maintainer; an empty list means it may merge by itself.
+
+    reviewed: {manifest path: (manifest, model answer or None)}.
+    """
+    why = []
+    if job_status != "success":
+        why.append("validation did not pass")
+    if not isinstance(pr, dict) or pr.get("draft"):
+        why.append("the pull request is a draft")
+    if pr_files is None:
+        why.append("the list of changed files could not be read")
+    elif not pr_files or any(f.get("status") != "added" or not re.fullmatch(r"packages/[^/]+\.json", f.get("filename", "")) for f in pr_files):
+        why.append("it does more than add new manifests")
+    if (hints or "").strip():
+        why.append("there are policy hints to read")
+    if not manifests or len(manifests) > MAX_MANIFESTS:
+        why.append("the number of manifests")
+    levels = {p.get("file"): p.get("level") for p in (scan or {}).get("packages", [])}
+    for path in manifests:
+        m, answer = reviewed.get(path, (None, None))
+        label = os.path.basename(path)
+        if m is None or answer is None:
+            why.append(f"{label}: no first pass")
+            continue
+        if any(answer["checks"].get(cid, {}).get("result") != "ok" for cid, _, _ in CHECKS):
+            why.append(f"{label}: the first pass has points to look at")
+        if m.get("flags"):
+            why.append(f"{label}: it carries flags")
+        if m.get("source") not in ("release", "direct"):
+            why.append(f"{label}: it is built from source, so no package was scanned here")
+        elif not output_names(m) or any(levels.get(n) not in QUIET_SCAN for n in output_names(m)):
+            why.append(f"{label}: the security scan has warnings or found no package")
+    return why
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="AI first-pass review of a package PR (never fails).")
     ap.add_argument("manifests", nargs="*")
@@ -368,6 +456,8 @@ def main(argv=None):
     ap.add_argument("--pr", type=int)
     ap.add_argument("--md")
     ap.add_argument("--facts-only", action="store_true", help="print the prompt for each manifest and stop; no model is called")
+    ap.add_argument("--job-status", help="the job's status so far (success, failure, ...), for the merge decision")
+    ap.add_argument("--automerge-out", metavar="FILE", help="write true or false: may this PR merge without a maintainer?")
     args = ap.parse_args(argv)
 
     def load(path, as_json):
@@ -390,7 +480,7 @@ def main(argv=None):
             pr = None
 
     manifests = [p for p in args.manifests if os.path.isfile(p)]
-    sections = []
+    sections, reviewed = [], {}
     for path in manifests[:MAX_MANIFESTS]:
         try:
             m, facts = build_facts(path, scan, hints, pr, pr_author, categories)
@@ -404,6 +494,7 @@ def main(argv=None):
             print(prompt)
             continue
         answer, model = ask(prompt)
+        reviewed[path] = (m, answer)
         if not answer:
             log(f"ai-review: {path}: no model answered")
             continue
@@ -414,10 +505,20 @@ def main(argv=None):
         head = ("### AI first pass for the reviewer\n\n"
                 "An AI model compared this PR with the upstream repository, the downloaded package and "
                 "[What we accept](https://github.com/Apps2Samsung/tizen-community-packages/blob/main/packages/README.md#-what-we-accept). "
-                "It can be wrong, and the text it read was written by the submitter. It doesn't approve, reject or fail anything; a maintainer decides.\n\n")
+                "It can be wrong, and the text it read was written by the submitter. It never fails the check.\n\n")
         out = head + "\n".join(sections)
         if len(manifests) > MAX_MANIFESTS:
             out += f"\nOnly the first {MAX_MANIFESTS} of {len(manifests)} manifests were looked at.\n"
+    if args.automerge_out:
+        files = gh(f"/repos/{repo_slug}/pulls/{args.pr}/files?per_page=100") if args.pr and repo_slug else None
+        why = merge_blockers(args.job_status, pr, files if isinstance(files, list) else None, manifests, reviewed, hints, scan)
+        if out:
+            if why:
+                out += "\n**Merging:** left for a maintainer (" + "; ".join(plain(w, 120) for w in why[:6]) + ").\n"
+            else:
+                out += "\n**Merging:** every check is quiet, so this PR is merged automatically when validation finishes.\n"
+        with open(args.automerge_out, "w", encoding="utf-8") as fh:
+            fh.write("false" if why else "true")
     if args.md:
         with open(args.md, "w", encoding="utf-8") as fh:
             fh.write(out)

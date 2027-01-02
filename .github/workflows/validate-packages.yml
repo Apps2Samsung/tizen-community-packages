@@ -54,6 +54,8 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
+    outputs:
+      automerge: ${{ steps.ai.outputs.automerge }}
     steps:
       # Base branch checkout: trusted schema, scripts and workflow. Full history
       # so the step below can find the PR's merge base with main.
@@ -311,11 +313,16 @@ jobs:
       # answers a fixed checklist with no tools, and the script writes the comment
       # from that answer with links, mentions and markup stripped. Advice only:
       # never fails the check, and no comment when no model answers.
-      # The model is Gemini on its free tier (GEMINI_API_KEY secret; without it the
-      # step does nothing). The AI_REVIEW_GEMINI_MODELS repository variable names the
-      # model ids to try first; after those the script tries the newest Flash models
-      # the API lists. AI_REVIEW=off switches the step off.
+      # Free tiers only: Gemini (GEMINI_API_KEY secret), then OpenRouter
+      # (OPENROUTER_API_KEY secret); a provider without a key is skipped. The
+      # AI_REVIEW_GEMINI_MODELS and AI_REVIEW_OPENROUTER_MODELS repository variables
+      # name the model ids to try first; after those the script tries what each
+      # provider lists. AI_REVIEW=off switches the step off.
+      # The step also decides whether the PR may merge without a maintainer (the
+      # automerge job below): merge_blockers in the script has the conditions.
+      # AUTO_MERGE=off keeps every PR for a maintainer.
       - name: AI first pass (advice only)
+        id: ai
         if: always() && github.event_name == 'pull_request_target' && vars.AI_REVIEW != 'off'
         continue-on-error: true
         timeout-minutes: 6
@@ -323,13 +330,25 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           AI_REVIEW_GEMINI_MODELS: ${{ vars.AI_REVIEW_GEMINI_MODELS }}
+          AI_REVIEW_OPENROUTER_MODELS: ${{ vars.AI_REVIEW_OPENROUTER_MODELS }}
+          AUTO_MERGE: ${{ vars.AUTO_MERGE }}
+          STATUS: ${{ job.status }}
           PR: ${{ github.event.pull_request.number }}
         run: |
           marker='<!-- ai-review -->'
           : > review.md
           if [ -s "$RUNNER_TEMP/pr-manifests" ]; then
-            xargs -d '\n' python3 -I scripts/ai-review.py --scan-json scan.json --hints hints.md --pr "$PR" --md review.md < "$RUNNER_TEMP/pr-manifests" || true
+            if [ "$AUTO_MERGE" = "off" ]; then
+              xargs -d '\n' python3 -I scripts/ai-review.py --scan-json scan.json --hints hints.md --pr "$PR" --md review.md < "$RUNNER_TEMP/pr-manifests" || true
+            else
+              xargs -d '\n' python3 -I scripts/ai-review.py --scan-json scan.json --hints hints.md --pr "$PR" --md review.md \
+                --job-status "$STATUS" --automerge-out automerge.txt < "$RUNNER_TEMP/pr-manifests" || true
+            fi
+          fi
+          if [ "$(cat automerge.txt 2>/dev/null)" = "true" ]; then
+            echo "automerge=true" >> "$GITHUB_OUTPUT"
           fi
           id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$PR/comments" \
                  -q ".[] | select(.user.login == \"github-actions[bot]\" and (.body | startswith(\"$marker\"))) | .id" | head -n 1)
@@ -407,3 +426,32 @@ jobs:
           else
             gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F body=@failed.md > /dev/null
           fi
+
+  # Merges a PR that needs no maintainer: it only adds new manifests, validation
+  # and the security scan are quiet, there are no policy hints, and the AI first
+  # pass found nothing to look at (scripts/ai-review.py, merge_blockers). Runs
+  # after validate has finished, so the required check is already green. The
+  # merge is tied to the commit that was checked: a push in between stops it.
+  # A merge made with GITHUB_TOKEN doesn't start workflows, so the sync is
+  # started by hand here.
+  automerge:
+    needs: validate
+    if: github.event_name == 'pull_request_target' && needs.validate.result == 'success' && needs.validate.outputs.automerge == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          title=$(printf '%s' "$TITLE" | tr -d '\r\n' | cut -c1-120)
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$PR/merge" \
+            -f merge_method=squash -f sha="$SHA" \
+            -f commit_title="$title (#$PR)" -f commit_message="" > /dev/null
+          echo "Merged #$PR at $SHA."
+          gh workflow run sync-packages.yml --repo "$GITHUB_REPOSITORY" --ref main
