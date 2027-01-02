@@ -1,0 +1,43 @@
+{
+  "name": "Rust Home",
+  "description": "Home screen drawn with WebGL, with its core in Rust (WebAssembly): dock and app grid, search, Continue watching and recommendations from Nuvio Sync or Trakt, weather, Control Center and Apple's Aerial screensaver. Apps, search, weather, volume and the screensaver work on any TV with Tizen 5.0 or newer; picture settings, inputs, starting with the TV and the Control Center over other apps need Vetro on a rooted screen (choose it in Vetro as the custom launcher). Optional TMDB and Trakt keys are written into the package on install.",
+  "category": "home",
+  "repo": "crownly/RustHome",
+  "source": "release",
+  "branch": "main",
+  "output_name": "RustHome.wgt",
+  "cert_level": "partner",
+  "user_settings": {
+    "help_url": "https://github.com/crownly/RustHome#install-with-apps2samsung",
+    "file": "config.js",
+    "fields": [
+      {
+        "key": "tmdb",
+        "label": "TMDB API key or read access token, for film rows, search and titles above the dock; optional",
+        "type": "text",
+        "required": false,
+        "pattern": "^[A-Za-z0-9._-]+$",
+        "find": "tmdbKey: '',",
+        "replace": "tmdbKey: '{value}',"
+      },
+      {
+        "key": "trakt_client_id",
+        "label": "Trakt client ID, only for Trakt as the watching source; optional",
+        "type": "text",
+        "required": false,
+        "pattern": "^[A-Za-z0-9]+$",
+        "find": "traktClientId: '',",
+        "replace": "traktClientId: '{value}',"
+      },
+      {
+        "key": "trakt_client_secret",
+        "label": "Trakt client secret, if your Trakt app has one; optional",
+        "type": "text",
+        "required": false,
+        "pattern": "^[A-Za-z0-9]+$",
+        "find": "traktClientSecret: '',",
+        "replace": "traktClientSecret: '{value}',"
+      }
+    ]
+  }
+}
