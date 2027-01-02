@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-289-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-290-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -88,7 +88,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Sonance3**<br>[MrSimmo](https://github.com/MrSimmo/sonance3) | A music player for Samsung Tizen TVs, built to stream from your self-hosted Jellyfin, Navidrome or Subsonic-compatible server. | `v3.15` |
 | **SubTizen**<br>[therosaer](https://github.com/therosaer/SubTizen) | Subsonic music client for Navidrome, Airsonic, Gonic and Subsonic: Apple Music-style UI, server playlists, search and synced lyrics. | `v1.2.1` |
 | **tacplayer**<br>[sfsdffesfsfg-cloud](https://github.com/sfsdffesfsfg-cloud/tacplayer) | Custom Jellyfin Tizen client with cinematic red UI for Samsung TV | `v0.1.0` |
-| **Tessel**<br>[PatrickSt1991](https://github.com/PatrickSt1991/tessel-tizen-tv) | Media player for Samsung TVs: SMB shares, USB drives, network streams and subtitles, with an optional transcode server (formerly VLC-Tizen-tv). | `v1.68.1-20270101-1328` |
+| **Tessel**<br>[PatrickSt1991](https://github.com/PatrickSt1991/tessel-tizen-tv) | Media player for Samsung TVs: SMB shares, USB drives, network streams and subtitles, with an optional transcode server (formerly VLC-Tizen-tv). | `v1.68.2-20270102-0808` |
 | **Tizen2.4 Media Player**<br>[numbereleven-a](https://github.com/numbereleven-a/Tizen2.4-Media-Player) | Lightweight local USB media player for Samsung TVs running Tizen 2.4, with a compact bottom OSD, fast D-pad seeking, and >2 GB MKV support. | `v1.0` |
 | **TubeArchivist TV**<br>[raykholo](https://github.com/raykholo/tubearchivist-tv) | 10-foot client for your self-hosted TubeArchivist: pair from your phone, never type on the remote. | `3cb035f` |
 | **TvFin**<br>[Tntdruid](https://github.com/Tntdruid/TvFin) | Minimal Jellyfin player without jellyfin-web: Quick Connect sign-in, AVPlay direct play with HLS transcode fallback, chapters, skip intro, several users, and Play all / Shuffle for folders and YouTube channel libraries. | `526b51a` |
@@ -145,7 +145,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **opencream TV**<br>[opencream-ai](https://github.com/opencream-ai/opencream-tv) | A calm home screen for Samsung TVs with your own Xtream Codes IPTV built in: live TV, films, series, guide search. | `v0.1.6` |
 | **OpenIPTV**<br>[shayanline](https://github.com/shayanline/OpenIPTV) | OpenIPTV supports M3U playlists and Xtream Codes accounts on Samsung Tizen TVs. | `2.3.4` |
 | **OTTplay FOSS**<br>[prog4food](https://github.com/prog4food/ottplay-foss-thin-clients) | FOSS OTT / IPTV thin client for Tizen. | `Sat, 21 Jan 2023 15:15:16 GMT` |
-| **RevoPlayer** `Paid`<br>[RevoPlayer](https://github.com/revocoder00/revoplayer-samsung) | IPTV player for your own M3U, Xtream or MAC portal list, for Tizen 3.0 and newer. | `Wed, 30 Dec 2026 08:25:37 GMT` |
+| **RevoPlayer** `Paid`<br>[RevoPlayer](https://github.com/revocoder00/revoplayer-samsung) | IPTV player for your own M3U, Xtream or MAC portal list, for Tizen 3.0 and newer. | `latest` |
 | **Route** `Paid`<br>[Route](https://github.com/oguzhangunel/route-samsung) | IPTV player for your own Xtream login or M3U list: films and series with posters, Live TV with a now/next guide, profiles with PIN and age limits. | `v1.0.8` |
 | **RÚV**<br>[RÚV VOD](https://github.com/sverrirs/ruv-app-samsung) | Apps for RÚV, the Icelandic national broadcaster: Sarpur on demand, Barnaefni for children, Unglingar for teens, Menntun for education, and Útvarp radio (not affiliated with RÚV) | `2026.08.25-2350` |
 | **RÚV Live**<br>[RÚV Live](https://github.com/sverrirs/ruv-live-samsung) | Live TV from RÚV, the Icelandic national broadcaster: the RÚV and RÚV 2 channels, with the running schedule and rewind inside the live window (not affiliated with RÚV) | `2026.08.25` |
@@ -303,7 +303,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🏠 Home screens & ambient</b> (32)</summary>
+<summary><b>🏠 Home screens & ambient</b> (33)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
@@ -333,6 +333,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Nhà Mình**<br>[meocong](https://github.com/meocong/prj-tv-samsung) | Apple TV-style home screen for Samsung Tizen TVs: your installed apps, a YouTube shelf, weather, a lunar calendar, news, an English word of the day read aloud, Bing wallpapers and a family photo screensaver. | `v1.4.0` |
 | **OmarchyTV**<br>[Marco Porro](https://github.com/piermark/omarchytv) | Omarchy-style home screen for the TV: your installed apps and inputs in a tiling layout, 32 themes with TV wallpapers, the Omarchy Pulse screensaver, an arcade and the Cinemarchy media hub. | `v2.27.0` |
 | **Overlay Clock**<br>[Pranay-a-1](https://github.com/Pranay-a-1/tizen-overlay-clock) | 24-hour clock with seconds that stays on top of other apps and HDMI inputs. | `v1.2.0` |
+| **Rust Home**<br>[crownly](https://github.com/crownly/RustHome) | Home screen drawn with WebGL, with its core in Rust (WebAssembly): dock and app grid, search, Continue watching and recommendations from Nuvio Sync or Trakt, weather, Control Center and Apple's Aerial screensaver. | `Release` |
 | **Salah Launcher**<br>[abdok30303-coder](https://github.com/abdok30303-coder/apl-plus-musalla) | Arabic home screen launcher with prayer times, Quran radio and an offline Mushaf with tafsir. | `v8.9.378` |
 | **Scream Clock**<br>[viktorbk](https://github.com/viktorbk/scream-clock) | Clock and weather set in Edvard Munch's The Scream in a gold frame: live time, current weather and a three-day forecast, automatic or chosen location, °C/°F, 12/24-hour. | `v1.4.0` |
 | **Settle**<br>[SherrySingh03](https://github.com/SherrySingh03/settle) | Calm home screen: an icon dock, rows of films and shows to watch tonight on the apps you have, Up next from Trakt, search and trailers. | `v1.1.1` |
