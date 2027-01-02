@@ -338,6 +338,11 @@ def plain(text, limit):
     return text if len(text) <= limit else text[:limit].rstrip() + "..."
 
 
+def code(text, limit):
+    """Text from the PR inside `code`: kept as it is, minus what would end the code span."""
+    return re.sub(r"\s+", " ", str(text).replace("`", "'"))[:limit]
+
+
 def render(name, path, answer, model):
     order = {"problem": 0, "check": 1, "unknown": 2, "ok": 3}
     rows = []
@@ -345,7 +350,7 @@ def render(name, path, answer, model):
         c = answer["checks"].get(cid) or {"result": "unknown", "note": "the model gave no answer for this check"}
         rows.append((order[c["result"]], f"| {label} | {RESULTS[c['result']]} | {plain(c.get('note'), 240)} |"))
     rows.sort(key=lambda r: r[0])
-    lines = [f"`{plain(name, 80)}` (`{plain(path, 120)}`)", ""]
+    lines = [f"`{code(name, 80)}` (`{code(path, 120)}`)", ""]
     summary = plain(answer.get("summary"), 400)
     if summary:
         lines += [summary, ""]
