@@ -1,0 +1,15 @@
+{
+  "name": "VibeLink",
+  "description": "Vibe-coded Steam Remote Play client for Samsung Tizen TVs, tuned for smooth 60 fps; fork of pebeto/tizen-steam-link.",
+  "category": "games",
+  "repo": "Lucamar99/VibeLink",
+  "repo_label": "Lucamar99",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    {
+      "match": "^VibeLink-[0-9.]+[.]wgt$",
+      "output_name": "VibeLink.wgt"
+    }
+  ]
+}
