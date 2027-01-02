@@ -5,7 +5,9 @@
   "repo": "crownly/RustHome",
   "source": "release",
   "branch": "main",
-  "output_name": "RustHome.wgt",
+  "assets": [
+    { "match": "^RustHome[.]wgt$", "output_name": "RustHome.wgt" }
+  ],
   "cert_level": "partner",
   "user_settings": {
     "help_url": "https://github.com/crownly/RustHome#install-with-apps2samsung",
