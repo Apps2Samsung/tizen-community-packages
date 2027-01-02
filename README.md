@@ -2,7 +2,7 @@
 [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA)
-[![Packages](https://img.shields.io/badge/packages-292-blue.svg)](#-current-packages)
+[![Packages](https://img.shields.io/badge/packages-293-blue.svg)](#-current-packages)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
@@ -53,7 +53,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Beam-TV**<br>[TAGISWILD](https://github.com/TAGISWILD/beam-tv) | Open-source USB and DLNA media player for Samsung Tizen TVs: subtitles, resume playback, remote navigation, and a local companion server. | `v1.0.1` |
 | **Chorus2-Tizen**<br>[Chorus2-Tizen](https://github.com/PatrickSt1991/chorus2-tizen) | Chorus2-Tizen (Kodi) Samsung Tizen. | `tizen-v21.x-1.0.1-2026-05-21-1443` |
 | **Couchly**<br>[Anostraca](https://github.com/Anostraca/couchly) | Plex, Jellyfin and Emby client for Samsung Tizen TVs, built with Flutter (native .tpk). | `couchly-v1.1.3` |
-| **easyPLAY Tizen**<br>[mjyoke1111](https://github.com/mjyoke1111/EasyPlay-Tizen) | Bring-your-own-sources cinema, Stremio/Nuvio addon, AIOMetadata, and IPTV player for Samsung Tizen 5.0+ TVs: direct HLS/DASH/MP4 playback, 24h EPG timeline, 2x2 Multi-View, 0-9 numpad zapping, 5% overscan mode, 6-digit QR Quick-Pair to your own self-hosted easyPLAY LAN server, and gamepad support. | `v3.15.0` |
+| **easyPLAY Tizen**<br>[mjyoke1111](https://github.com/mjyoke1111/EasyPlay-Tizen) | Bring-your-own-sources cinema, Stremio/Nuvio addon, AIOMetadata, and IPTV player for Samsung Tizen 5.0+ TVs: direct HLS/DASH/MP4 playback, 24h EPG timeline, 2x2 Multi-View, 0-9 numpad zapping, 5% overscan mode, 6-digit QR Quick-Pair to your own self-hosted easyPLAY LAN server, and gamepad support. | `v3.16.0` |
 | **Fladder**<br>[popdollar](https://github.com/popdollar/Fladder-Tizen) | Jellyfin client for Samsung Tizen TV, built with Flutter (native .tpk). | `Tizen` |
 | **Flixor-Tizen**<br>[Flixor-Tizen](https://github.com/PatrickSt1991/flixor-tizen) | Modern cross-platform Plex client. | `v1.0.1-2026-11-08-0607` |
 | **FnTV for Tizen**<br>[JJrexWang](https://github.com/JJrexWang/FnTV-for-Tizen) | fnOS (Feiniu) media server client for Samsung Tizen TVs. | `v1.6.0` |
@@ -64,7 +64,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **J-FLIX**<br>[ChickenTenderer](https://github.com/ChickenTenderer/j-flix) | Plex client for Samsung TVs: opens fast, direct-plays your media, with music, insights, live settings previews and a customisable UI. | `v1.1.8` |
 | **Jellyfin + Bonfire**<br>[jellyfin](https://github.com/jellyfin/jellyfin-tizen) | Official Jellyfin Tizen client patched with the Bonfire loader for multi-user profile switching. | `ca9421d` |
 | **JellyLean**<br>[MaCHeaMaRoBi](https://github.com/MaCHeaMaRoBi/JellyLean) | Fast, lightweight Jellyfin client without jellyfin-web: AVPlay playback with transcode fallback, Quick Connect, subtitles, SyncPlay and skip intro. | `v1.0.20` |
-| **Kinora**<br>[gekomod](https://github.com/gekomod/kinora) | Kinora is an alternative to the Jellyfin and Moonfin apps: your movies and series on your TV, with profiles and easy remote control. | `v0.1.144` |
+| **Kinora**<br>[gekomod](https://github.com/gekomod/kinora) | Kinora is an alternative to the Jellyfin and Moonfin apps: your movies and series on your TV, with profiles and easy remote control. | `v0.1.151` |
 | **Kodi**<br>[Ricrdsson1](https://github.com/Ricrdsson1/kodi-tizen-wasm) | Unofficial WebAssembly port of Kodi for Samsung Tizen TVs (alpha). | `Alpha-0.0.13` |
 | **Kodi-TeX**<br>[PatrickSt1991](https://github.com/PatrickSt1991/tex-tizen) | Kodi TeX web interface ported to Samsung Tizen. | `tex-tizen-v1.3.0-2026-06-09-0952` |
 | **KROMA**<br>[kromatv](https://github.com/kromatv/kroma) | Client for KROMA, a self-hosted direct-play media server for your NAS. | `v0.1.40` |
@@ -113,7 +113,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Air Player** `Paid`<br>[Air Player](https://github.com/digiplayer001/airplayer.net) | IPTV player for Samsung Tizen TVs: live TV, movies and series from the user's own M3U or Xtream playlist. | `v1.3.5` |
 | **APL TV** `Freemium`<br>[Knikt](https://github.com/Knikt/APL-TV) | Apple TV style player for the sources you add: M3U playlists, Xtream accounts and Stalker portals with a real TV guide, Plex, Jellyfin, Emby and Stremio or Nuvio addons. | `v3.9.8` |
 | **AquaPlay IPTV**<br>[AquaPlay IPTV](https://github.com/AquaPlayIPTV/aquaplay-samsung) | Lightweight IPTV player for M3U and Xtream playlists, with a full guide, catch-up and setup from your phone | `v1.0.60` |
-| **BoschTV**<br>[boschtv](https://github.com/boschtv/boschtv) | Free, open-source IPTV player for your own Xtream Codes login: live TV with a guide and catch-up, films and series, sport schedules with live scores, profiles and subtitles. | `v2.49.4` |
+| **BoschTV**<br>[boschtv](https://github.com/boschtv/boschtv) | Free, open-source IPTV player for your own Xtream Codes login: live TV with a guide and catch-up, films and series, sport schedules with live scores, profiles and subtitles. | `v2.49.5` |
 | **Bro: TV**<br>[ahmad-crossplatform](https://github.com/ahmad-crossplatform/bro-tv-installables) | A fast, simple player for the IPTV service you already have. | `v1.1.4-tizen` |
 | **Chouette TV**<br>[ipaifix](https://github.com/ipaifix/chouette-tv) | IPTV player for Samsung Tizen 2.3+ TVs: Xtream and M3U sources, EPG, favourites, profiles and resume. | `fa589ad` |
 | **DefinitiveTV**<br>[Lucjedi](https://github.com/lucjedi/DefinitiveTV) | IPTV player for Xtream Codes and M3U lists: live TV with EPG, movies and series, multi-audio, styled subtitles, parental control and 15 languages. | `v1.1.8` |
@@ -171,7 +171,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 </details>
 
 <details>
-<summary><b>🎬 Streaming</b> (52)</summary>
+<summary><b>🎬 Streaming</b> (53)</summary>
 
 | 🧩 Application | 📝 Description | ⚙️ Version |
 |----------------|----------------|------------|
@@ -188,6 +188,7 @@ Please check the [Releases](../../releases) page for version-specific details.
 | **Elementum**<br>[ElementumOrg](https://github.com/ElementumOrg/elementum-tv) | TV front-end for your own Elementum torrent streaming server on the local network: movies, shows and your IPTV playlists, played with AVPlay. | `v0.6.0` |
 | **F1 TV**<br>[nicbra](https://github.com/nicbra/f1tv-tizen) | Unofficial F1 TV client: live sessions and replays up to 4K HDR, every onboard camera, multiview of up to four feeds, synced live timing display, multi-language commentary and spoiler-free mode. | `v1.2.5` |
 | **Film Merkezi**<br>[enesk4yh4n-lab](https://github.com/enesk4yh4n-lab/TizenTV-Film-Merkezi) | Open-source Turkish/English media center for Samsung Tizen TVs. | `v3.0.0` |
+| **GuardianTube**<br>[neil-bh](https://github.com/neil-bh/guardiantube) | Parental controls for YouTube: a parent PIN, blocking of channels, videos and words, and separate rules for each child's profile. | `v1.7.2` |
 | **Kick**<br>[Replexo](https://github.com/Replexo/kick-tizen) | Unofficial Kick client modeled on the official TV app: live streams, chat, rewind, clips and 10 languages. | `v1.3.6` |
 | **Kick TV 2.0**<br>[janrydzewski](https://github.com/janrydzewski/kick-tv-2.0) | Kick live streams and public archives for Samsung Tizen TVs. | `v2.0.1` |
 | **Kick TV TR**<br>[Kick TV TR](https://github.com/igFr0sty/kick-tv-tizen-tr) | Unofficial Kick client with a Following screen and Turkish support. | `v2.4.0` |
