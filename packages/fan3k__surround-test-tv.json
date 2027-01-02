@@ -1,0 +1,11 @@
+{
+  "name": "Surround Test Fan3k",
+  "description": "Dolby Atmos and surround sound test for any soundbar or receiver over HDMI eARC/ARC: 5.1 channel test with voice announcements, 5.1.4+ music demo, Atmos test and A/V sync test (flashing-light epilepsy warning).",
+  "category": "tools",
+  "repo": "fan3k/surround-test-tv",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "Surround-Test-Fan3k-.*\\.wgt$", "output_name": "Surround-Test-Fan3k.wgt" }
+  ]
+}
