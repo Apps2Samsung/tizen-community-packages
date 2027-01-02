@@ -1,0 +1,17 @@
+{
+  "name": "AURA TV",
+  "description": "Remote-first Samsung Tizen home screen and app launcher. Preview; Tizen 6+ target, cold-boot and broader device acceptance pending.",
+  "category": "home",
+  "repo": "iamBkash/AuraTV-community",
+  "source": "release",
+  "branch": "master",
+  "assets": [
+    {
+      "match": "^aura-tv-[0-9.]+-unsigned\\.wgt$",
+      "output_name": "aura-tv.wgt",
+      "variant": "Standalone preview - Tizen 6+"
+    }
+  ],
+  "cert_level": "public",
+  "enabled": true
+}
