@@ -47,7 +47,7 @@ DEFAULT_GEMINI_MODELS = "gemini-3.8-flash,gemini-3.5-flash-lite"
 DISCOVER_SKIP = re.compile(r"image|tts|audio|live|embed|vision|robotics|computer|exp|preview", re.I)
 DISCOVER_MAX = 4
 OPENROUTER_API = "https://openrouter.ai/api/v1"
-DEFAULT_OPENROUTER_MODELS = "deepseek/deepseek-chat:free"
+DEFAULT_OPENROUTER_MODELS = ""
 # Scan levels that need no person: nothing found, or notes only.
 QUIET_SCAN = ("clean", "info")
 MAX_MANIFESTS = 3
@@ -412,6 +412,28 @@ def render(name, path, answer, model):
     return "\n".join(lines)
 
 
+def self_test():
+    """Ask every model the script would try one made-up review, and say which answered."""
+    facts = {"manifest": {"name": "Example Player", "description": "Plays the user's own media files.", "category": "media",
+                          "repo": "example/player", "source": "release", "output_name": "ExamplePlayer.wgt"},
+             "repository": {"description": "A media player for Tizen TVs.", "licence": "MIT", "submitted_by_owner": True},
+             "package_scan": [{"file": "ExamplePlayer.wgt", "privileges": ["internet"], "findings": []}],
+             "pull_request": {"title": "Add Example Player", "text": "I am the author. Free, no content included."}}
+    prompt, seen = user_prompt(facts), 0
+    for name, fn, model in providers():
+        seen += 1
+        try:
+            answer = parse_answer(fn(model, prompt))
+            print(f"{name}: " + (f"answered, {len(answer['checks'])} of {len(CHECKS)} checks" if answer else "answered, but not with the JSON asked for"))
+        except urllib.error.HTTPError as e:
+            print(f"{name}: HTTP {e.code}")
+        except Exception as e:
+            print(f"{name}: {type(e).__name__}")
+    if not seen:
+        print("No provider has a key.")
+    return 0
+
+
 def merge_blockers(job_status, pr, pr_files, manifests, reviewed, hints, scan):
     """Why this PR still needs a maintainer; an empty list means it may merge by itself.
 
@@ -458,7 +480,10 @@ def main(argv=None):
     ap.add_argument("--facts-only", action="store_true", help="print the prompt for each manifest and stop; no model is called")
     ap.add_argument("--job-status", help="the job's status so far (success, failure, ...), for the merge decision")
     ap.add_argument("--automerge-out", metavar="FILE", help="write true or false: may this PR merge without a maintainer?")
+    ap.add_argument("--self-test", action="store_true", help="ask every model one made-up review and print which answered")
     args = ap.parse_args(argv)
+    if args.self_test:
+        return self_test()
 
     def load(path, as_json):
         try:

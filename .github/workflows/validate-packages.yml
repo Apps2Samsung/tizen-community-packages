@@ -365,6 +365,21 @@ jobs:
             gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -F body=@review-comment.md > /dev/null
           fi
 
+      # Run by hand (Actions > Validate Package Manifests > Run workflow): asks every
+      # model the AI first pass would try one made-up review and lists which answered.
+      - name: AI providers self-test
+        if: always() && github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          AI_REVIEW_GEMINI_MODELS: ${{ vars.AI_REVIEW_GEMINI_MODELS }}
+          AI_REVIEW_OPENROUTER_MODELS: ${{ vars.AI_REVIEW_OPENROUTER_MODELS }}
+        run: |
+          python3 -I scripts/ai-review.py --self-test | tee self-test.txt
+          { echo "## AI providers self-test"; echo; sed 's/^/- /' self-test.txt; } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Reachability (warnings only)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
