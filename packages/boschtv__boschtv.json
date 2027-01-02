@@ -1,0 +1,13 @@
+{
+  "name": "BoschTV",
+  "description": "Free, open-source IPTV player for your own Xtream Codes login: live TV with a guide and catch-up, films and series, sport schedules with live scores, profiles and subtitles. No channels or account included.",
+  "category": "iptv",
+  "repo": "boschtv/boschtv",
+  "repo_label": "boschtv",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^boschtv-samsung[.]wgt$", "output_name": "BoschTV.wgt" }
+  ],
+  "preview_image": "https://boschtv.github.io/boschtv/img/home-charge-1600.webp"
+}
