@@ -1,0 +1,12 @@
+{
+  "name": "GuardianTube",
+  "description": "Parental controls for YouTube: a parent PIN, blocking of channels, videos and words, and separate rules for each child's profile. Fork of TizenTube, with its credits and GPL-3.0 license kept.",
+  "category": "streaming",
+  "repo": "neil-bh/guardiantube",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "^GuardianTube[.]wgt$", "variant": "2021 or later", "output_name": "GuardianTube.wgt" },
+    { "match": "^GuardianTube-Old-Experimental[.]wgt$", "variant": "Older TVs, 2017 to 2020, experimental", "output_name": "GuardianTube-Old-Experimental.wgt" }
+  ]
+}

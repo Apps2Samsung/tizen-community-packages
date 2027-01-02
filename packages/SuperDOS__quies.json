@@ -1,0 +1,11 @@
+{
+  "name": "Quies",
+  "description": "Quiet home screen: your apps and inputs, a clock and a live background (sea, night sky, under ice), with its own screensaver. No ads, no account, nothing leaves the TV. Comes back when you leave an app and opens when the TV starts. Samsung's Home stays and shows for a moment first. Built for Tizen 6.0+, tested on Tizen 10.",
+  "category": "home",
+  "repo": "SuperDOS/quies",
+  "source": "release",
+  "branch": "main",
+  "output_name": "quies.wgt",
+  "cert_level": "partner",
+  "preview_image": "https://raw.githubusercontent.com/SuperDOS/quies/main/docs/home.jpg"
+}
