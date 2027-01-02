@@ -69,6 +69,7 @@
   "release:LeiYi1196/frame-ktv-tizen": "v0.2.0",
   "release:LeiYi1196/vinyl-tizen": "v0.5.7",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
+  "release:Lucamar99/VibeLink": "v0.6.8",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.20",
   "release:Megatro-nn/megatron-tizen-tv": "v1.0.4",
   "release:Mizael-sousa/APOCALYPSE-SURVIVAL-v28": "V93",
@@ -291,7 +292,7 @@
   "direct:ihovsky/Reelo": "etag:\"6b3904b1-fa0c58\"|mod:Sat, 02 Jan 2027 14:07:45 GMT|len:16387160",
   "direct:jhassan8/crunchyroll-tizen": "etag:\"76ace9fae2464614dcd53b068541e9d5bc6d67bea6c673b85b7e550ea564eb36\"|mod:|len:1200086",
   "direct:prog4food/ottplay-foss-thin-clients": "etag:\"0x8DAFBC24D128479\"|mod:Sat, 21 Jan 2023 15:15:16 GMT|len:10090",
-  "direct:revocoder00/revoplayer-samsung": "etag:|mod:|len:12032",
+  "direct:revocoder00/revoplayer-samsung": "etag:|mod:Wed, 30 Dec 2026 08:25:37 GMT|len:1056406",
   "direct:support421/hallawar-tv-download": "etag:\"tqpy44x3hb\"|mod:Sun, 27 Dec 2026 19:28:52 GMT|len:1544159",
   "direct:yadPe/PlayerAVPlay": "etag:\"86d18fae091a6bb45afea7897ba07656ac8c1c6123440d25cddd8ca944129b26\"|mod:|len:32385",
   "config:build:Amedeo2027/nour-tv": "da332cea211d603f",
@@ -364,6 +365,7 @@
   "config:release:LeiYi1196/frame-ktv-tizen": "c6b95a6e610a3c86",
   "config:release:LeiYi1196/vinyl-tizen": "c545bd182477efba",
   "config:release:Licaa21/Smart-TV": "d129bf524c5c352a",
+  "config:release:Lucamar99/VibeLink": "dae69ff73727fcaa",
   "config:release:MaCHeaMaRoBi/JellyLean": "064955e207bc2805",
   "config:release:Megatro-nn/megatron-tizen-tv": "00f088feed2b428e",
   "config:release:Mizael-sousa/APOCALYPSE-SURVIVAL-v28": "617990734724bbdd",
@@ -587,8 +589,7 @@
   "config:direct:revocoder00/revoplayer-samsung": "cadc783b394a2d97",
   "config:direct:support421/hallawar-tv-download": "57caa82a37375d82",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:MrSimmo/sonance3": "community-1473",
-  "stale:release:andrearicci93/vetro": "community-1473",
-  "stale:release:christopherklint97/streamvault": "community-1473",
-  "stale:direct:revocoder00/revoplayer-samsung": "community-1473"
+  "stale:release:MrSimmo/sonance3": "community-1474",
+  "stale:release:andrearicci93/vetro": "community-1474",
+  "stale:release:christopherklint97/streamvault": "community-1474"
 }
