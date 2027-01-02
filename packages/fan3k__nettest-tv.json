@@ -1,0 +1,12 @@
+{
+  "name": "NetTest Fan3k",
+  "description": "Internet speed test on the TV: ping, jitter, download and upload, server choice, history and themes.",
+  "category": "tools",
+  "repo": "fan3k/nettest-tv",
+  "source": "release",
+  "branch": "main",
+  "flags": ["self-updating"],
+  "assets": [
+    { "match": "NetTest-TV-.*[.]wgt$", "output_name": "NetTest-TV.wgt" }
+  ]
+}
