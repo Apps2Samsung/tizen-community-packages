@@ -1,0 +1,11 @@
+{
+  "name": "TV Link",
+  "description": "Launch YouTube on Samsung TVs running Tizen 6.0 or later through your own HTTP CONNECT proxy on a phone or PC.",
+  "category": "streaming",
+  "repo": "wh0ami-404/TV-Link",
+  "source": "release",
+  "branch": "main",
+  "assets": [
+    { "match": "TVLink.wgt", "output_name": "TVLink.wgt" }
+  ]
+}
