@@ -785,4 +785,9 @@ They never fail the check; a maintainer reads them while reviewing.
 
 It may post an **AI first pass** too: a free AI model compares your PR text and manifest with the
 repository and the downloaded package, and fills in a short checklist. It can be wrong, it never
-fails the check, and it doesn't approve or reject anything; a maintainer decides.
+fails the check.
+
+A PR is **merged automatically** when it only adds new manifests and everything is quiet: validation
+and the security scan pass without warnings, there are no policy hints, the manifest has no `flags`
+and the AI first pass finds nothing to look at. Anything else waits for a maintainer, and so does
+every app that is built from source.
