@@ -50,11 +50,10 @@ jobs:
     if: needs.changes.outputs.packages == 'true'
     runs-on: ubuntu-latest
     # pull-requests: write only for the comments below (policy hints, AI first
-    # pass, validation failed). models: read lets the AI first pass call GitHub Models.
+    # pass, validation failed).
     permissions:
       contents: read
       pull-requests: write
-      models: read
     steps:
       # Base branch checkout: trusted schema, scripts and workflow. Full history
       # so the step below can find the PR's merge base with main.
@@ -312,10 +311,10 @@ jobs:
       # answers a fixed checklist with no tools, and the script writes the comment
       # from that answer with links, mentions and markup stripped. Advice only:
       # never fails the check, and no comment when no model answers.
-      # GitHub Models first (the job's own token), then Gemini when the
-      # GEMINI_API_KEY secret is set. Models can be changed without a commit through
-      # the AI_REVIEW_MODELS and AI_REVIEW_GEMINI_MODELS repository variables;
-      # AI_REVIEW=off switches the step off.
+      # The model is Gemini on its free tier (GEMINI_API_KEY secret; without it the
+      # step does nothing). The AI_REVIEW_GEMINI_MODELS repository variable names the
+      # model ids to try first; after those the script tries the newest Flash models
+      # the API lists. AI_REVIEW=off switches the step off.
       - name: AI first pass (advice only)
         if: always() && github.event_name == 'pull_request_target' && vars.AI_REVIEW != 'off'
         continue-on-error: true
@@ -324,7 +323,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          AI_REVIEW_MODELS: ${{ vars.AI_REVIEW_MODELS }}
           AI_REVIEW_GEMINI_MODELS: ${{ vars.AI_REVIEW_GEMINI_MODELS }}
           PR: ${{ github.event.pull_request.number }}
         run: |

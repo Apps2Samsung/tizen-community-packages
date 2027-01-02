@@ -16,11 +16,10 @@ The PR author writes most of what the model reads, so the answer is advice for
 a person and nothing else: this script always exits 0, never fails a PR, and
 writes an empty file when no model answers.
 
-Models, first one that answers wins:
-  1. GitHub Models, with GITHUB_TOKEN (the job needs "models: read").
-     AI_REVIEW_MODELS: comma-separated model ids.
-  2. Gemini, with GEMINI_API_KEY (skipped when unset).
-     AI_REVIEW_GEMINI_MODELS: comma-separated model ids.
+The model is Gemini on its free tier, with GEMINI_API_KEY (nothing happens when
+it is unset). AI_REVIEW_GEMINI_MODELS is a comma-separated list of model ids to
+try first. After those, the script asks the API which models the key can use and
+tries the newest Flash models, so a retired model id does not stop the review.
 
 The rules below are a short copy of packages/README.md "What we accept" plus the
 maintainers' standing rulings. Update RULES when that section changes.
@@ -34,10 +33,11 @@ import sys
 import urllib.error
 import urllib.request
 
-GITHUB_MODELS_URL = "https://models.github.ai/inference/chat/completions"
-GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-DEFAULT_MODELS = "openai/gpt-4.1-mini,openai/gpt-4o-mini"
-DEFAULT_GEMINI_MODELS = "gemini-2.5-flash,gemini-2.0-flash"
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
+DEFAULT_GEMINI_MODELS = "gemini-3.8-flash,gemini-3.5-flash-lite"
+# Models found through the API: text Flash models only, at most this many tried.
+DISCOVER_SKIP = re.compile(r"image|tts|audio|live|embed|vision|robotics|computer|exp|preview", re.I)
+DISCOVER_MAX = 4
 MAX_MANIFESTS = 3
 
 # (id, label in the comment, what the model is asked)
@@ -244,23 +244,11 @@ def post_json(url, headers, body):
         return json.load(r)
 
 
-def ask_github_models(model, prompt):
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    if not token:
-        raise RuntimeError("no GITHUB_TOKEN")
-    data = post_json(GITHUB_MODELS_URL, {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}, {
-        "model": model, "temperature": 0, "max_tokens": 1200,
-        "response_format": {"type": "json_object"},
-        "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
-    })
-    return data["choices"][0]["message"]["content"]
-
-
 def ask_gemini(model, prompt):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("no GEMINI_API_KEY")
-    data = post_json(GEMINI_URL.format(model=model), {"x-goog-api-key": key}, {
+    data = post_json(f"{GEMINI_API}/models/{model}:generateContent", {"x-goog-api-key": key}, {
         "systemInstruction": {"parts": [{"text": SYSTEM}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0, "maxOutputTokens": 4000, "responseMimeType": "application/json"},
@@ -268,14 +256,39 @@ def ask_gemini(model, prompt):
     return "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
 
 
+def discovered_models():
+    """Flash models this key can call, newest first; empty when the list can't be read."""
+    req = urllib.request.Request(f"{GEMINI_API}/models?pageSize=1000",
+                                 headers={"x-goog-api-key": os.environ.get("GEMINI_API_KEY", "")})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            models = json.load(r).get("models", [])
+    except Exception as e:
+        log(f"ai-review: Gemini model list: {type(e).__name__}")
+        return []
+    found = []
+    for m in models:
+        name = str(m.get("name", "")).removeprefix("models/")
+        v = re.match(r"gemini-(\d+)(?:\.(\d+))?-flash", name)
+        if not v or DISCOVER_SKIP.search(name) or "generateContent" not in (m.get("supportedGenerationMethods") or []):
+            continue
+        # Newest version first; at the same version the plain model before -lite.
+        found.append(((-int(v.group(1)), -int(v.group(2) or 0), len(name)), name))
+    return [name for _, name in sorted(found)][:DISCOVER_MAX]
+
+
 def providers():
-    out = []
-    for model in filter(None, (s.strip() for s in (os.environ.get("AI_REVIEW_MODELS") or DEFAULT_MODELS).split(","))):
-        out.append((f"GitHub Models, {model}", ask_github_models, model))
-    if os.environ.get("GEMINI_API_KEY"):
-        for model in filter(None, (s.strip() for s in (os.environ.get("AI_REVIEW_GEMINI_MODELS") or DEFAULT_GEMINI_MODELS).split(","))):
-            out.append((f"Gemini, {model}", ask_gemini, model))
-    return out
+    """Model ids to try, in order: the configured ones, then what the API lists."""
+    if not os.environ.get("GEMINI_API_KEY"):
+        log("ai-review: no GEMINI_API_KEY; nothing to ask")
+        return
+    tried = set()
+    for model in filter(None, (x.strip() for x in (os.environ.get("AI_REVIEW_GEMINI_MODELS") or DEFAULT_GEMINI_MODELS).split(","))):
+        tried.add(model)
+        yield model
+    for model in discovered_models():
+        if model not in tried:
+            yield model
 
 
 def parse_answer(text):
@@ -299,9 +312,10 @@ def parse_answer(text):
 
 def ask(prompt):
     """(answer, name of the model that gave it), or (None, None)."""
-    for name, fn, model in providers():
+    for model in providers():
+        name = f"Gemini, {model}"
         try:
-            answer = parse_answer(fn(model, prompt))
+            answer = parse_answer(ask_gemini(model, prompt))
         except urllib.error.HTTPError as e:
             log(f"ai-review: {name}: HTTP {e.code}")
             continue
